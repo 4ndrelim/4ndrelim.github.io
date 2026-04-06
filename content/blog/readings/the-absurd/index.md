@@ -55,7 +55,7 @@ and still live <b>fully</b>, love <b>fiercely</b>, act <b>ethically</b>, and cre
 
 <div class="note-block">
   <blockquote>
-    Note: This piece is provisional. It reflects raw thoughts from ym reading awhile back, and fragments from a podcast I listened to while recovering in a hospital bed. There are some ideas I intend to revisit after re-reading <em>The Myth of Sisyphus</em> and discussing it with a friend I refer to as Matthias Simone Canenella.
+    Note: This piece is provisional. It reflects raw thoughts from ym reading awhile back, and fragments from a podcast I listened to while recovering from the hospital bed. There are some ideas I intend to revisit after re-reading <em>The Myth of Sisyphus</em> and discussing it with a friend: Matthias Simone Canenella (or Matthew Simon Tan Castaneda).
   </blockquote>
 </div>
 
@@ -67,7 +67,7 @@ And when we're older, many of us return. This time with sharper eyes, heavier ex
 
 **Except Camus refuses meaning.**
 
-Not just shallow meaning, but all deeper, ultimate meaning. He places it in the realm of the unknowable and refuses to let life's task be the pursuit of it. Why? Because despite all our efforts, the universe offers nothing in return. It remains silent. Indifferent. Vast.
+Not just shallow meaning, but all deeper, ultimate meaning. He places it in the realm of the unknowable and refuses to let life's task be the pursuit of it. Why? Because despite all our efforts, the universe offers nothing in return. It remains silent, indifferent, and vast.
 
 But Camus did not despair. And we shouldn't either. Absurdism isn't about hopelessness or resignation. For Camus, the clash between our longing for clarity and the universe's indifference is not an ending. It is a beginning.
 
@@ -76,13 +76,13 @@ But Camus did not despair. And we shouldn't either. Absurdism isn't about hopele
 ## What is the Absurd?
 You may not have read about it, but i'm certain you have felt it. The absurd does not announce its arrival. It strikes without warning, not something you study, but as something you feel. When suffering arrives without reason. When death intrudes without permission. **When life simply fails to answer.**
 
-I once took a philosophy module where the prof joked that history is full of sad thinkers. He said the most depressed of them all, perhaps, was the French journalist Albert Camus.<br>_Strange_. _Why?_ He had everything. Looks, fame, talent, lovers. What went wrong? Did he get bored?
+I once took a philosophy module where the prof joked that history is full of sad thinkers. He said the most depressed of them all, perhaps, was the French journalist Albert Camus.<br>_Strange_. _Why?_ He had everything. Looks, fame, talent, lovers. What went wrong? Was he bored?
 
 But the absurd is not simply boredom. It is the moment when **routines of life suddenly feel hollow** as if it might collapse at any time. It could be any day, really, you wake up as usual, ride the same train, exchange the same pleasantries, but suddenly wonder why you're doing all this.
 
 Camus calls this moment a **_“weariness tinged with amazement”_**. The machinery of habit grinds to a halt.
 
-We humans need purpose, coherence and meaning. But the universe does not. It simply offers the brute facts of existence, mountains, streams, time, stars, heat, silence.
+We humans need purpose, coherence, and meaning. But the universe does not. It simply offers the brute facts of existence — mountains, streams, stars, heat, silence.
 
 And it is in this disparity, **between our hunger for meaning and the world's indifference**, that the absurd is born.
 
@@ -103,7 +103,7 @@ Camus avoids the two familiar consolations. He does not retreat into religion wi
 
 To Camus, living with the absurd is **to face reality as it is, and _still say yes._** But do not confuse this with optimism. It is simply honesty.
 
-At the centre of this philosophy, stands Sisyphus, the mythical king condemned by the Gods to push a boulder up a mountain, only for it to roll back down, for enternity. Meaningless, cruel, unbearable.
+At the centre of this philosophy, stands Sisyphus, the mythical king condemned by the Gods to push a boulder up a mountain, only for it to roll back down, for enternity. It is meaningless, cruel, unbearable.
 
 But then, Camus asks us to imagine the descent. What if, in those moments walking back down the slope, Sisyphus becomes conscious? What if he sees the absurdity of his own fate yet chooses it anyway?<br>
 Then, Camus says, **he is stronger than the Gods**.
@@ -119,7 +119,7 @@ Existentialism seeks to create meaning. It presents itself as elegant, refined, 
 
 **"Existence precedes essence,"** Sartre writes. We invent ourselves through action. But the universe remains indifferent. Our invented meanings simply replace one illusion with another, and are just as fragile and will dissolve with us.
 
-Søren Kierkegaard, the father of Christian Existentialism, a man so tormented by the unknown he saw clearly the despair that reason alone cannot explain. But his solution was **the leap of faith, a surrender to the unknowable**. Camus respects the honesty of his anguish, but refuses the leap. To abandon reason the very moment it reaches its limit is philosophical betrayal. Suicide of the mind. 
+Søren Kierkegaard, the father of Christian Existentialism, a man so tormented by the unknown he saw clearly the despair that reason alone cannot explain. But his solution was **the leap of faith, a surrender to the unknowable**. We ought to respect the honesty of his anguish, as does Albert Camus, but Camus refuses the leap. To abandon reason the very moment it reaches its limit is philosophical betrayal. Suicide of the mind. 
 
 Nietzsche burns brighter. But even that prophet of fire and will offers no respite. He demands **value-creation in a godless world**. But the Nietzschean will risks turning revolt into domination, and freedom into force. Indeed, while he never advocated cruelty, it didn't stop the Nazis from twisting and distorting his concept of the Übermensch from its original meaning of self-overcoming to justify Aryan supremacy and extermination.
 
@@ -140,9 +140,9 @@ Camus refuses all of them. He stands still, watches the horizon, stares into the
 
 His absurd portraits in the _The Myth of Sisyphus_ — Don Juan, the Actor, the Conqueror — are not ideals to imitate, but attitudes toward existence.
 
-Don Juan says yes to _love_ as something to be lived rather than promised. He loves intensely and repeatedly, without pretending it leads to anything lasting, even though it often leaves others hurt.
+Don Juan says yes to _love_ as something to be lived rather than promised. He loves intensely and repeatedly, each passion is an end in itself, without pretending it leads to anything lasting, even though it often leaves others hurt.
 
-The Actor says yes to _creation_. He lives many lives on stage, fully aware that each one disappears the moment the performance ends, and creates anyway. He knows they are all masks but what matters is intensity, not eternity. He burns bright, but not long.
+The Actor says yes to _creation_. He lives many lives on stage, fully aware that each one disappears the moment the performance ends, and creates anyway. He knows they are all masks but what matters is intensity, not eternity. He burns bright, but not long, for that moment of applause.
 
 The Conqueror says yes to _action_ in a world that offers no guarantees. He chooses to act rather than wait for meaning, even when that decisiveness turns harsh or ruthless. He knows history has no final justice and his victories will vanish, but he acts anyway because paralysis is another form of surrender.
 

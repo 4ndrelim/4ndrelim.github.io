@@ -14,17 +14,17 @@ Okay.. the description was admittedly dramatic. Just click-bait. Not all was bad
 <br>
 
 ## The Parallels, and the Cracks
-You see many similarities between Hong Kong and Singapore. Both tiny city-states (debatable for HK..). Both densely packed. Both financial hubs. Late-night diners are a common sight for those on OT. People are always rushing — eating, driving, honking (i'd say as angsty as Singaporean drivers), and generally moving with urgency.
+You see many similarities between Hong Kong and Singapore. Both tiny city-states (debatable for HK..). Both densely packed. Both financial hubs. Late-night diners are a common sight for those on OT. People are always rushing — eating, driving, honking (same angsty drivers..), and generally moving with urgency.
 
 Even the metro system feels familiar, right down to the colour schemes. And yet, every now and then, you’re reminded things aren’t quite the same. In Singapore, we have the MRT; here, it’s the MTR. Here, people speak Cantonese, and maybe it’s the dialect, but it often comes across more abrasive than Mandarin (or maybe Singlish softens our tone and makes us feel warmer).
  
 Food prices are roughly similar, though portions here tend to be more generous. I’ve never received a full-moon slice of luncheon meat in Singapore, but that seems to be the norm here. In Singapore, we keep left when walking. Here, the default is the right.
 
-I also noticed that Hong Kong feels like a more extreme version of Singapore’s inequality gap. Older areas like Kowloon, Sham Shui Po, Mong Kok  have fuzzy streets littered with trash, cockroaches running amok, stalls and picnic mats propped up wherever space permits. Tight, messy, compact. Just really chaotic.
+I also noticed that Hong Kong feels like a more extreme version of Singapore’s inequality gap. Older areas like Kowloon, Sham Shui Po, Mong Kok have fuzzy streets littered with trash, cockroaches running amok, stalls and picnic mats propped up wherever space permits. Tight, messy, compact. Just really chaotic.
 
 This stands in stark contrast to Hong Kong Island. Clean, immaculate, and almost surgical. Walking through Causeway Bay and Wan Chai, I couldn’t believe how pristine everything looked. It felt as though the city had quietly given up on its older parts and poured all its resources into the new.
 
-And i'm not sure why but I sensed a certain dread in people’s eyes. At least in Singapore, you still hear people complain, for example the loud minority on Reddit. Here, people seem quieter. Less inclined to talk, less inclined to complain (except when rushing you out during lunch hour). Just trudging along.
+And i'm not sure why but I sensed a certain dread in people’s eyes. Back in Singapore, there’s still an energy, you hear people complain, even if it’s just the loud minority on Reddit. Here, people seem quieter. Less inclined to talk, less inclined to complain (except when rushing you out during lunch hour). Just trudging along.
 
 <br>
 
@@ -35,7 +35,7 @@ I was glad to have landed an internship, an ML one, no less. A good learning opp
 
 Work itself was engaging. I gained experience with foundational ML tools like PyTorch and TensorFlow, got exposure to production environments, and worked on quantitative statistical modelling projects affiliated with HFT firms (though sadly, not paid HFT money). Still, compensation was  very decent, despite being a research institute.
 
-My direct supervisor was a lauded mathematics PhD. His projects, and by extension, mine, focused on statistical modelling for time series analysis (and hence, the quant), as well as hologram-building via neural networks (the latter being his side project).
+My direct supervisor was a lauded mathematics PhD. His projects, and by extension, mine, focused on statistical modelling for time series analysis (hence, the quant), as well as hologram-building via neural networks (the latter being his side project).
 
 It was probably through him that I first noticed the jadedness of Hong Kong life. He was reserved. And a clear workaholic. He’d finish lunch in 15 minutes, spend 30 minutes playing Genshin Impact, then take a strict 45 minutes nap with his sleep headgear on. During which I was reminded under no circumstances should I disturb him. When did he leave the office? I have no idea. I never saw him leave before 7pm.
 
@@ -92,7 +92,7 @@ They are successful, but jaded. Sunken eyes in their early thirties. Vast wealth
 
 I met a lawyer in her late 30s/early 40s. She's partner now but it came at a cost. She told me she came to Hong Kong originally for exposure, intending to stay only for a year before returning to Singapore, settling down and starting a family. Years passed and some plans dissolved. Before she realised it, a decade had gone by. Now, she remains single and doesn't know what else to do but continue. And soon, she'll have spent more time in Hong Kong than she lived in Singapore. How does she feel about all these? She doesn't know either.
 
-I met a jaded quant at the bouldering gym. Early 30s and currently working at one of the big names HFT. Strangely, i'd always see him at the gym, no matter what erratic timing I chose to visit. One would think he'd be busy tracking the market or have better things to do on rest days. When I asked why he visits so often,  he said that sometimes he doesn't know where else to go. So he heads to the gym, not always to climb, but also to meet people and chat. That helps to kill time.
+I met a jaded quant at the bouldering gym. Early 30s and currently working at one of the big names HFT. Strangely, i'd always see him at the gym, no matter what erratic timing I chose to visit. One would think he'd be busy tracking the market or have better things to do on rest days. When I asked why he visits so often, he said that sometimes he doesn't know where else to go. So he heads to the gym, not always to climb, but also to meet people and chat. That helps to kill time.
 
 And then a fellow SWE working remotely. He told me he has a girlfriend back in Canada whom he had met during University days. They've been long-distance for awhile and he hasn't seen her in a year. _"Why not visit?"_ I asked. His response was peculiar.. _"Yeah I would if I were happier I guess. I don't know."_.
 
