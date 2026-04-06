@@ -28,7 +28,7 @@ module.exports = {
       {
         name: 'PaperDebugger: 𝘞𝘳𝘪𝘵𝘦 𝘉𝘦𝘵𝘵𝘦𝘳, 𝘎𝘦𝘵 𝘈𝘤𝘤𝘦𝘱𝘵𝘦𝘥',
         description:
-          'Delivered as my Final Year Thesis. What started off as a research contribution has since evolved into a full engineering system! Together with a small team, we are advancing toward a production-grade platform: a multi-agent system that integrates directly into Overleaf to provide LaTeX-aware debugging and targeted revision. I continue to develop our backend logic and custom XtraMCP orchestration layer.',
+          'Originally my Final Year Thesis, this work has grown into a self-driven production system: a multi-agent platform integrated with Overleaf for LaTeX-aware debugging and revision. Our work is open source! https://github.com/PaperDebugger/paperdebugger',
         link: 'https://www.paperdebugger.com/'
         },
       {
@@ -40,24 +40,24 @@ module.exports = {
       {
         name: 'Data Structures & Algorithms Teaching Resource',
         description:
-          'My stint as a CS2040S (Discrete Structures \& Algorithms) has convinced several capable and passionate ex-students of mine to join me in developing an open-source teaching material for future cohorts. Lovely!',
-        link: 'https://github.com/4ndrelim/data-structures-and-algorithms/tree/main/src/dataStructures/heap',
+          'My stint as a lead TA for CS2040s (Discrete Structures \& Algorithms) has convinced several capable and passionate ex-students to join me in developing this teaching resource for future cohorts.',
+        link: 'https://github.com/4ndrelim/data-structures-and-algorithms/tree/main',
       },
     ],
     // Optional: List your experience, they must have `name` and `description`. `link` is optional.
     experience: [
       {
-        name: 'Software Engineer Intern @ JPMorganChase (Singapore), June 2025 - August 2025',
+        name: 'Software Engineer Intern @ JPMorganChase, June 2025 - August 2025',
         description: 'The bank was in its Agentic AI phase, so I learnt, built, and extended custom MCP integration and validation logic for backend. My primary work was ensuring equity market data was ready for downstream use.',
         link: 'https://www.jpmorganchase.com/',
       },
       {
-        name: 'Software Engineer Intern @ QuantEdge (Singapore), May 2025 - June 2025',
+        name: 'Software Engineer Intern @ QuantEdge, May 2025 - June 2025',
         description: 'Software Engineering meets Quantitative Trading - Learnt how to support the trading team. Taught me zero-tolerance engineering.',
         link: 'https://www.quantedge.com.sg/',
       },
       {
-        name: 'Backend Engineer Intern @ Apple (Singapore), January 2025 - May 2025',
+        name: 'Backend Engineer Intern @ Apple, January 2025 - May 2025',
         description: 'Gained practical knowledge on system design and was taught what simple, reliable, sustainable, and fault-tolerant systems look like.',
         link: 'https://www.apple.com/',
       },
