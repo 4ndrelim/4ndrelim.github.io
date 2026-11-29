@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Your Site's RSS Feed]]></title><description><![CDATA[Aspiring software engineer and machine learning hobbyist — turning paper to pipeline.]]></description><link>https://4ndrelim.github.io</link><generator>GatsbyJS</generator><lastBuildDate>Mon, 06 Apr 2026 21:57:41 GMT</lastBuildDate><item><title><![CDATA[Sisyphus' Revolt]]></title><description><![CDATA[Anyone with an ombré of seemingly self-regarding IQ eventually runs into Camus. Some of us meet him early, maybe in our teenage years, in…]]></description><link>https://4ndrelim.github.io/blog/the-absurd/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/the-absurd/</guid><pubDate>Wed, 17 Dec 2025 03:23:00 GMT</pubDate><content:encoded>&lt;style&gt;
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Andre Lin's Blog]]></title><description><![CDATA[Aspiring software engineer and machine learning hobbyist — turning paper to pipeline.]]></description><link>https://4ndrelim.github.io</link><generator>GatsbyJS</generator><lastBuildDate>Sun, 29 Nov 2026 18:06:43 GMT</lastBuildDate><item><title><![CDATA[Sisyphus' Revolt]]></title><description><![CDATA[Anyone with an ombré of seemingly self-regarding IQ eventually runs into Camus. Some of us meet him early, maybe in our teenage years, in…]]></description><link>https://4ndrelim.github.io/blog/the-absurd/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/the-absurd/</guid><pubDate>Wed, 17 Dec 2025 03:23:00 GMT</pubDate><content:encoded>&lt;style&gt;
 .philo {
   color: #00897B; /* deep teal */
   font-family: &quot;Georgia&quot;, &quot;Times New Roman&quot;, serif;
@@ -535,7 +535,7 @@ Sent from my Ipad
     &lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 590px; margin: 0 0 30px;&quot;&gt;
       &lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/780fa630132d7da53678f17f2f5ed625/6a068/shots.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
     &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 133.1081081081081%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDAQT/xAAXAQEBAQEAAAAAAAAAAAAAAAACAAED/9oADAMBAAIQAxAAAAGuKhchRmeJXKR2lz//xAAdEAABBAIDAAAAAAAAAAAAAAABAAIDERASIjJC/9oACAEBAAEFAgo6cpOwkFHVPoHanOda5L1j/8QAFxEBAQEBAAAAAAAAAAAAAAAAAQAQEv/aAAgBAwEBPwHFu2//xAAWEQEBAQAAAAAAAAAAAAAAAAARABD/2gAIAQIBAT8BI3//xAAbEAACAgMBAAAAAAAAAAAAAAAAIRExARAgIv/aAAgBAQAGPwI95gWpsQixcf/EABwQAAMBAQADAQAAAAAAAAAAAAABIRExEEFRcf/aAAgBAQABPyHhwZWJb6YdNPcV2oZ6p2QeU8aF0Hp9Ab/LwxbwXD//2gAMAwEAAgADAAAAEGPb/f/EABcRAQEBAQAAAAAAAAAAAAAAAAEAERD/2gAIAQMBAT8QcDmE1//EABgRAAMBAQAAAAAAAAAAAAAAAAARIQEx/9oACAECAQE/EKbMjo4M/8QAHRAAAgIDAAMAAAAAAAAAAAAAAREAITFRYUGR0f/aAAgBAQABPxCiWsomg+bhlkgIfWoBJSVkbgm1yFDBWWCvGA0Gg0fMDwSxmHI3FpYgCRpo/I1IVKQKT//Z&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
-  &lt;img class=&quot;gatsby-resp-image-image&quot; alt=&quot;Shots style=&quot; title=&quot;&quot; src=&quot;/static/780fa630132d7da53678f17f2f5ed625/1c72d/shots.jpg&quot; srcset=&quot;/static/780fa630132d7da53678f17f2f5ed625/a80bd/shots.jpg 148w,
+  &lt;img class=&quot;gatsby-resp-image-image&quot; alt=&quot;Shots&quot; title=&quot;&quot; src=&quot;/static/780fa630132d7da53678f17f2f5ed625/1c72d/shots.jpg&quot; srcset=&quot;/static/780fa630132d7da53678f17f2f5ed625/a80bd/shots.jpg 148w,
 /static/780fa630132d7da53678f17f2f5ed625/1c91a/shots.jpg 295w,
 /static/780fa630132d7da53678f17f2f5ed625/1c72d/shots.jpg 590w,
 /static/780fa630132d7da53678f17f2f5ed625/a8a14/shots.jpg 885w,
@@ -2885,246 +2885,7 @@ Yet, when the big day came, his feelings were unreciprocated.&lt;/p&gt;
         decoding=&quot;async&quot;
       /&gt;
   &lt;/a&gt;
-    &lt;/span&gt;&lt;/p&gt;</content:encoded></item><item><title><![CDATA[Nothing Fancy, Pay Attention]]></title><description><![CDATA[-insert scary transformer pic- The Last Decade Rcurrent Neural Networks (RNNs) were among the first architectures to process sequential data…]]></description><link>https://4ndrelim.github.io/blog/pay-attention/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/pay-attention/</guid><pubDate>Sat, 09 Dec 2023 03:23:00 GMT</pubDate><content:encoded>&lt;style&gt;
-.thoughts {
-    color: #4682B4; /* SteelBlue */
-}
-&lt;/style&gt;
-&lt;style&gt;
-.info {
-    color: #008080; /* teal */
-}
-&lt;/style&gt;
-&lt;style&gt;
-.note {
-    color: red; 
-}
-&lt;/style&gt;
-&lt;span style=&quot;font-size:10px;&quot; class=&quot;thoughts&quot;&gt;
-  &lt;p&gt;Edit: At the time of writing, Grant from 3Blue1Brown released a marvelous video offering a high-level intuition behind the transformer architecture.
-  &lt;br/&gt;
-  His videos are without a doubt, top-notch. But if you&apos;re more inclined for a short read than watch, this piece might just be for you.&lt;/p&gt;
-&lt;/span&gt;
-&lt;p&gt;-insert scary transformer pic-&lt;/p&gt;
-&lt;h2&gt;The Last Decade&lt;/h2&gt;
-&lt;details&gt;
-    &lt;summary&gt;Vanilla RNN&lt;/summary&gt;
-    &lt;span style=&quot;font-size:13px;&quot; class=&quot;info&quot;&gt;
-      RNNs were introduced to address the limitations of traditional ANNs (the standard feed-forward NNs) when it comes to processing sequential data. They do this by introducing a recurrent connection through a hidden state that allows information to flow from one time-step to the next. TThe hidden state maintains some form of internal memory, where the output of each step is fed back as an input to the next step. You can ituitively see how this captures temporal dependency - information from previous steps can be utilized in the prediction of the current step. 
-      &lt;br&gt;&lt;br&gt;
-      Below is an illustration of a single RNN unit.
-      &lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 590px; margin: 0 0 30px;&quot;&gt;
-      &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 66.21621621621621%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAANABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAgADBf/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/9oADAMBAAIQAxAAAAHkoaWCMf/EABgQAAMBAQAAAAAAAAAAAAAAAAABERAx/9oACAEBAAEFAh8giZ//xAAUEQEAAAAAAAAAAAAAAAAAAAAQ/9oACAEDAQE/AT//xAAUEQEAAAAAAAAAAAAAAAAAAAAQ/9oACAECAQE/AT//xAAXEAEAAwAAAAAAAAAAAAAAAAAAIDFB/9oACAEBAAY/AmLh/8QAGRAAAwEBAQAAAAAAAAAAAAAAAAERITFR/9oACAEBAAE/IePHRFGsR4JuiRjxw//aAAwDAQACAAMAAAAQdB//xAAUEQEAAAAAAAAAAAAAAAAAAAAQ/9oACAEDAQE/ED//xAAUEQEAAAAAAAAAAAAAAAAAAAAQ/9oACAECAQE/ED//xAAaEAEAAwEBAQAAAAAAAAAAAAABABExIVFB/9oACAEBAAE/EAOGDvbIxMmC8nMdjKyfCuu7UHpvfWCzw1P/2Q==&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
-  &lt;img class=&quot;gatsby-resp-image-image&quot; alt=&quot;rnn&quot; title=&quot;&quot; src=&quot;/static/3a91877968a74444ec023c0f6d224cc7/1c72d/rnn.jpg&quot; srcset=&quot;/static/3a91877968a74444ec023c0f6d224cc7/a80bd/rnn.jpg 148w,
-/static/3a91877968a74444ec023c0f6d224cc7/1c91a/rnn.jpg 295w,
-/static/3a91877968a74444ec023c0f6d224cc7/1c72d/rnn.jpg 590w,
-/static/3a91877968a74444ec023c0f6d224cc7/a8a14/rnn.jpg 885w,
-/static/3a91877968a74444ec023c0f6d224cc7/fbd2c/rnn.jpg 1180w,
-/static/3a91877968a74444ec023c0f6d224cc7/eb656/rnn.jpg 1883w&quot; sizes=&quot;(max-width: 590px) 100vw, 590px&quot; style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;
-    &lt;/span&gt;
-      You might notice the recursive nature of RNN. Indeed, this is how information from previous steps are passed down. Here is a RNN unrolled twice. You can think of this as performing prediction (&lt;i&gt;y3&lt;/i&gt;) by using data from previous 2 time steps. 
-      &lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 590px; margin: 0 0 30px;&quot;&gt;
-      &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 71.62162162162163%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAOABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAECBf/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/9oADAMBAAIQAxAAAAHJuHZIg//EABkQAAIDAQAAAAAAAAAAAAAAAAEQAAIRMf/aAAgBAQABBQKW4idX/8QAFREBAQAAAAAAAAAAAAAAAAAAEBH/2gAIAQMBAT8Bh//EABQRAQAAAAAAAAAAAAAAAAAAABD/2gAIAQIBAT8BP//EABcQAAMBAAAAAAAAAAAAAAAAAAAQQTH/2gAIAQEABj8ChHi//8QAGhAAAgMBAQAAAAAAAAAAAAAAAAERIUExcf/aAAgBAQABPyF9CVoPKROwiAlAfh//2gAMAwEAAgADAAAAENff/8QAFREBAQAAAAAAAAAAAAAAAAAAEBH/2gAIAQMBAT8Qo//EABYRAAMAAAAAAAAAAAAAAAAAAAEQEf/aAAgBAgEBPxChf//EABwQAQACAwADAAAAAAAAAAAAAAEAESFBUTFhsf/aAAgBAQABPxAC708jBFLvT9h4MaZk4C8IFAVzcYpQKKxP/9k=&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
-  &lt;img class=&quot;gatsby-resp-image-image&quot; alt=&quot;unrolled rnn&quot; title=&quot;&quot; src=&quot;/static/fa1ef9bea5ea3f5c0054f36cdfbc8257/1c72d/unrolled_rnn.jpg&quot; srcset=&quot;/static/fa1ef9bea5ea3f5c0054f36cdfbc8257/a80bd/unrolled_rnn.jpg 148w,
-/static/fa1ef9bea5ea3f5c0054f36cdfbc8257/1c91a/unrolled_rnn.jpg 295w,
-/static/fa1ef9bea5ea3f5c0054f36cdfbc8257/1c72d/unrolled_rnn.jpg 590w,
-/static/fa1ef9bea5ea3f5c0054f36cdfbc8257/a8a14/unrolled_rnn.jpg 885w,
-/static/fa1ef9bea5ea3f5c0054f36cdfbc8257/fbd2c/unrolled_rnn.jpg 1180w,
-/static/fa1ef9bea5ea3f5c0054f36cdfbc8257/c85d4/unrolled_rnn.jpg 1888w&quot; sizes=&quot;(max-width: 590px) 100vw, 590px&quot; style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;
-    &lt;/span&gt;
-      The observant might find it strange that &lt;i&gt;y1&lt;/i&gt; and &lt;i&gt;y2&lt;/i&gt; isn&apos;t used in the prediction of the output. Indeed it isn&apos;t, but they still contribute to training through computation of loss.
-      &lt;br&gt;&lt;br&gt;
-      There are some things worth emphasizing:
-      &lt;ol&gt;
-        &lt;li&gt;The number of unrolling of the RNN is a hyperparameter that typically depends on your data and task&lt;/li&gt;
-        &lt;br&gt;
-        &lt;li&gt;Illustration suggests input is 1 dimensional. Naturally, you can have multiple dimensions in the input. But the weights become a matrix, similar to how they do in fully connected layer of an ANN&lt;/li&gt;
-        &lt;br&gt;
-        &lt;li class=&quot;note&quot;&gt;RNNs are inherently limited in their ability to capture long-term dependencies (unable to well-utilize inputs from several timesteps before). And you can kind of see why from the unrolling. &lt;br&gt;
-        Imagine unrolling 49 times to predict &lt;i&gt;y50&lt;/i&gt;. Earlier inputs like &lt;i&gt;x1&lt;/i&gt; still influence the output, albeit through &lt;b&gt;many repeated multiplication&lt;/b&gt; with &lt;i&gt;w2&lt;/i&gt;. The magnitude will be carried over to gradient computation, resulting in highly unstable training.&lt;/li&gt;
-        &lt;br&gt;
-        &lt;li&gt;I&apos;ve drawn the illustration to only include 1 hidden state. In practice, you will likely have multiple more hidden states connected sequentially, and to other hidden states across time steps.&lt;/li&gt;
-        &lt;br&gt;
-        &lt;li&gt;Illustration below shows a multi-layer RNN architecture. Note that each hidden state can be influenced by other hidden states in the previous time step (even though the diagram doesn&apos;t seem to suggest it). So, we will have a weight matrix between hidden states. Which means the number of weights grows quadratically with the number of hidden states.&lt;/li&gt;
-      &lt;/ol&gt;
-      &lt;div style=&quot;width: 30%; height: auto; margin: 0 auto;&quot;&gt;
-          &lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 552px; margin: 0 0 30px;&quot;&gt;
-      &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 118.24324324324324%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAYCAYAAAD6S912AAAACXBIWXMAABYlAAAWJQFJUiTwAAAD8UlEQVR42m1V2Y7iVhD1/0t5yColeYkUdZJJHqaXqDMP6WU6zNDsOxgwZrfZaTYDBvqkTrVMSM9Yurr2rapTp5brMjxvidVijrW3wm63w2azxmo51zN/u4Xv7+CJjGfU8X3/k8XzpegTy7hJ2ngTsvFPxgafku3gl9sSrqINDEYTAV3jNlnD7x/quE/VsN/52B7BdvCFwF3Swh8fGyK3YbyNdfDNfQ/XqbbAPSNlufji2sLPkSGc/hDb9QpvY23VuYq3sPc3/wFKRJRfxpv46sbBVaID4yHTwNlNEaGUpQyrTRdnf+dwETIxGk+V4UPaxq93JbxPVl4xlLXd4EFsf7s3RV6FsfO3MAt5cN9sNkLyGbZVwXQywmG/l7OtsPJRLuaxWXvYbgVQc/uy65Kwq2VT2HowOp0Ocvk8ms2mMpxMJsgXCiiXy1h5HvYC2nUcFOSsXq+Lv2ccDgctIGUq7zowRb/eaMCo1WqoVqsKMBgM1DAvDmhMGVcul0NDlE3ThOu6aLVaWCwWWC6XsCwLyWRSCVHHoHIqlUKpVMLT05MChkIhNaZCt9tFLBZDNptV2XA4RL/fx2q1kjbxVB6JRNQpiRnz+Vw9zGYzDYchkCFZMDQuMqFTpuM0ZC6+ky0Bx+OxFGW3U08vTb1RQALwPUg8z+j4tBBBlflOWzLmbvCQyvw4dv56/T8jrsDp524KF0lwN/iSTqePHhgC89fr9ZRZ4J1pYGjBWQAUREQ5iWmVmWwuKrAQdMAiMPksVKVSUTnPyJTAQeiUs6DsEuoYZMMP27bRbrcVLB6Pg/1JIMr5TcdsERaLO4tIRpSHw2E9o40yTCQSCsiHrKLRKIrFohqRBXXYCWyLoLqnOeY5u0DbhgJS5c7Ksi3obTQaaX4CQzpguEFlTytOO0ZJuV69oIn5sJcoZLhMNtmweYO0BL1KQBaQ70wV2VFu0JCLrBy5s0w86fMqUYkyfvMqEpTGdM7Wmk6nqsObQjDaGAUJhSCmWdbqVSpVhB8f9ZvsB4OhFCqjPxBWk7eFi4CMgFeRNcjlC2pr8PedTqek15ZC/yAhSR+WinCd7jE8joVsJi1VnR3DPL16Hvs0l8VMWshw+iPE0wW48nfe73eYzRdI5U1Uai1NMpPuDsaIZ4rouP3PFoV/dtp0nD6Mi0gT39938S7R0hGQkRHw9V8VnH10QGf+xsPFYx0/vndwHWt8OgJEfhm28INgXHMEnMtM+fbWwZ/RxstMqbr48p2Nnx46CsiZcR5p4bs7V4BtGQHbVzPFw7mcE+My2oLBGUJWVtNRQHc4RrraRd7qYC5F4migTrbWk92RvL2aKSKnbU7klUYX/wJKqfHheuXVWQAAAABJRU5ErkJggg==&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
-  &lt;img class=&quot;gatsby-resp-image-image&quot; alt=&quot;multi-layer RNN architecture&quot; title=&quot;&quot; src=&quot;/static/2ffc53986e50a7c6eaab5e91678821da/08c0b/multirnn.png&quot; srcset=&quot;/static/2ffc53986e50a7c6eaab5e91678821da/12f09/multirnn.png 148w,
-/static/2ffc53986e50a7c6eaab5e91678821da/e4a3f/multirnn.png 295w,
-/static/2ffc53986e50a7c6eaab5e91678821da/08c0b/multirnn.png 552w&quot; sizes=&quot;(max-width: 552px) 100vw, 552px&quot; style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;
-    &lt;/span&gt;
-          &lt;p style=&quot;text-align: center;&quot;&gt;&lt;small&gt;Image credit: d2l.ai&lt;/small&gt;&lt;/p&gt;
-      &lt;/div&gt;
-    &lt;/span&gt;
-&lt;/details&gt;
-&lt;p&gt;Rcurrent Neural Networks (RNNs) were among the first architectures to process sequential data. And until 2017, RNNs remained as the primary neural network architecture, with Long Short-Term Memory (LSTM) units and Gated Recurrent Units (GRUs) - which can be thought of as a simpler version of LSTMs - being the most prominent and effective variants. In the present, LSTMs are becoming increasing obsolete, particularly in many areas of Natural Language Processing (NLP).&lt;/p&gt;
-&lt;details&gt;
-    &lt;summary&gt;Applications for LSTMs&lt;/summary&gt;
-    &lt;span style=&quot;font-size:13px;&quot; class=&quot;info&quot;&gt;
-        Calling LSTMs &apos;obsolete&apos; might be slightly too harsh. There remain use cases for LSTMs:
-        &lt;ul style=&gt;
-            &lt;li&gt;&lt;strong&gt;Resource Constraints:&lt;/strong&gt; LSTMs are more suitable for environments with limited computational resources, such as mobile devices, where the heavy resource demands of Transformers may not be feasible.&lt;/li&gt;
-            &lt;li&gt;&lt;strong&gt;Real-time Processing:&lt;/strong&gt; Ideal for applications where data is processed in real-time, such as streaming data. Inference speed of large transformer models may not be up to par.&lt;/li&gt;
-            &lt;li&gt;&lt;strong&gt;Small Data Scenarios:&lt;/strong&gt; LSTMs can perform well in cases where the available training data is relatively small or moderate.&lt;/li&gt;
-            &lt;li&gt;&lt;strong&gt;Specific Types of Sequential Tasks:&lt;/strong&gt; LSTMs are often used in the domain of time-series forecasting. Though recent adoption of transformers prove far more promising.&lt;/li&gt;
-        &lt;/ul&gt;
-    &lt;/span&gt;
-&lt;/details&gt;
-&lt;details&gt;
-    &lt;summary&gt;Understanding the LSTM Unit&lt;/summary&gt;
-    &lt;span style=&quot;font-size:13px;&quot; class=&quot;info&quot;&gt;
-        Understanding LSTM isn&apos;t the main focus of this piece. But below outlines my brief intuition behind the LSTM unit. Most of the illustration below are screenshots from &lt;a href=&quot;https://www.youtube.com/watch?v=YCzL96nL7j0&amp;amp;t=1116s&quot;&gt;StatQuest&lt;/a&gt;, because I think the diagrams are clear (&lt;b&gt;totally not because I got lazy!&lt;/b&gt;). &lt;br&gt;
-        In fact, what I am about to share might be a re-hash, but hey, at least this isn&apos;t a 20-minute long video :)
-        &lt;br&gt;&lt;br&gt;
-        Perhaps the first realization to have is that LSTM is motivated by the issues of exploding/vanishing gradient problem in vanilla RNN. And the key novelty here is the introduction of two separate paths - long-term and short-term memory. 
-        &lt;div style=&quot;width: 50%; height: auto; margin: 0 auto;&quot;&gt;
-          &lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 590px; margin: 0 0 30px;&quot;&gt;
-      &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 54.72972972972974%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAYAAAB/Ca1DAAAACXBIWXMAABYlAAAWJQFJUiTwAAACCElEQVR42n2Sa3eaQBCG+f//o9/6wdOeNj3WC2piTDBcFC/clAhRKGi85RwFlrfDiq39UuDZ2ZndnXl3F0HqSei+PKAqf8ez3oNtObBM+w+2Rday/on9D2F9jDAI+6guKlgdfRySHbbJGtvzBpskwnofY/+x57H3cxG/sEs2f0kvvNMcIQPDnpJ8nA9gLEfCzhyWMxrJkLGU4hly8nLeXt7rvHN2Iq72BAHlk+c5T1g8WZbBnbtwXRe+55OdY+Y4MAwDb74Pb+Hx+fQhpzVXigBPyKiTkooiEVfBGCSpj1qthkajgftOB/ftFurkt0QRiiLz4llGeyDLsmJtyosIpTzkPDHjVdMkxWLxivFkBE3TMJ8VF2VgNNI5QRCQIlbuil0oxPCE1JzSFFEQIv4V8cQJVYvDENFyRQoyUs+wjddYL0OkaUJnlSJ8W2FDsZxEcKXXhKu+Ac+aYTIa0i9iIvYDBK8eRroCx5wi9paIFkvY4xHM6Rgbf4XA9TFxJ5j7Lra7LY7HI/b7HY6HAwT1cx12X8fSX6IjP0LTNTiGSVjoKI9QhiqcqQmbEOUHqEMNMxoziK4uwZrb8DyPjmjBEZ6rbcjdJzzJCip3dfSkF35uiqpgoA14X1XV0h+WvkIXo2BI/nXOFUGk22u1RHz98ROfKt/w5a6KNt1ko9lEs0Qsue2LN+O3/AarYiRhv9dO7AAAAABJRU5ErkJggg==&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
-  &lt;img class=&quot;gatsby-resp-image-image&quot; alt=&quot;Long and short term memory&quot; title=&quot;&quot; src=&quot;/static/560f7ba29888cfc3f6cb6ccd28e99c2d/fcda8/long_short_mem.png&quot; srcset=&quot;/static/560f7ba29888cfc3f6cb6ccd28e99c2d/12f09/long_short_mem.png 148w,
-/static/560f7ba29888cfc3f6cb6ccd28e99c2d/e4a3f/long_short_mem.png 295w,
-/static/560f7ba29888cfc3f6cb6ccd28e99c2d/fcda8/long_short_mem.png 590w,
-/static/560f7ba29888cfc3f6cb6ccd28e99c2d/efc66/long_short_mem.png 885w,
-/static/560f7ba29888cfc3f6cb6ccd28e99c2d/c83ae/long_short_mem.png 1180w,
-/static/560f7ba29888cfc3f6cb6ccd28e99c2d/2c960/long_short_mem.png 2870w&quot; sizes=&quot;(max-width: 590px) 100vw, 590px&quot; style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;
-    &lt;/span&gt;
-        &lt;/div&gt;
-        &lt;ul style=&quot;&quot;&gt;
-            &lt;li&gt;&lt;strong&gt;Long-term (represented by the green line):&lt;/strong&gt; It can be modified by multiplication and summation but notice that there aren&apos;t any weights that can modify it. &lt;strong&gt;This is how LSTM mitigates the issue that plagued vanilla RNN&lt;/strong&gt; - the lack of weights allow past inputs to flow through a series of unrolled units &lt;strong&gt;without causing the gradient to explode or vanish&lt;/strong&gt;.&lt;/li&gt;
-            &lt;li&gt;&lt;strong&gt;Short-term (represented by the pink line):&lt;/strong&gt; Short-term memories are directly connected to weights and biases. You might wonder why are there multiple entry-points, and this is where the 3 Gates of LSTM come into play.&lt;/li&gt;
-        &lt;/ul&gt;
-        The 3 gates are introduced separately below, but they should be seen as components of a single LSTM unit. Each gate has its own set of weights and biases. However, similar to an RNN, unrolling the LSTM involves using the &lt;strong&gt;same set of weights and biases&lt;/strong&gt; across all time steps.
-        &lt;ol&gt;
-          &lt;li&gt;&lt;strong&gt;The Forget Gate: &lt;/strong&gt;This module determines the % of long-term memory to retain. It computes a weighted sum (e.g. with weights 2.7 and 1.63 in the diagram) of the short-term memory and input, then passes the result through a sigmoid activation. This is a common approach in ML for regulating information flow - using sigmoid whose output is &lt;strong&gt;constrained to be between 0 and 1&lt;/strong&gt; to control the &lt;strong&gt;proportion of information that is kept&lt;/strong&gt;.
-            &lt;div style=&quot;width: 60%; height: auto; margin: 0 auto;&quot;&gt;
-              &lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 590px; margin: 0 0 30px;&quot;&gt;
-      &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 78.37837837837837%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAQCAYAAAAWGF8bAAAACXBIWXMAABYlAAAWJQFJUiTwAAACqElEQVR42pVUa3OaUBDl//+MdtovnaTTTmrGRzTxiYKm0QgqENT4iDwqkqggj9PlQtJ+leHMLucuu+fuXeAKxQLyhTxuaiXc1IvI3V2h1qyC59sE/mxwq8UK5osNYdXAL/0bhHUTB3+PMAjheR583z8L3MKdQXPGKGvXqC9KWOx12PYWtmUhuaIoYhYx3XH8DwnB6NS+X5wfeTiGB2z2S2w9G7K5RV1dwzAMuK6LMAxTkOIojJj1Tz4C4oIgQBgTH0cIohMDx6pkRbwQuO7PcSGq8Il7e3Wh6zpkWca91IOkPELRJ+j2uhgOhxjJI0ysIbWpju6mibEzSBOeqPLE8aG5AeRdgCtRgfKyY0VM08JsNkPfFlGdFtCYlsF3W+iJItptHk2+ge5vAcv1kjWAJfQp4dNriPErMFCnkIYj9DdHvKtPkq6Wa2iqytSORgRZQqNehSiI7PDS2I+EMakLobgRWos3VDQHE9tnQUEYMOs4W6xJhWmadGg2jM0avpcVjUJWOUsYM4UaKdSp0Pzggjf62BzTRFHSdGp2EhfRi4fDgSFiSZLDOqU+4v8U0mQoWw+T8QbCQEf1aQ7Ti9MgCk4QhieEUZDOT6YqpueYdhBnfNIebqev4Wx2EJ4U1B/b6KkGuoqBF+eIwPfgHY8pvAPZA20zHfYP/rjHidZOfspzj5e3UKsP6PQ0dESNFKooiwLkyTO22z/UMwOWlcDMfIv10CbfzvhkPfkQbMsGJ1030C/ypPAZHWWO5miI3EMVD6qOZxqX6VTPMIWe2WSMZuQnSOY0WWccgWt/L6F9UcCge8/GIV+qIF+8gyRJbHjPBdeqNcDXmujQn+KuyePrzzy+/MjhttGC0GnT8J4HrlypIMEtIVco4vPlL3y6uCK/hEqljHL5PPwFoD2QAWYIJz4AAAAASUVORK5CYII=&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
-  &lt;img class=&quot;gatsby-resp-image-image&quot; alt=&quot;Forget gate style=&quot; title=&quot;&quot; src=&quot;/static/c9981682778b370237606e0ef846056d/fcda8/forget_gate.png&quot; srcset=&quot;/static/c9981682778b370237606e0ef846056d/12f09/forget_gate.png 148w,
-/static/c9981682778b370237606e0ef846056d/e4a3f/forget_gate.png 295w,
-/static/c9981682778b370237606e0ef846056d/fcda8/forget_gate.png 590w,
-/static/c9981682778b370237606e0ef846056d/efc66/forget_gate.png 885w,
-/static/c9981682778b370237606e0ef846056d/c83ae/forget_gate.png 1180w,
-/static/c9981682778b370237606e0ef846056d/e8950/forget_gate.png 2000w&quot; sizes=&quot;(max-width: 590px) 100vw, 590px&quot; style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;
-    &lt;/span&gt;
-            &lt;/div&gt;
-          &lt;/li&gt;
-          &lt;br&gt;
-          &lt;li&gt;&lt;strong&gt;The Input Gate: &lt;/strong&gt;This module computes the candidate for long-term memory and determines the proportion of this candidate to be added to the running long-term memory. &lt;br&gt;
-          The computation for the candidate long-term value is simiarly based on a weighted sum (e.g. with weights 1.41 and 0.94), but the activation function used here is TanH. &lt;br&gt;
-          &lt;strong&gt;How to determine the proportion of the candidate value?&lt;/strong&gt; We do the exact same method of taking weighted sums and sigmoid activation as we had done before. 
-            &lt;div style=&quot;width: 60%; height: auto; margin: 0 auto;&quot;&gt;
-              &lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 590px; margin: 0 0 30px;&quot;&gt;
-      &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 56.75675675675676%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAYAAAB/Ca1DAAAACXBIWXMAABYlAAAWJQFJUiTwAAACTElEQVR42n2S2XLaQBBF9f+/kD/IS7aKy3biGBDgNSC0gVgKtCEJsAEjhBASJ4NIXpKqjOqqp6an+97pbsnQTNrdFlfmZ1qjB6bBFDdwCIKQUCAKQ1zPYzgclBiNRsIOsSwLTdNwXZcoiphOpyImQHpJIuy3PrJ/gRs7uCub+uCW5f6Fbb5hnS3xfJc0Tfl75fmB2WxGuj/7juKTlrs9LT+kG865MT0GswXzxKe/1um/dZise6iOTvLmUCxU8s2Y47EQOJZJsiwr1WVpRpHnSLssx3lN8NYp9jLhNd5zIKftD7i06jzMDRp6k7lzSxY2WKifyOOoTObYNlZXPN1UUawWY2+EVEoVbFlxLNkyQTDf7xiOfR7HIc1ZwGI9Y+XIRJMnot4zxDa5EDixx/wwrqlOrzAXClHsnxNmeUFyKNjs95wUJ3mM8tKns+oz3BkUxUGwBmyTHk5YJRP1/SMkLVL2eSrunMsgiT+Hk0O8PzkpFEp3JKI5XXrOT8ylJkIFoWjYIujhznWhbnsKK2tWiPtHgVzsD6JJUqiOWIynzJyA0A549UVTRJEfjRpKv44+vmcjGjbuKwy7d0xHTZJVRLxNiOOY7XZb2nizKSFpHypYDyqTicvQ6mMZXUxTo9WTqalVrp+vGXR7TMwmilajqnzDswdiNn08zy3n0BNz6vt+CenpokK7do/RNfl6U6Fx/4huaLRVBUXt0FE1VDHAnXLfQdd14dfP9jcM3cAwzpDkep16XaZSrfHu/Rc+Xn7nrtlAlk/n/0KW5f/iF+0wIuAd/sHKAAAAAElFTkSuQmCC&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
-  &lt;img class=&quot;gatsby-resp-image-image&quot; alt=&quot;Input gate style=&quot; title=&quot;&quot; src=&quot;/static/02e065e4f1c1d257566df65fcb4297e8/fcda8/input_gate.png&quot; srcset=&quot;/static/02e065e4f1c1d257566df65fcb4297e8/12f09/input_gate.png 148w,
-/static/02e065e4f1c1d257566df65fcb4297e8/e4a3f/input_gate.png 295w,
-/static/02e065e4f1c1d257566df65fcb4297e8/fcda8/input_gate.png 590w,
-/static/02e065e4f1c1d257566df65fcb4297e8/efc66/input_gate.png 885w,
-/static/02e065e4f1c1d257566df65fcb4297e8/c83ae/input_gate.png 1180w,
-/static/02e065e4f1c1d257566df65fcb4297e8/e3815/input_gate.png 2730w&quot; sizes=&quot;(max-width: 590px) 100vw, 590px&quot; style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;
-    &lt;/span&gt;
-            &lt;/div&gt;
-          &lt;/li&gt;
-          &lt;br&gt;
-          &lt;li&gt;&lt;strong&gt;The Output Gate: &lt;/strong&gt;This module generates the new short-term memory (aka hidden state in LSTM) &lt;br&gt;
-          It first computes a candidate short-term memory (e.g. 0.99 in the diagram) by applying TanH activation to the long-term memory. &lt;br&gt;
-          The proportion (e.g. also 0.99 in the diagram) of the candidate value to be used is computed similarly to the other gates. As a reminder, this process of determining the percentage of memory retention &lt;strong&gt;follows the same computational structure across all gates&lt;/strong&gt;.
-          &lt;div style=&quot;width: 60%; height: auto; margin: 0 auto;&quot;&gt;
-            &lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 590px; margin: 0 0 30px;&quot;&gt;
-      &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 54.72972972972974%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAYAAAB/Ca1DAAAACXBIWXMAABYlAAAWJQFJUiTwAAACj0lEQVR42iWSW3PaVhSF9dcz/QmJ0zYz7XT6kAc3DySmcUjiBkE8tQEbhAFJCGKuAombACN0/7Jta+abWWedo6WlM1u5urymVFE5r55R0a4xDRPDNDD0R0x0XUet/0fh5oxy/ZusO89n9GdMo4tpdukKj1pZ7hyazhWqnWcZOPRcg7txnWPm85Ds2B22DNY93mp/o3u6eHu2yYp9tnliFbqsDwu8YMM6XKKsj0ca9gTddanczxluHAYbi95O58fepL+wGM77LO0a+8UdceSx9QKc+z2bacRoMsC7s1hXqvibFYrnR/QWBwk50rE3PAQpcSbe2mL8MECfGpjDFhzGxEuDLPQ4rGBqpNRvpX3vnu2sz7z+P8lyhII8aZYRpSlRFBMKcSI6SAiijFB0Eh2lmU8YhGTxkXAPthvS7E+otJd0tBqzmzzsPJRMwsI4wY9TdvJCJDpOYh7Co3gSlMaQJYJPJElpIoE7cOcJtZFN+4dHqzPCa9XI9pE0TB/bZdIm5hCF8ruZWNIuDiTQl3XyFJgkgbT3yZCP7WImpoNljfEXR1Z9D7val2uRQLtmshjOcIY288GM9XQhl+3gjia448mT3grr0ZTVaMh+Nmdkjmm0ZHx0G6fv0ivd0M6VWLWHKNrpBd1Gh8FgiN7pYHR0mSf9ad7a7ZbMmo4l9AzZE88yZa9u0ahZXGq3tGQmW3WN7vkVpgQr1x+/0biqUq03yH36QuXmluZdE03T0JrPNLQG+bMz1PcFLvMXfP/3AjVX4HvuK+X3n/lyXkDNf0ar3qIUSyVKJZUPn77yNveRfEEOiVdUVVShWCxSLpc5PT3l9asT3vz2OycvX/LLixf8evKav/74k3f/vKMoGWpJ5ScfBxgAlGZKiwAAAABJRU5ErkJggg==&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
-  &lt;img class=&quot;gatsby-resp-image-image&quot; alt=&quot;Output gate style=&quot; title=&quot;&quot; src=&quot;/static/c7d920d68d982e942c91f5dc42310231/fcda8/output_gate.png&quot; srcset=&quot;/static/c7d920d68d982e942c91f5dc42310231/12f09/output_gate.png 148w,
-/static/c7d920d68d982e942c91f5dc42310231/e4a3f/output_gate.png 295w,
-/static/c7d920d68d982e942c91f5dc42310231/fcda8/output_gate.png 590w,
-/static/c7d920d68d982e942c91f5dc42310231/efc66/output_gate.png 885w,
-/static/c7d920d68d982e942c91f5dc42310231/c83ae/output_gate.png 1180w,
-/static/c7d920d68d982e942c91f5dc42310231/9f75f/output_gate.png 2858w&quot; sizes=&quot;(max-width: 590px) 100vw, 590px&quot; style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;
-    &lt;/span&gt;
-          &lt;/div&gt;
-          &lt;/li&gt;
-        &lt;/ol&gt;
-        What we&apos;ve discussed so far is just one LSTM unit. In practice, multiple LSTM units are chained together across time steps, similar to how multiple hidden states are used in an RNN. 
-        &lt;br&gt;
-        Despite these gated mechanisms, &lt;strong&gt;LSTM can still suffer from vanishing (and exploding) gradient problem when dealing with very long sequences&lt;/strong&gt;. Gradients can still diminished when passed through many layers of activation functions which constraints the output.
-        &lt;br&gt;&lt;br&gt;
-        &lt;strong&gt;Do you see why LSTM is referred to a variant of RNN?&lt;/strong&gt; &lt;br&gt;
-        Essentially, if you replace the hidden state in the vanilla RNN with the LSTM unit (and maintain a running long-term memory), you get an LSTM model!
-    &lt;/span&gt;
-&lt;/details&gt;
-&lt;p&gt;&lt;br&gt;&lt;br/&gt;
-But there is merit for aspiring machine learners to study (or grasp the idea) the evolution of architectures starting from RNNs. Understanding their limitations sheds light on the inspiration behind the subsequent development. RNNs sought to retain past information to influence subsequent outputs, making them suited for sequential tasks such as time series prediction. They were simplistic in their design, which made them popular but also inadequate. RNNs suffer significantly from the exploding and vanishing gradient problems, which severely limit their ability to capture long-term dependencies (see RNN section).&lt;/p&gt;
-&lt;details&gt;
-    &lt;summary&gt;Exploding Gradient&lt;/summary&gt;
-    &lt;span style=&quot;font-size:13px;&quot; class=&apos;info&apos;&gt;
-      Exploding gradients occur when the gradients used to update the weights grow exponentially as they are propagated back through the network. This can lead to extremely large gradient values, causing numerical instability and resulting in the weights oscillating wildly (and possibly not converge).
-    &lt;/span&gt;
-&lt;/details&gt;
-&lt;details&gt;
-    &lt;summary&gt;Vanishing Gradient&lt;/summary&gt;
-    &lt;span style=&quot;font-size:13px;&quot; class=&apos;info&apos;&gt;
-      On the other hand, vanishing gradients occur when the gradients shrink exponentially during backpropagation. This leads to very small gradient values, causing the updates to the weights to be insignificant. The result is that the network struggles to learn due to insignificant updates to its weights.
-    &lt;/span&gt;
-&lt;/details&gt;
-&lt;p&gt;&lt;br&gt;&lt;br/&gt;
-LSTMs came into the picture and the key innovation in LSTMs that helps manage gradient issues is their gated architecture, better regulating the flow of information through the network. However, in practice, LSTM units are still chained in succession, and will struggle with extremely long sequences. Processing data sequentially (each step must wait for the previous step to complete) inherently limits the parallelization within the training process. And because it is uni-direcitonal (information only flows one way), it is perhaps not suited in capturing nuances in natural language due to its limited ability in gathering context from both past and future simultaneously.&lt;/p&gt;
-&lt;p&gt;Thus, the advent of Transformers.&lt;/p&gt;
-&lt;h2&gt;The Transformer&lt;/h2&gt;
-&lt;details&gt;
-  &lt;summary&gt;&lt;b&gt;A Fundamental Appreciation&lt;/b&gt;&lt;/summary&gt;
-    &lt;span style=&quot;font-size:13px;&quot;&gt;
-      &lt;p&gt;Before going any further, it would be greatly beneficial to have acquired an understanding of the vanilla (dense) neural networks. Appreciate that ultimately, neural networks comprise of &lt;b&gt;just a bunch of weights and biases&lt;/b&gt; (a more convoluted linear regression). These are trainable parameters encapsulated in what is commonly referred to as a &apos;black box&apos; - takes in some input and (hopefully) churn the desired output. &lt;b&gt;The hope becomes tangible if the optimal values of weights of biases are found&lt;/b&gt;. And how these values are set, depends on the training process.&lt;/p&gt;
-      &lt;p&gt;Of course, there are likely more transformations involved, such as activation functions to introduce non-linearity and batch normalization for stability. You can think of these as fancy accessories that can be swapped among various kinds (e.g. we have the ReLU, Sigmoid, Tanh activtiton functions). And I suppose it does make some sense why they are desired, after all, if all we do is to linearly apply weights and biases, the accumulation of all operations ultimately remains linear no matter how many layers of weights and biases. &lt;br/&gt;
-      &lt;b&gt;What hope would we have that this could capture intricate relationships with no clear separation&lt;/b&gt;?&lt;/p&gt;
-      *-insert vanilla NN with activation fn-*
-      &lt;p&gt;&lt;b&gt;Watch this &lt;a href=&quot;https://www.youtube.com/watch?v=aircAruvnKk&quot;&gt;series&lt;/a&gt; by 3Blue1Brown on Deep Learning if you&apos;re foreign to all these&lt;/b&gt;! Episodes 1-3 offer an enlightening and intuitive perspective of Deep Learning. Episode 4 goes through the calculus behind Gradient Descent, the technique behind the training phase, and might be slightly heavy. If you&apos;re math-averse (though frankly, it&apos;s the notation that confuses people rather than the underlying concepts), feel free to skip it. The first 3 episodes should sufficiently and satisfyingly equip you with a solid grasp.&lt;/p&gt;
-      &lt;p&gt;A short aside on the term &apos;black box&apos;. Not entirely a big fan of the term though I empathise its common usage. Indeed, the wall of numbers in the layers of a neural network can seem intimidating, and we have no robust intuitive explanation why the input magically transforms into the output. But the key insight is to realise that with a suitable loss function, we can, with Gradient Descent, guide the model to tune its weights and biases based on how similar it is to the desired output. &lt;b&gt;How do we know that Gradient Descent will correctly tune the weights?&lt;/b&gt; 
-      &lt;br/&gt;
-      Well, this is where Mathematics enter. We can, mathematically show that &lt;b&gt;Gradient Descent always converges to some local minima&lt;/b&gt;. Some people may lament that a local minimum isn&apos;t the global minimum. &lt;b&gt;But one should question, is the global minimum even desired..?&lt;/b&gt; Recall that optimizing the objective function (used in training) does not always translate to the lowest cost in actual production / testing. More often than not, there exists a &apos;good enough&apos; range of values for the weights to achieve satisfactory performance on the actual cost function. So perhaps, the local minimum found might just fall within this good region, and in some cases, might actually perform better on actual live data than with the weights found from the global minimum.&lt;/p&gt;
-      *-insert objective fn vs cost fn-*
-      &lt;p&gt;One last thing, most people confuse the relationship between Backpropagation and Gradient Descent. Gradient Descent leverages Backpropagation to efficiently compute derivatives (gradients) of the loss function with respect to each tunable weights in the network. Sure, you can opt for a different technique to compute gradients, but it likely won&apos;t be as efficient as Backpropagation (which only require 2 passes!).&lt;/p&gt;
-    &lt;/span&gt;
-&lt;/details&gt;
-&lt;p&gt;&lt;br&gt;&lt;br/&gt;
-The Transformer was introduced in the paper titled &lt;a href=&quot;https://arxiv.org/abs/1706.03762&quot;&gt;“Attention Is All You Need”&lt;/a&gt; by a team of researchers from Google Brain. This groundbreaking paper revolutionized the field of Natural Language Processing, giving rise to various Large Language Models (LLMs) with vast linguistic capabilities - powerful enough to convince some people that a dystopian era of sentient (lol..) robots is looming.&lt;/p&gt;
-&lt;p&gt;Our beloved ChatGPT too, leverages a variant of the original transformer architecture to answer at our beck and call, even silly questions.&lt;/p&gt;
-&lt;details&gt;
-  &lt;summary&gt;Anyway, before we continue our exploration of the transformer architecture from bottom-up, i&apos;d like to try to convince (if you aren&apos;t already) why it shouldn&apos;t be too surprising that an inanimate object can sound so much like a human:&lt;/summary&gt;
-  &lt;span style=&quot;font-size:13px;&quot;&gt;
-    &lt;i&gt;The Gentlemen Bastards&lt;/i&gt; is one of my favourite medieval-fantasy series. It incorporated humour well in the midst of chaos and danger. &lt;i&gt;The First Law&lt;/i&gt; is also another series I greatly enjoyed. The grim fantasy setting and pragmatic characters were something I found oddly amusing. I chuckled at the heroism that often shattered to pieces, but the book also made me genuinely question whether it would be worth living in such a grim world. The authors have a way with words, they brought the characters to life and got me real hooked. But it&apos;s not as if they had actually walked into my study, sat next to me, and read their work aloud with strong passion and intensity to convey every intended nuance. &lt;b&gt;All I did was read a chunk of text&lt;/b&gt;.
-  &lt;/span&gt;
-&lt;/details&gt;
-&lt;p&gt;&lt;br&gt;&lt;/br&gt;
-And turns out, the 2017 paper has cracked the code behind human speech. We can train models to chain the right words, with the right punctuation, the appropriate pauses, and whatnot, altogether to emulate human speech.&lt;/p&gt;
-&lt;p&gt;Let’s explore how it does it :)&lt;/p&gt;
-&lt;h3&gt;Word Embeddings&lt;/h3&gt;
-&lt;p&gt;Machines generally only handle numeric input. So, words must first be converted to some numeric form. A vector of numbers is a natural choice. One common method used in the past is to represent words through &lt;a href=&quot;https://www.youtube.com/watch?v=G2iVj7WKDFk&quot;&gt;one-hot encoding (OHE)&lt;/a&gt;. Already, you can probably sense this isn’t a good choice. For one, the length of the vector has to be the size of your vocabulary, which clearly does not scale well.&lt;/p&gt;
-&lt;details&gt;
-  &lt;summary&gt;Why?&lt;/summary&gt;
-  &lt;span style=&quot;font-size:13px;&quot;&gt;
-    Adding 1 more unique word to the vocabulary means adding 1 more dimension to the representation!
-  &lt;/span&gt;
-&lt;/details&gt;
-One-hot encoded vectors are extremely sparse (each word exists in its own dimension). And it doesn&apos;t quite capture semantic relationship between words that are &apos;closer&apos; in meaning, for instance, male and female vs animal. 
-&lt;p&gt;Thus, the need for word embeddings. Word embeddings are still vectors of numbers, but now, distance between the vectors matter. &lt;b&gt;Think of these vectors as giving coordinates in some high dimensional space (albeit not as high as OHE) where words with similar meanings tend to be closer to each other in that space&lt;/b&gt;. This might sound very intuitive and almost trivial, but you might be surprised to learn that it wasn’t until the mid-2010s that word embeddings received widespread adoption.&lt;/p&gt;
-&lt;p&gt;The implication is that the model can now learn patterns or relationship among words apply it elsewhere. For instance, if the model learns the vector difference (helpful for visualisation, but god knows whether the model learns more fanciful operations instead) between the representations of &lt;em&gt;Man&lt;/em&gt; and &lt;em&gt;Woman&lt;/em&gt;, it could apply and learn &lt;em&gt;King&lt;/em&gt; as to &lt;em&gt;Queen&lt;/em&gt;. &lt;br/&gt;
-As another example, consider &lt;em&gt;Pasta&lt;/em&gt; as to &lt;em&gt;Italy&lt;/em&gt;, and if I ask &lt;em&gt;Ramen&lt;/em&gt; as to &lt;em&gt;??&lt;/em&gt;, you would most likely suggest &lt;em&gt;Japan&lt;/em&gt;. This vector space representation is precisely what we desire to meaningfully capture the words.&lt;/p&gt;
-&lt;details&gt;
-  &lt;summary&gt;How?&lt;/summary&gt;
-  &lt;span style=&quot;font-size:13px;&quot;&gt;
-    &lt;p&gt;There are popular and powerful techniques such as Word2Vec and GloVe that can capture word embeddings very well. If you&apos;re mostly dealing with normal english (and probably other languages) vocabulary, existing pre-trained GloVe and Word2Vec models should already be highly effective. After all, we don&apos;t expect the English Dictionary to change too often.&lt;/p&gt;
-    &lt;p&gt;If you&apos;re interested, Word2Vec employs a shallow neural network (SURPRISE SURPRISE..) architecture to learn word embeddings. GloVe obtained embeddings differently by calculating global co-occurrence matrix. Yes.. fancy terms, feel free to read up.&lt;/p&gt;
-  &lt;/span&gt;
-&lt;/details&gt;
-&lt;h3&gt;Positional Encodings&lt;/h3&gt;
-&lt;h3&gt;Tokenization&lt;/h3&gt;
-&lt;p&gt;I’ve been casually assuming the model knows how to parse a sentence into individual words, and very naturally such that the individual ‘words’ align with the words in our english language vocabulary. This isn’t always the case. A more appropriate terminology would be ‘tokens’. A token could be a word or little pieces of words that are commonly used. This offers greater flexibility. For instance, the model might find it more helpful to have &lt;em&gt;‘-ing’&lt;/em&gt; as a token rather than have to separately capture &lt;em&gt;‘eating’&lt;/em&gt; and &lt;em&gt;‘playing’&lt;/em&gt; on top of &lt;em&gt;‘eat’&lt;/em&gt; and &lt;em&gt;‘play’&lt;/em&gt;.&lt;/p&gt;
-&lt;p&gt;In practice, we often use some popular tokenizer from a Library (e.g. NLTK) to parse the corpus of text. Embeddings are then computed from these tokens found. The collection of all tokens is your dictionary (aka vocabulary).&lt;/p&gt;
-&lt;h3&gt;The Secret Sauce: Pay Attention!&lt;/h3&gt;
-&lt;h3&gt;Trusty-old Softmax&lt;/h3&gt;
-&lt;h2&gt;Heart of the Transformer: Self-Attention&lt;/h2&gt;
-&lt;h2&gt;Different Architectures&lt;/h2&gt;
-&lt;h3&gt;Encoder-Decoder&lt;/h3&gt;
-&lt;h3&gt;Encoder-Only&lt;/h3&gt;
-&lt;h3&gt;Decoder-Only&lt;/h3&gt;
-&lt;h2&gt;Heck, they are all the same!&lt;/h2&gt;</content:encoded></item><item><title><![CDATA[Monthly Diaries Didn't Last.. Oops]]></title><description><![CDATA[I’m back Vanished for a little while, but i’m glad Y3S1 is wrapping up. A much-needed winter break is ahead, though it’s packed with…]]></description><link>https://4ndrelim.github.io/blog/vanished/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/vanished/</guid><pubDate>Fri, 08 Dec 2023 03:23:00 GMT</pubDate><content:encoded>&lt;style&gt;
+    &lt;/span&gt;&lt;/p&gt;</content:encoded></item><item><title><![CDATA[Monthly Diaries Didn't Last.. Oops]]></title><description><![CDATA[I’m back Vanished for a little while, but i’m glad Y3S1 is wrapping up. A much-needed winter break is ahead, though it’s packed with…]]></description><link>https://4ndrelim.github.io/blog/vanished/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/vanished/</guid><pubDate>Fri, 08 Dec 2023 03:23:00 GMT</pubDate><content:encoded>&lt;style&gt;
 .thoughts {
     color: #4682B4; /* SteelBlue */
 }
@@ -3334,10 +3095,74 @@ How selfish of a man I might become.
   &lt;/a&gt;
     &lt;/span&gt;
   &lt;em&gt;Another picture of Dior because how can you possibly resist?&lt;/em&gt;
-&lt;/div&gt;</content:encoded></item><item><title><![CDATA[Many More To Come!]]></title><description><![CDATA[gang It’s Finally Time The past 1.5 months had been a real scramble - juggling between heavy academic workload and a vibrant campus life…]]></description><link>https://4ndrelim.github.io/blog/many-more-to-come/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/many-more-to-come/</guid><pubDate>Sun, 01 Oct 2023 05:23:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;img src=&quot;/d82ab68f9a864a0552d4111d67997457/the_gang.jpg&quot; alt=&quot;gang&quot;&gt;&lt;/p&gt;
+&lt;/div&gt;</content:encoded></item><item><title><![CDATA[Many More To Come!]]></title><description><![CDATA[It’s Finally Time The past 1.5 months had been a real scramble - juggling between heavy academic workload and a vibrant campus life…]]></description><link>https://4ndrelim.github.io/blog/many-more-to-come/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/many-more-to-come/</guid><pubDate>Sun, 01 Oct 2023 05:23:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;span
+      class=&quot;gatsby-resp-image-wrapper&quot;
+      style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 590px; margin: 0 0 30px;&quot;
+    &gt;
+      &lt;a
+    class=&quot;gatsby-resp-image-link&quot;
+    href=&quot;/static/d82ab68f9a864a0552d4111d67997457/857b3/the_gang.jpg&quot;
+    style=&quot;display: block&quot;
+    target=&quot;_blank&quot;
+    rel=&quot;noopener&quot;
+  &gt;
+    &lt;span
+    class=&quot;gatsby-resp-image-background-image&quot;
+    style=&quot;padding-bottom: 66.89189189189189%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAANABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIEAf/EABUBAQEAAAAAAAAAAAAAAAAAAAEA/9oADAMBAAIQAxAAAAFtkcawI//EABkQAQADAQEAAAAAAAAAAAAAAAEAAhESIf/aAAgBAQABBQKxHCdM2D4Urn//xAAUEQEAAAAAAAAAAAAAAAAAAAAQ/9oACAEDAQE/AT//xAAUEQEAAAAAAAAAAAAAAAAAAAAQ/9oACAECAQE/AT//xAAZEAACAwEAAAAAAAAAAAAAAAAAEAEhUWH/2gAIAQEABj8CWrhFH//EAB0QAAICAQUAAAAAAAAAAAAAAAABESFRMUFhcYH/2gAIAQEAAT8hy1W418yYvRN9cjGmlqUDLm0xk//aAAwDAQACAAMAAAAQ2B//xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAgBAwEBPxCq/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAER/9oACAECAQE/EJGP/8QAHRABAQACAQUAAAAAAAAAAAAAAREAITFBUcHh8f/aAAgBAQABPxCKMAheBv7iPVjNWJiroDs1lvLCMVuFjFWKGzxluILPXP/Z&apos;); background-size: cover; display: block;&quot;
+  &gt;&lt;/span&gt;
+  &lt;img
+        class=&quot;gatsby-resp-image-image&quot;
+        alt=&quot;gang&quot;
+        title=&quot;&quot;
+        src=&quot;/static/d82ab68f9a864a0552d4111d67997457/1c72d/the_gang.jpg&quot;
+        srcset=&quot;/static/d82ab68f9a864a0552d4111d67997457/a80bd/the_gang.jpg 148w,
+/static/d82ab68f9a864a0552d4111d67997457/1c91a/the_gang.jpg 295w,
+/static/d82ab68f9a864a0552d4111d67997457/1c72d/the_gang.jpg 590w,
+/static/d82ab68f9a864a0552d4111d67997457/a8a14/the_gang.jpg 885w,
+/static/d82ab68f9a864a0552d4111d67997457/fbd2c/the_gang.jpg 1180w,
+/static/d82ab68f9a864a0552d4111d67997457/857b3/the_gang.jpg 6000w&quot;
+        sizes=&quot;(max-width: 590px) 100vw, 590px&quot;
+        style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot;
+        loading=&quot;lazy&quot;
+        decoding=&quot;async&quot;
+      /&gt;
+  &lt;/a&gt;
+    &lt;/span&gt;&lt;/p&gt;
 &lt;h2&gt;It’s Finally Time&lt;/h2&gt;
 &lt;p&gt;The past 1.5 months had been a real scramble - juggling between heavy academic workload and a vibrant campus life. Actually, life outside school work was pretty much just kickstarting this pilot outdoor climbing venture. Fortunately, sign-ups were strong, people were excited, and (acquiring) logistics didn’t prove to be too big of an issue - we essentially lugged our whole storeroom with us. Overall, i’d say its a pretty successful trip - nice rocks, tricky routes, and wonderful companions (most importantly, nobody died.. *_*).&lt;/p&gt;
-&lt;p&gt;&lt;img src=&quot;/34bd30d7415447fbbc3a9a4551f58a74/rope.jpg&quot; alt=&quot;rope&quot;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;span
+      class=&quot;gatsby-resp-image-wrapper&quot;
+      style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 590px; margin: 0 0 30px;&quot;
+    &gt;
+      &lt;a
+    class=&quot;gatsby-resp-image-link&quot;
+    href=&quot;/static/34bd30d7415447fbbc3a9a4551f58a74/857b3/rope.jpg&quot;
+    style=&quot;display: block&quot;
+    target=&quot;_blank&quot;
+    rel=&quot;noopener&quot;
+  &gt;
+    &lt;span
+    class=&quot;gatsby-resp-image-background-image&quot;
+    style=&quot;padding-bottom: 66.89189189189189%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAANABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAEDAv/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/aAAwDAQACEAMQAAAB1WDxUMP/xAAaEAACAwEBAAAAAAAAAAAAAAABAgADIRES/9oACAEBAAEFAq1UBowXrjBZnqf/xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAgBAwEBPwFX/8QAFBEBAAAAAAAAAAAAAAAAAAAAEP/aAAgBAgEBPwE//8QAGBAAAwEBAAAAAAAAAAAAAAAAAAEhAhD/2gAIAQEABj8CivKhaGVH/8QAGxAAAwACAwAAAAAAAAAAAAAAAAERITFRYXH/2gAIAQEAAT8h0g4MpKZGcNvwvZGpodBqnUbP/9oADAMBAAIAAwAAABD8z//EABcRAAMBAAAAAAAAAAAAAAAAAAABESH/2gAIAQMBAT8QbmEH/8QAFxEBAQEBAAAAAAAAAAAAAAAAAQARYf/aAAgBAgEBPxA5aF//xAAcEAEBAAMAAwEAAAAAAAAAAAABEQAhMVFhcaH/2gAIAQEAAT8QIqRihrfr5rEKqYzv7lK4DaHAPTgmlPGNkpwXnzCQqt3mf//Z&apos;); background-size: cover; display: block;&quot;
+  &gt;&lt;/span&gt;
+  &lt;img
+        class=&quot;gatsby-resp-image-image&quot;
+        alt=&quot;rope&quot;
+        title=&quot;&quot;
+        src=&quot;/static/34bd30d7415447fbbc3a9a4551f58a74/1c72d/rope.jpg&quot;
+        srcset=&quot;/static/34bd30d7415447fbbc3a9a4551f58a74/a80bd/rope.jpg 148w,
+/static/34bd30d7415447fbbc3a9a4551f58a74/1c91a/rope.jpg 295w,
+/static/34bd30d7415447fbbc3a9a4551f58a74/1c72d/rope.jpg 590w,
+/static/34bd30d7415447fbbc3a9a4551f58a74/a8a14/rope.jpg 885w,
+/static/34bd30d7415447fbbc3a9a4551f58a74/fbd2c/rope.jpg 1180w,
+/static/34bd30d7415447fbbc3a9a4551f58a74/857b3/rope.jpg 6000w&quot;
+        sizes=&quot;(max-width: 590px) 100vw, 590px&quot;
+        style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot;
+        loading=&quot;lazy&quot;
+        decoding=&quot;async&quot;
+      /&gt;
+  &lt;/a&gt;
+    &lt;/span&gt;&lt;/p&gt;
 &lt;h2&gt;Lovely rocks&lt;/h2&gt;
 &lt;p&gt;Some routes were challenging. Personally, i’m still stuck at 6B. I can flash and perhaps on-site 6As and 6A+s fine but 6Bs might prove a little problematic and i’d certainly need rest points for 6B+ routes. Not really a climber to be reckoned with but hey, we pick our battles and mine lies elsewhere.. &lt;br&gt;Anyway, here are some sick climbing shots:&lt;/p&gt;
 &lt;div style=&quot;display: flex; gap: 10px; justify-content: center;&quot;&gt;
@@ -3366,15 +3191,110 @@ How selfish of a man I might become.
   &lt;/figure&gt;
 &lt;/div&gt;
 &lt;p&gt;Rocks here aren’t as pretty as the ones you’ll find in Krabi but I think there’s a nice variety with varying degrees of difficulty — ample and convenient for your average Singaporean climber and his gang of buddies.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&quot;/216793d5f8fca933b55f7184fc2f7653/climb.jpg&quot; alt=&quot;some climbers&quot;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;span
+      class=&quot;gatsby-resp-image-wrapper&quot;
+      style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 590px; margin: 0 0 30px;&quot;
+    &gt;
+      &lt;a
+    class=&quot;gatsby-resp-image-link&quot;
+    href=&quot;/static/216793d5f8fca933b55f7184fc2f7653/6a068/climb.jpg&quot;
+    style=&quot;display: block&quot;
+    target=&quot;_blank&quot;
+    rel=&quot;noopener&quot;
+  &gt;
+    &lt;span
+    class=&quot;gatsby-resp-image-background-image&quot;
+    style=&quot;padding-bottom: 133.1081081081081%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAbABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMBAgQF/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgAB/9oADAMBAAIQAxAAAAGNmFp3sHLEc0OUVUuV/8QAGhAAAgMBAQAAAAAAAAAAAAAAAQIAAxESMf/aAAgBAQABBQJWRzXbyYFJOHFdlGNgY50saD2utHH/xAAWEQADAAAAAAAAAAAAAAAAAAAAEBH/2gAIAQMBAT8BI//EABYRAAMAAAAAAAAAAAAAAAAAAAAQEv/aAAgBAgEBPwEp/wD/xAAeEAACAQQDAQAAAAAAAAAAAAAAEQECECFBEjEysf/aAAgBAQAGPwJHHXy3owKKkdwLZm0jqhyz/8QAHRAAAwEAAgMBAAAAAAAAAAAAAAERITFREGFxgf/aAAgBAQABPyGj7CU7vFeGBjYN3EmiLqLtUTulq9FOm9bSEqP6YFX6DyqD/9oADAMBAAIAAwAAABB0LLL/xAAXEQADAQAAAAAAAAAAAAAAAAAAAREQ/9oACAEDAQE/EGqXkZ//xAAWEQEBAQAAAAAAAAAAAAAAAAAAARH/2gAIAQIBAT8QlxhGv//EAB8QAQADAAIBBQAAAAAAAAAAAAEAESExgVFhcZHB0f/aAAgBAQABPxBkQvr6w1amx5V4L4lJG1FBYOe47VgpWsDWQwvhK4BW1M8O4op1nCzk9yIANGjCRRhh1UsNDh3v8iGQrVZ//9k=&apos;); background-size: cover; display: block;&quot;
+  &gt;&lt;/span&gt;
+  &lt;img
+        class=&quot;gatsby-resp-image-image&quot;
+        alt=&quot;some climbers&quot;
+        title=&quot;&quot;
+        src=&quot;/static/216793d5f8fca933b55f7184fc2f7653/1c72d/climb.jpg&quot;
+        srcset=&quot;/static/216793d5f8fca933b55f7184fc2f7653/a80bd/climb.jpg 148w,
+/static/216793d5f8fca933b55f7184fc2f7653/1c91a/climb.jpg 295w,
+/static/216793d5f8fca933b55f7184fc2f7653/1c72d/climb.jpg 590w,
+/static/216793d5f8fca933b55f7184fc2f7653/a8a14/climb.jpg 885w,
+/static/216793d5f8fca933b55f7184fc2f7653/6a068/climb.jpg 960w&quot;
+        sizes=&quot;(max-width: 590px) 100vw, 590px&quot;
+        style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot;
+        loading=&quot;lazy&quot;
+        decoding=&quot;async&quot;
+      /&gt;
+  &lt;/a&gt;
+    &lt;/span&gt;&lt;/p&gt;
 &lt;h2&gt;Some fun shots&lt;/h2&gt;
 &lt;p&gt;Food and transport there is &lt;strong&gt;really, really cheap&lt;/strong&gt;. We travelled around by grab and a 20-minute ride to Batu Caves from our hotel, split among 4-5 costs us a measly 2-3SGD each. We had 2 full days of climbing and pretty much got our lunch and teabreak with GrabFood as well. Not just affordable, but extremely convenient, helps us focus more on our climbs haha. Food served right after descent is especially scrumptious.&lt;/p&gt;
 &lt;p&gt;(p.s. Also, KFC in Malaysia does taste better.. :O)&lt;/p&gt;
-&lt;p&gt;&lt;img src=&quot;/73438a3018c8673fe8b2f692f7b1806e/tea.jpg&quot; alt=&quot;milk_tea&quot;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;span
+      class=&quot;gatsby-resp-image-wrapper&quot;
+      style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 590px; margin: 0 0 30px;&quot;
+    &gt;
+      &lt;a
+    class=&quot;gatsby-resp-image-link&quot;
+    href=&quot;/static/73438a3018c8673fe8b2f692f7b1806e/d2602/tea.jpg&quot;
+    style=&quot;display: block&quot;
+    target=&quot;_blank&quot;
+    rel=&quot;noopener&quot;
+  &gt;
+    &lt;span
+    class=&quot;gatsby-resp-image-background-image&quot;
+    style=&quot;padding-bottom: 75%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAPABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAECA//EABYBAQEBAAAAAAAAAAAAAAAAAAEAAv/aAAwDAQACEAMQAAABVKsNGQ3/xAAbEAEAAgIDAAAAAAAAAAAAAAABAAIDERITMf/aAAgBAQABBQIq68oc4L14gyTVbz//xAAUEQEAAAAAAAAAAAAAAAAAAAAQ/9oACAEDAQE/AT//xAAWEQEBAQAAAAAAAAAAAAAAAAABEBH/2gAIAQIBAT8BXJ//xAAdEAACAgEFAAAAAAAAAAAAAAAAAQIxERITITJx/9oACAEBAAY/Aks2endI3JVRKfJnUf/EABsQAQADAQADAAAAAAAAAAAAAAEAESExQVHB/9oACAEBAAE/IXZzZr1Ab88IiZZ2uxnETiUUZ4XH7A5P/9oADAMBAAIAAwAAABCk7//EABYRAQEBAAAAAAAAAAAAAAAAAAEAEf/aAAgBAwEBPxANsb//xAAXEQEAAwAAAAAAAAAAAAAAAAAAASEx/9oACAECAQE/ENEqf//EABwQAQEAAgMBAQAAAAAAAAAAAAERACExQWFRcf/aAAgBAQABPxB7AHSAe4PClVVung+ZyKlSxm4xw1qXesiqCCkndSy/mJ604j3xrP/Z&apos;); background-size: cover; display: block;&quot;
+  &gt;&lt;/span&gt;
+  &lt;img
+        class=&quot;gatsby-resp-image-image&quot;
+        alt=&quot;milk_tea&quot;
+        title=&quot;&quot;
+        src=&quot;/static/73438a3018c8673fe8b2f692f7b1806e/1c72d/tea.jpg&quot;
+        srcset=&quot;/static/73438a3018c8673fe8b2f692f7b1806e/a80bd/tea.jpg 148w,
+/static/73438a3018c8673fe8b2f692f7b1806e/1c91a/tea.jpg 295w,
+/static/73438a3018c8673fe8b2f692f7b1806e/1c72d/tea.jpg 590w,
+/static/73438a3018c8673fe8b2f692f7b1806e/a8a14/tea.jpg 885w,
+/static/73438a3018c8673fe8b2f692f7b1806e/fbd2c/tea.jpg 1180w,
+/static/73438a3018c8673fe8b2f692f7b1806e/d2602/tea.jpg 4032w&quot;
+        sizes=&quot;(max-width: 590px) 100vw, 590px&quot;
+        style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot;
+        loading=&quot;lazy&quot;
+        decoding=&quot;async&quot;
+      /&gt;
+  &lt;/a&gt;
+    &lt;/span&gt;&lt;/p&gt;
 &lt;br/&gt;
 &lt;h2&gt;Here’s a short summary of what I did:&lt;/h2&gt;
 &lt;p&gt;I ate alot.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&quot;/f1a7c27ec74faef31d9aab4fe8f0d307/food.jpg&quot; alt=&quot;satay&quot;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;span
+      class=&quot;gatsby-resp-image-wrapper&quot;
+      style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 590px; margin: 0 0 30px;&quot;
+    &gt;
+      &lt;a
+    class=&quot;gatsby-resp-image-link&quot;
+    href=&quot;/static/f1a7c27ec74faef31d9aab4fe8f0d307/d2602/food.jpg&quot;
+    style=&quot;display: block&quot;
+    target=&quot;_blank&quot;
+    rel=&quot;noopener&quot;
+  &gt;
+    &lt;span
+    class=&quot;gatsby-resp-image-background-image&quot;
+    style=&quot;padding-bottom: 75%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAPABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEAf/EABUBAQEAAAAAAAAAAAAAAAAAAAMC/9oADAMBAAIQAxAAAAHUqpO6Boof/8QAGxAAAgIDAQAAAAAAAAAAAAAAAAIBAxESIRP/2gAIAQEAAQUCeyVFs2nxwN0rqlRY5//EABYRAQEBAAAAAAAAAAAAAAAAAAEAEv/aAAgBAwEBPwFQtN//xAAWEQEBAQAAAAAAAAAAAAAAAAAAARH/2gAIAQIBAT8BjI//xAAbEAACAQUAAAAAAAAAAAAAAAAAEQECECIxMv/aAAgBAQAGPwJEOlwYJEPo1b//xAAbEAADAQADAQAAAAAAAAAAAAABESEAMUFRof/aAAgBAQABPyF5wXeEsGNlwD2Lw8gFTXOFXr0s+7//2gAMAwEAAgADAAAAEDs//8QAGBEAAwEBAAAAAAAAAAAAAAAAAAERMUH/2gAIAQMBAT8QUR6R4f/EABcRAQEBAQAAAAAAAAAAAAAAAAEAESH/2gAIAQIBAT8QCqlp2//EABwQAQACAwEBAQAAAAAAAAAAAAERIQBRgTFBsf/aAAgBAQABPxBNRqnXh8cEY5IPGzeTQg1JW657xYoK3F+mNMb2/Ma5+4i0GZshn//Z&apos;); background-size: cover; display: block;&quot;
+  &gt;&lt;/span&gt;
+  &lt;img
+        class=&quot;gatsby-resp-image-image&quot;
+        alt=&quot;satay&quot;
+        title=&quot;&quot;
+        src=&quot;/static/f1a7c27ec74faef31d9aab4fe8f0d307/1c72d/food.jpg&quot;
+        srcset=&quot;/static/f1a7c27ec74faef31d9aab4fe8f0d307/a80bd/food.jpg 148w,
+/static/f1a7c27ec74faef31d9aab4fe8f0d307/1c91a/food.jpg 295w,
+/static/f1a7c27ec74faef31d9aab4fe8f0d307/1c72d/food.jpg 590w,
+/static/f1a7c27ec74faef31d9aab4fe8f0d307/a8a14/food.jpg 885w,
+/static/f1a7c27ec74faef31d9aab4fe8f0d307/fbd2c/food.jpg 1180w,
+/static/f1a7c27ec74faef31d9aab4fe8f0d307/d2602/food.jpg 4032w&quot;
+        sizes=&quot;(max-width: 590px) 100vw, 590px&quot;
+        style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot;
+        loading=&quot;lazy&quot;
+        decoding=&quot;async&quot;
+      /&gt;
+  &lt;/a&gt;
+    &lt;/span&gt;&lt;/p&gt;
 &lt;br/&gt;
 &lt;p&gt;Fell alot too.&lt;/p&gt;
 &lt;div style=&quot;width: 50%; height: auto;&quot;&gt;
