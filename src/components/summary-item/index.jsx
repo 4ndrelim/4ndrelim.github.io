@@ -3,28 +3,46 @@ import React from 'react';
 
 const classes = {
   wrapper: 'mb-6',
-  name: 'font-semibold text-gray-900 pb-1',
-  description: 'text-md text-gray-600 font-light',
+  // Small line above the name, e.g. "Dec 2025 · 12 min read" for posts
+  meta: 'mb-[0.2rem] text-[0.7rem] font-normal uppercase tracking-[0.1em] leading-[1.4] text-muted',
+  // Name and date share a line from 640px up; on phones the date goes underneath
+  nameRow: 'sm:flex sm:items-baseline sm:justify-between sm:gap-6',
+  name: 'font-semibold text-ink pb-1',
+  linkedName: 'hover:underline hover:text-accent hover:decoration-accent',
+  date: 'pb-1 text-[0.8rem] font-normal text-muted whitespace-nowrap',
+  description: 'text-secondary font-light',
 };
 
-const SummaryItem = ({ name, description, link = false, internal = false }) => {
-  let linkContent;
-  if (internal) {
-    linkContent = <Link to={link}>{name}</Link>;
-  } else {
-    linkContent = <a href={link}>{name}</a>;
+const SummaryItem = ({ name, description, link, internal = false, meta, date }) => {
+  let title = name;
+  if (link) {
+    title = internal ? <Link to={link}>{name}</Link> : <a href={link}>{name}</a>;
   }
+
+  const heading = (
+    <h3 className={`${classes.name} ${link ? classes.linkedName : ''}`}>
+      {title}
+    </h3>
+  );
 
   return (
     <div className={classes.wrapper}>
-      <h3
-        className={`${classes.name} ${
-          link ? 'hover:underline hover:text-black' : ''
-        }`}
-      >
-        {link ? linkContent : name}
-      </h3>
-      <p className={classes.description}>{description.split('\n').map((line, idx, array) => (<p>{line}</p>))}</p>
+      {meta && <p className={classes.meta}>{meta}</p>}
+      {date ? (
+        <div className={classes.nameRow}>
+          {heading}
+          <p className={classes.date}>{date}</p>
+        </div>
+      ) : (
+        heading
+      )}
+      {description && (
+        <div className={classes.description}>
+          {description.split('\n').map((line, index) => (
+            <p key={index}>{line}</p>
+          ))}
+        </div>
+      )}
     </div>
   );
 };

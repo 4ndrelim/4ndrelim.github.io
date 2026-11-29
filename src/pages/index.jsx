@@ -1,50 +1,51 @@
-import { graphql } from 'gatsby';
-import get from 'lodash/get';
+import { graphql, Link } from 'gatsby';
 import React from 'react';
 
 import Header from '../components/header';
 import Layout from '../components/layout';
 import SectionAbout from '../components/section-about';
-import SectionBlog from '../components/section-blog';
-import SectionExperience from '../components/section-experience';
-import SectionProjects from '../components/section-projects';
-import SectionSkills from '../components/section-skills';
-import SEO from '../components/seo';
+import SectionList, { postToItem } from '../components/section-list';
+import Seo from '../components/seo';
 
 const Index = ({ data }) => {
-  const about = get(data, 'site.siteMetadata.about', false);
-  const projects = get(data, 'site.siteMetadata.projects', false);
-  const posts = data.allMarkdownRemark.edges;
-  const experience = get(data, 'site.siteMetadata.experience', false);
-  const skills = get(data, 'site.siteMetadata.skills', false);
-  const noBlog = !posts || !posts.length;
+  const metadata = data.site.siteMetadata;
+  const { about, projects, experience, skills } = metadata;
+  const posts = data.allMarkdownRemark.nodes.map(postToItem);
 
   return (
     <Layout>
-      <SEO />
-      <Header metadata={data.site.siteMetadata} noBlog={noBlog} />
+      <Header metadata={metadata} isHome />
       {about && <SectionAbout about={about} />}
-      {projects && projects.length && <SectionProjects projects={projects} />}
-      {experience && experience.length && (
-        <SectionExperience experience={experience} />
+      {projects?.length > 0 && <SectionList title="Ongoing" items={projects} />}
+      {experience?.length > 0 && (
+        <SectionList title="Experience" items={experience} />
       )}
-      {!noBlog && <SectionBlog posts={posts} />}
-      {skills && skills.length && <SectionSkills skills={skills} />}
+      {posts.length > 0 && (
+        <SectionList title="Latest Posts" items={posts} internal>
+          {posts.length >= 5 && (
+            <Link className="text-sm text-accent hover:underline" to="/blog">
+              View all posts &rarr;
+            </Link>
+          )}
+        </SectionList>
+      )}
+      {skills?.length > 0 && <SectionList title="Skills" items={skills} />}
     </Layout>
   );
 };
 
 export default Index;
 
+export const Head = () => <Seo />;
+
+// $hiddenDrafts is set in gatsby-node.js (onCreatePage)
 export const pageQuery = graphql`
-  query {
+  query ($hiddenDrafts: [Boolean]) {
     site {
       siteMetadata {
         name
-        title
         description
         about
-        author
         email
         github
         linkedin
@@ -56,6 +57,7 @@ export const pageQuery = graphql`
         }
         experience {
           name
+          date
           description
           link
         }
@@ -66,20 +68,20 @@ export const pageQuery = graphql`
       }
     }
     allMarkdownRemark(
-      sort: { fields: [frontmatter___date], order: DESC }
+      filter: { frontmatter: { draft: { nin: $hiddenDrafts } } }
+      sort: { frontmatter: { date: DESC } }
       limit: 5
     ) {
-      edges {
-        node {
-          excerpt
-          fields {
-            slug
-          }
-          frontmatter {
-            date(formatString: "MMMM DD, YYYY")
-            title
-            description
-          }
+      nodes {
+        fields {
+          slug
+        }
+        timeToRead
+        frontmatter {
+          title
+          description
+          date(formatString: "MMM YYYY")
+          draft
         }
       }
     }

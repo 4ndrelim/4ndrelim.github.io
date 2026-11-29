@@ -1,20 +1,17 @@
 import React from 'react';
 
+import categories from '../../categories';
+
+// The tabs sit in the text column, right above the list of posts.
 const classes = {
-  wrapper: 'pt-12 border-b border-gray-300',
-  nav: 'flex flex-wrap gap-4 md:gap-8',
+  wrapper: 'pt-12 md:grid md:grid-cols-page md:gap-x-20',
+  nav: 'flex flex-wrap gap-4 border-b border-line md:col-start-2 md:gap-8',
   navItem: 'pb-2 uppercase tracking-wider font-semibold text-xs cursor-pointer transition-colors whitespace-nowrap',
-  navItemActive: 'text-gray-900 border-b-2 border-gray-900',
-  navItemInactive: 'text-gray-600 hover:text-black',
+  navItemActive: 'text-accent border-b-2 border-accent',
+  navItemInactive: 'text-secondary hover:text-accent',
 };
 
 const CategoryNav = ({ activeCategory, onCategoryChange }) => {
-  const categories = [
-    { id: 'personal', label: 'Personal' },
-    { id: 'readings', label: 'Readings' },
-    { id: 'tech', label: 'Tech' },
-  ];
-
   return (
     <div className={classes.wrapper}>
       <nav className={classes.nav}>

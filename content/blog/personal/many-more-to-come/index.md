@@ -4,12 +4,12 @@ date: "2023-10-01T05:23:00.00Z"
 description: 'Batu Trip 23 Sep - 26 Sep'
 ---
 
-![gang](./the_gang.JPG)
+![gang](./the_gang.jpg)
 
 ## It's Finally Time
 The past 1.5 months had been a real scramble - juggling between heavy academic workload and a vibrant campus life. Actually, life outside school work was pretty much just kickstarting this pilot outdoor climbing venture. Fortunately, sign-ups were strong, people were excited, and (acquiring) logistics didn't prove to be too big of an issue - we essentially lugged our whole storeroom with us. Overall, i'd say its a pretty successful trip - nice rocks, tricky routes, and wonderful companions (most importantly, nobody died.. \*_\*).
 
-![rope](rope.JPG)
+![rope](rope.jpg)
 
 ## Lovely rocks
 Some routes were challenging. Personally, i'm still stuck at 6B. I can flash and perhaps on-site 6As and 6A+s fine but 6Bs might prove a little problematic and i'd certainly need rest points for 6B+ routes. Not really a climber to be reckoned with but hey, we pick our battles and mine lies elsewhere.. <br>Anyway, here are some sick climbing shots:
@@ -25,14 +25,14 @@ Some routes were challenging. Personally, i'm still stuck at 6B. I can flash and
 
 Rocks here aren't as pretty as the ones you'll find in Krabi but I think there's a nice variety with varying degrees of difficulty — ample and convenient for your average Singaporean climber and his gang of buddies.
 
-![some climbers](./climb.JPG)
+![some climbers](./climb.jpg)
 
 ## Some fun shots
 Food and transport there is **really, really cheap**. We travelled around by grab and a 20-minute ride to Batu Caves from our hotel, split among 4-5 costs us a measly 2-3SGD each. We had 2 full days of climbing and pretty much got our lunch and teabreak with GrabFood as well. Not just affordable, but extremely convenient, helps us focus more on our climbs haha. Food served right after descent is especially scrumptious.
 
 (p.s. Also, KFC in Malaysia does taste better.. :O)
 
-![milk_tea](./tea.JPG)
+![milk_tea](./tea.jpg)
 
 <br/>
 
@@ -40,7 +40,7 @@ Food and transport there is **really, really cheap**. We travelled around by gra
 
 I ate alot.
 
-![satay](./food.JPG)
+![satay](./food.jpg)
 
 <br/>
 

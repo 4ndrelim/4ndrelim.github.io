@@ -1,101 +1,93 @@
 const path = require(`path`);
 const { createFilePath } = require(`gatsby-source-filesystem`);
+const categories = require(`./src/categories`);
 
-exports.createPages = async ({ graphql, actions }) => {
-  const { createPage } = actions;
+const categoryIds = categories.map((category) => category.id);
 
-  const blogPost = path.resolve(`./src/templates/blog-post.jsx`);
-  const result = await graphql(
-    `
-      {
-        allMarkdownRemark(
-          sort: { fields: [frontmatter___date], order: DESC }
-          limit: 1000
-        ) {
-          edges {
-            node {
-              fields {
-                slug
-              }
-              frontmatter {
-                title
-              }
-            }
+// Posts with `draft: true` in their frontmatter show up in `npm run develop`
+// but are left out of production builds (`npm run build` / `npm run deploy`).
+const showDrafts = process.env.NODE_ENV !== `production`;
+
+exports.createPages = async ({ graphql, actions, reporter }) => {
+  const result = await graphql(`
+    {
+      allMarkdownRemark {
+        nodes {
+          fields {
+            slug
+          }
+          frontmatter {
+            draft
           }
         }
       }
-    `
-  );
+    }
+  `);
 
   if (result.errors) {
-    throw result.errors;
+    reporter.panicOnBuild(`Could not load blog posts`, result.errors);
+    return;
   }
 
-  // Create blog posts pages.
-  const posts = result.data.allMarkdownRemark.edges;
-
-  posts.forEach((post, index) => {
-    const previous = index === posts.length - 1 ? null : posts[index + 1].node;
-    const next = index === 0 ? null : posts[index - 1].node;
-
-    createPage({
-      path: post.node.fields.slug,
-      component: blogPost,
-      context: {
-        slug: post.node.fields.slug,
-        previous,
-        next,
-      },
+  result.data.allMarkdownRemark.nodes
+    .filter((post) => showDrafts || !post.frontmatter.draft)
+    .forEach((post) => {
+      actions.createPage({
+        path: post.fields.slug,
+        component: path.resolve(`./src/templates/blog-post.jsx`),
+        context: { slug: post.fields.slug },
+      });
     });
+};
+
+// The home page and /blog/ list posts. Their queries filter on `$hiddenDrafts`,
+// so drafts are hidden from those lists in production only.
+exports.onCreatePage = ({ page, actions }) => {
+  if (![`/`, `/blog/`].includes(page.path) || page.context.hiddenDrafts) return;
+
+  actions.deletePage(page);
+  actions.createPage({
+    ...page,
+    context: { ...page.context, hiddenDrafts: showDrafts ? [] : [true] },
   });
 };
 
-exports.onCreateNode = ({ node, actions, getNode }) => {
-  const { createNodeField } = actions;
+// content/blog/<category>/<slug>/index.md is served at /blog/<slug>/
+exports.onCreateNode = ({ node, actions, getNode, reporter }) => {
+  if (node.internal.type !== `MarkdownRemark`) return;
 
-  if (node.internal.type === `MarkdownRemark`) {
-    const filePath = createFilePath({ node, getNode });
-    // filePath format: /personal/hospital/ or /tech/post-name/
+  const [category, ...rest] = createFilePath({ node, getNode })
+    .split(`/`)
+    .filter(Boolean);
 
-    // Extract category from first path segment
-    const pathSegments = filePath.split('/').filter(Boolean);
-    const category = pathSegments[0] || 'personal';
-
-    // Validate category
-    const validCategories = ['personal', 'tech', 'readings'];
-    const validatedCategory = validCategories.includes(category)
-      ? category
-      : 'personal';
-
-    // Create slug WITHOUT category (preserve existing URLs)
-    const postSlug = pathSegments.slice(1).join('/');
-    const slug = `/blog/${postSlug}/`;
-
-    // Add slug field
-    createNodeField({
-      name: `slug`,
-      node,
-      value: slug,
-    });
-
-    // Add category field
-    createNodeField({
-      name: `category`,
-      node,
-      value: validatedCategory,
-    });
+  if (!categoryIds.includes(category)) {
+    reporter.warn(
+      `Blog post in "${category}/" is not in a known category (${categoryIds.join(
+        `, `
+      )}). Treating it as "${categoryIds[0]}". Add new categories in src/categories.js.`
+    );
   }
+
+  actions.createNodeField({
+    node,
+    name: `slug`,
+    value: `/blog/${rest.join(`/`)}/`,
+  });
+  actions.createNodeField({
+    node,
+    name: `category`,
+    value: categoryIds.includes(category) ? category : categoryIds[0],
+  });
 };
 
 exports.createSchemaCustomization = ({ actions }) => {
-  const { createTypes } = actions;
-  const typeDefs = `
+  actions.createTypes(`
     type SiteSiteMetadata {
       siteUrl: String
       name: String
       title: String
       description: String
-      author: String
+      email: String
       github: String
       linkedin: String
       research: String
@@ -108,7 +100,8 @@ exports.createSchemaCustomization = ({ actions }) => {
     type SectionItem {
       name: String!
       description: String!
-      link: String!
+      link: String
+      date: String
     }
 
     type MarkdownRemark implements Node {
@@ -120,12 +113,12 @@ exports.createSchemaCustomization = ({ actions }) => {
       title: String
       description: String
       date: Date @dateformat
+      draft: Boolean
     }
-    
+
     type Fields {
       slug: String
       category: String
     }
-  `;
-  createTypes(typeDefs);
+  `);
 };

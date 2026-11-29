@@ -8,8 +8,6 @@ module.exports = {
     title: `Andre Lin | My Simple Site`,
     // Description that goes under your name in main bio
     description: `Aspiring software engineer and machine learning hobbyist — turning paper to pipeline.`,
-    // Optional: Twitter account handle
-    author: ``,
     // Optional: Email address
     email: `andre_lin@u.nus.edu`,
     // Optional: Github account URL
@@ -44,35 +42,42 @@ module.exports = {
         link: 'https://github.com/4ndrelim/data-structures-and-algorithms/tree/main',
       },
     ],
-    // Optional: List your experience, they must have `name` and `description`. `link` is optional.
+    // Optional: List your experience, they must have `name` and `description`. `link` and `date` are optional.
+    // `date` is shown on the right of the name, exactly as written here.
     experience: [
       {
-        name: 'Software Engineer Intern @ JPMorganChase, June 2025 - August 2025',
+        name: 'Software Engineer Intern @ JPMorganChase',
+        date: 'Jun 2025 – Aug 2025',
         description: 'The bank was in its Agentic AI phase, so I learnt, built, and extended custom MCP integration and validation logic for backend. My primary work was ensuring equity market data was ready for downstream use.',
         link: 'https://www.jpmorganchase.com/',
       },
       {
-        name: 'Software Engineer Intern @ QuantEdge, May 2025 - June 2025',
+        name: 'Software Engineer Intern @ QuantEdge',
+        date: 'May 2025 – Jun 2025',
         description: 'Software Engineering meets Quantitative Trading - Learnt how to support the trading team. Taught me zero-tolerance engineering.',
         link: 'https://www.quantedge.com.sg/',
       },
       {
-        name: 'Backend Engineer Intern @ Apple, January 2025 - May 2025',
+        name: 'Backend Engineer Intern @ Apple',
+        date: 'Jan 2025 – May 2025',
         description: 'Gained practical knowledge on system design and was taught what simple, reliable, sustainable, and fault-tolerant systems look like.',
         link: 'https://www.apple.com/',
       },
       {
-        name: 'Machine Learning Engineer Intern @ Pints.ai (Singapore), August 2024 - December 2024',
+        name: 'Machine Learning Engineer Intern @ Pints.ai (Singapore)',
+        date: 'Aug 2024 – Dec 2024',
         description: 'Worked on finetuning LLMs using data and model parallelism techniques to contend with larger models at lower cost. Also learnt to design, build, and deploy ML pipelines in production. I trace my origins here.',
         link: 'https://www.pints.ai/',
       },
       {
-        name: 'Machine Learning Engineer Intern @ ASTRI (Hong Kong, SAR), June 2024 - August 2024',
+        name: 'Machine Learning Engineer Intern @ ASTRI (Hong Kong, SAR)',
+        date: 'Jun 2024 – Aug 2024',
         description: 'Learnt ML production and deployment lifecycle, and worked on Quant Research projects affiliated with QRT.',
         link: 'https://www.astri.org/',
       },
       {
-        name: 'School of Computing (NUS), August 2022 - August 2024',
+        name: 'School of Computing (NUS)',
+        date: 'Aug 2022 – Aug 2024',
         description: 'Teaching Assistant for CS1010s (Programming Methodology in Python) and CS2040s (Data Structures and Algorithms); Won a teaching excellence award!',
         link: 'https://www.comp.nus.edu.sg/',
       },
@@ -104,15 +109,7 @@ module.exports = {
     ],
   },
   plugins: [
-    `gatsby-plugin-react-helmet`,
     `gatsby-plugin-image`,
-    {
-      resolve: `gatsby-source-filesystem`,
-      options: {
-        name: `images`,
-        path: `${__dirname}/src/images`,
-      },
-    },
     {
       resolve: `gatsby-source-filesystem`,
       options: {
@@ -153,7 +150,6 @@ module.exports = {
         },
       },
     },
-    `gatsby-transformer-sharp`,
     `gatsby-plugin-postcss`,
     {
       resolve: `gatsby-plugin-feed`,
@@ -186,6 +182,7 @@ module.exports = {
             query: `
               {
                 allMarkdownRemark(
+                  filter: { frontmatter: { draft: { ne: true } } }
                   sort: { frontmatter: { date: DESC } }
                 ) {
                   edges {
@@ -203,25 +200,19 @@ module.exports = {
               }
             `,
             output: '/rss.xml',
-            title: "Your Site's RSS Feed",
+            title: "Andre Lin's Blog",
           },
         ],
       },
     },
     {
-      resolve: `gatsby-plugin-google-analytics`,
-      options: {
-        trackingId: `ADD YOUR TRACKING ID HERE`, // Optional Google Analytics
-      },
-    },
-    {
       resolve: `gatsby-plugin-manifest`,
       options: {
-        name: `devfolio`,
-        short_name: `devfolio`,
+        name: `Andre Lin`,
+        short_name: `Andre Lin`,
         start_url: `/`,
-        background_color: `#663399`,
-        theme_color: `#663399`, // This color appears on mobile
+        background_color: `#fdfcf8`, // Cream, the daytime page colour (src/css/index.css)
+        theme_color: `#fdfcf8`, // Tints the browser toolbar on mobile
         display: `minimal-ui`,
         icon: `src/images/icon.png`,
       },

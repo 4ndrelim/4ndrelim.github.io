@@ -1,106 +1,94 @@
 import { graphql } from 'gatsby';
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useEffect, useState } from 'react';
 
-import BlogPosts from '../components/blog-posts';
+import categories from '../categories';
 import CategoryNav from '../components/category-nav';
 import Header from '../components/header';
 import Layout from '../components/layout';
-import SEO from '../components/seo';
-import NotFound from '../pages/404';
+import SectionList, { postToItem } from '../components/section-list';
+import Seo from '../components/seo';
 
-const Index = ({ data }) => {
-  // Parse hash on initial load, default to 'personal'
-  const getInitialCategory = () => {
-    if (typeof window === 'undefined') return 'personal';
-    const hash = window.location.hash.slice(1); // Remove '#'
-    const validCategories = ['personal', 'tech', 'readings'];
-    return validCategories.includes(hash) ? hash : 'personal';
-  };
+const defaultCategory = categories[0].id;
 
-  const [activeCategory, setActiveCategory] = useState(getInitialCategory);
+const categoryFromHash = () => {
+  const hash = window.location.hash.slice(1);
+  return categories.some(({ id }) => id === hash) ? hash : defaultCategory;
+};
 
-  // Handle browser back/forward button
+const Blog = ({ data }) => {
+  // Start on the default tab so the first render matches the pre-built HTML,
+  // then switch to the tab named in the URL (e.g. /blog/#tech) in the browser.
+  const [activeCategory, setActiveCategory] = useState(defaultCategory);
+
   useEffect(() => {
-    const handleHashChange = () => {
-      const hash = window.location.hash.slice(1);
-      const validCategories = ['personal', 'tech', 'readings'];
-      if (validCategories.includes(hash)) {
-        setActiveCategory(hash);
-      }
-    };
-
-    window.addEventListener('hashchange', handleHashChange);
-    return () => window.removeEventListener('hashchange', handleHashChange);
+    const syncWithHash = () => setActiveCategory(categoryFromHash());
+    syncWithHash();
+    // Keeps the tabs in sync with the browser's back/forward buttons
+    window.addEventListener('hashchange', syncWithHash);
+    return () => window.removeEventListener('hashchange', syncWithHash);
   }, []);
 
-  // Update URL hash when category changes
   const handleCategoryChange = (category) => {
     setActiveCategory(category);
     window.history.pushState(null, '', `#${category}`);
   };
 
-  // Filter posts by active category (client-side)
-  const filteredPosts = useMemo(() => {
-    return data.allMarkdownRemark.edges.filter(
-      (edge) => edge.node.fields.category === activeCategory
-    );
-  }, [data.allMarkdownRemark.edges, activeCategory]);
-
-  const noBlog = !data.allMarkdownRemark.edges || !data.allMarkdownRemark.edges.length;
-
-  if (noBlog) {
-    return <NotFound />;
-  }
+  const posts = data.allMarkdownRemark.nodes
+    .filter((post) => post.fields.category === activeCategory)
+    .map(postToItem);
 
   return (
     <Layout>
-      <SEO title="Blog" />
       <Header metadata={data.site.siteMetadata} />
       <CategoryNav
         activeCategory={activeCategory}
         onCategoryChange={handleCategoryChange}
       />
-      {filteredPosts.length > 0 ? (
-        <BlogPosts posts={filteredPosts} />
+      {posts.length > 0 ? (
+        <SectionList title="All Blog Posts" items={posts} internal />
       ) : (
-        <div className="text-gray-600 text-center py-12">
-          No posts in this category yet.
+        <div className="pt-12 md:grid md:grid-cols-page md:gap-x-20">
+          <p className="text-secondary md:col-start-2">
+            No posts in this category yet.
+          </p>
         </div>
       )}
     </Layout>
   );
 };
 
-export default Index;
+export default Blog;
 
+export const Head = () => <Seo title="Blog" />;
+
+// $hiddenDrafts is set in gatsby-node.js (onCreatePage)
 export const pageQuery = graphql`
-  query {
+  query ($hiddenDrafts: [Boolean]) {
     site {
       siteMetadata {
         name
-        title
         description
-        about
-        author
         email
         github
         linkedin
         research
       }
     }
-    allMarkdownRemark(sort: { fields: [frontmatter___date], order: DESC }) {
-      edges {
-        node {
-          excerpt
-          fields {
-            slug
-            category
-          }
-          frontmatter {
-            date(formatString: "MMMM DD, YYYY")
-            title
-            description
-          }
+    allMarkdownRemark(
+      filter: { frontmatter: { draft: { nin: $hiddenDrafts } } }
+      sort: { frontmatter: { date: DESC } }
+    ) {
+      nodes {
+        fields {
+          slug
+          category
+        }
+        timeToRead
+        frontmatter {
+          title
+          description
+          date(formatString: "MMM YYYY")
+          draft
         }
       }
     }

@@ -107,7 +107,7 @@ Anyway, being young in Hong Kong, with stressful days, bustling night life and a
 
 <div style="display: flex; gap: 10px; justify-content: center;">
   <figure style="margin: 0; text-align: center; flex: 1;">
-    <img src="shots.jpg" alt="Shots style="width: 100%;"/>
+    <img src="shots.jpg" alt="Shots" style="width: 100%;"/>
   </figure>
   <figure style="margin: 0; text-align: center; flex: 1;">
     <img src="drunk.jpg" alt="Drunk Rishi" style="width: 100%;"/>

@@ -1,11 +1,13 @@
 import React from 'react';
 
+// A titled section: the title in the left column, the content in the text column
+// (see `grid-cols-page` in tailwind.config.js). Stacked on small screens.
 const classes = {
-  wrapper: 'block pt-12 md:flex',
-  title: 'pb-6 md:w-full md:max-w-150 md:p-0',
+  wrapper: 'block pt-12 md:grid md:grid-cols-page md:gap-x-20',
+  title: 'pb-6 md:p-0',
   heading:
-    'font-xs font-light tracking-widest text-sm text-gray-600 leading-normal uppercase',
-  content: 'flex-none text-lg text-gray-600 font-light md:flex-1 md:pl-20',
+    'font-light tracking-widest text-sm text-secondary leading-normal uppercase',
+  content: 'text-lg text-secondary font-light',
 };
 
 const Section = ({ title, children }) => {
