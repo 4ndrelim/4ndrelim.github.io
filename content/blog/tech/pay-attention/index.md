@@ -38,9 +38,9 @@ draft: true
       RNNs were introduced to address the limitations of traditional ANNs (the standard feed-forward NNs) when it comes to processing sequential data. They do this by introducing a recurrent connection through a hidden state that allows information to flow from one time-step to the next. TThe hidden state maintains some form of internal memory, where the output of each step is fed back as an input to the next step. You can ituitively see how this captures temporal dependency - information from previous steps can be utilized in the prediction of the current step. 
       <br/><br/>
       Below is an illustration of a single RNN unit.
-      <img src='rnn.jpeg'>
+      <photo src="rnn.jpeg" />
       You might notice the recursive nature of RNN. Indeed, this is how information from previous steps are passed down. Here is a RNN unrolled twice. You can think of this as performing prediction (<i>y3</i>) by using data from previous 2 time steps. 
-      <img src='unrolled_rnn.jpeg'>
+      <photo src="unrolled_rnn.jpeg" />
       The observant might find it strange that <i>y1</i> and <i>y2</i> isn't used in the prediction of the output. Indeed it isn't, but they still contribute to training through computation of loss.
       <br/><br/>
       There are some things worth emphasizing:
@@ -57,7 +57,7 @@ draft: true
         <li>Illustration below shows a multi-layer RNN architecture. Note that each hidden state can be influenced by other hidden states in the previous time step (even though the diagram doesn't seem to suggest it). So, we will have a weight matrix between hidden states. Which means the number of weights grows quadratically with the number of hidden states.</li>
       </ol>
       <div style="width: 30%; height: auto; margin: 0 auto;">
-          <img src="multirnn.png" alt="multi-layer RNN architecture" style="width: 100%; height: auto;">
+          <photo src="multirnn.png" alt="multi-layer RNN architecture" size="full" />
           <p style="text-align: center;"><small>Image credit: d2l.ai</small></p>
       </div>
     </span>
@@ -86,7 +86,7 @@ Rcurrent Neural Networks (RNNs) were among the first architectures to process se
         <br/><br/>
         Perhaps the first realization to have is that LSTM is motivated by the issues of exploding/vanishing gradient problem in vanilla RNN. And the key novelty here is the introduction of two separate paths - long-term and short-term memory. 
         <div style="width: 50%; height: auto; margin: 0 auto;">
-          <img src="long_short_mem.png" alt="Long and short term memory" style="width: 100%; height: auto;">
+          <photo src="long_short_mem.png" alt="Long and short term memory" size="full" />
         </div>
         <ul style=>
             <li><strong>Long-term (represented by the green line):</strong> It can be modified by multiplication and summation but notice that there aren't any weights that can modify it. <strong>This is how LSTM mitigates the issue that plagued vanilla RNN</strong> - the lack of weights allow past inputs to flow through a series of unrolled units <strong>without causing the gradient to explode or vanish</strong>.</li>
@@ -96,7 +96,7 @@ Rcurrent Neural Networks (RNNs) were among the first architectures to process se
         <ol>
           <li><strong>The Forget Gate: </strong>This module determines the % of long-term memory to retain. It computes a weighted sum (e.g. with weights 2.7 and 1.63 in the diagram) of the short-term memory and input, then passes the result through a sigmoid activation. This is a common approach in ML for regulating information flow - using sigmoid whose output is <strong>constrained to be between 0 and 1</strong> to control the <strong>proportion of information that is kept</strong>.
             <div style="width: 60%; height: auto; margin: 0 auto;">
-              <img src="forget_gate.png" alt="Forget gate" style="width: 100%; height: auto;">
+              <photo src="forget_gate.png" alt="Forget gate" size="full" />
             </div>
           </li>
           <br/>
@@ -104,7 +104,7 @@ Rcurrent Neural Networks (RNNs) were among the first architectures to process se
           The computation for the candidate long-term value is simiarly based on a weighted sum (e.g. with weights 1.41 and 0.94), but the activation function used here is TanH. <br/>
           <strong>How to determine the proportion of the candidate value?</strong> We do the exact same method of taking weighted sums and sigmoid activation as we had done before. 
             <div style="width: 60%; height: auto; margin: 0 auto;">
-              <img src="input_gate.png" alt="Input gate" style="width: 100%; height: auto;">
+              <photo src="input_gate.png" alt="Input gate" size="full" />
             </div>
           </li>
           <br/>
@@ -112,7 +112,7 @@ Rcurrent Neural Networks (RNNs) were among the first architectures to process se
           It first computes a candidate short-term memory (e.g. 0.99 in the diagram) by applying TanH activation to the long-term memory. <br/>
           The proportion (e.g. also 0.99 in the diagram) of the candidate value to be used is computed similarly to the other gates. As a reminder, this process of determining the percentage of memory retention <strong>follows the same computational structure across all gates</strong>.
           <div style="width: 60%; height: auto; margin: 0 auto;">
-            <img src="output_gate.png" alt="Output gate" style="width: 100%; height: auto;">
+            <photo src="output_gate.png" alt="Output gate" size="full" />
           </div>
           </li>
         </ol>

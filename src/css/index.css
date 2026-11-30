@@ -62,6 +62,22 @@
     margin-bottom: 1.3em;
   }
 
+  /* So ordinary lines end more evenly, a long word (7+ letters) at the end of a line may
+     break with a hyphen, keeping at least 3 letters on each side. The words in the posts
+     don't change. Safari ignores hyphenate-limit-chars, so it gets the 3-letter minimums
+     through its own -webkit-hyphenate-limit-* properties. Centred lines
+     (<p align="center">) are left whole. The text in dropdowns (the <span> inside a
+     <details>) is included. Needs <html lang="en"> (components/seo). */
+  .blog-content p:not([align]):not([style*='text-align']),
+  .blog-content li,
+  .blog-content details > span {
+    -webkit-hyphens: auto;
+    hyphens: auto;
+    hyphenate-limit-chars: 7 3 3;
+    -webkit-hyphenate-limit-before: 3;
+    -webkit-hyphenate-limit-after: 3;
+  }
+
   .blog-content ul,
   .blog-content ol {
     margin: 0 0 1.3em 1.4em;
@@ -135,9 +151,182 @@
     @apply my-6 border-line;
   }
 
+  /* Dropdowns (<details> with a <summary> title). A small chevron before the title
+     points down when open, and the open content sits beside a thin line, like the
+     Contents list. A dropdown has the same space after it as a paragraph, so a <br>
+     right after one (once needed for that space) is hidden. */
+  .blog-content details {
+    margin-bottom: 1.3em;
+  }
+
+  .blog-content details + br {
+    display: none;
+  }
+
+  .blog-content details > summary {
+    @apply text-ink;
+    position: relative;
+    padding-left: 1.35em;
+    font-weight: 500;
+    list-style: none;
+    cursor: pointer;
+    transition: color 0.15s;
+  }
+
+  .blog-content details > summary::-webkit-details-marker {
+    display: none;
+  }
+
+  /* The chevron: the corner of a small square, turned to point right, or down when open */
+  .blog-content details > summary::before {
+    content: '';
+    position: absolute;
+    left: 0.12em;
+    top: 0.6em;
+    width: 0.38em;
+    height: 0.38em;
+    border-right: 1.5px solid var(--color-muted);
+    border-bottom: 1.5px solid var(--color-muted);
+    transform: rotate(-45deg);
+    transition: transform 0.15s ease, border-color 0.15s;
+  }
+
+  .blog-content details[open] > summary::before {
+    transform: translateY(-0.1em) rotate(45deg);
+  }
+
+  .blog-content details > summary:hover {
+    @apply text-accent;
+  }
+
+  .blog-content details > summary:hover::before {
+    border-color: var(--color-accent);
+  }
+
+  .blog-content details > summary:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  /* The open content, lined up with the title. Browsers older than about 2025 don't
+     know ::details-content and show it without the line, which is fine. */
+  .blog-content details[open]::details-content {
+    margin: 0.45em 0 0 0.27em;
+    padding-left: calc(1.08em - 2px);
+    border-left: 2px solid var(--color-line);
+    animation: dropdown-open 0.18s ease-out;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .blog-content details[open]::details-content {
+      animation: none;
+    }
+  }
+
   .blog-content figcaption {
     @apply text-muted;
     font-size: 0.875em;
+  }
+
+  /* Photos in posts, from <photo> and <photos> blocks (see plugins/gatsby-remark-photos).
+     --ratio is the photo's width / height, set when the site is built. */
+  .blog-content .photo {
+    margin: 2rem auto;
+  }
+
+  .blog-content .photo .gatsby-resp-image-wrapper {
+    max-width: none !important;
+    margin: 0 !important;
+  }
+
+  /* Clicking a photo opens it large (components/lightbox) */
+  .blog-content .photo .gatsby-resp-image-link {
+    cursor: zoom-in;
+  }
+
+  /* A photo on its own: landscape fills the text column, square and portrait photos are
+     narrower, and none is taller than about three quarters of the screen. */
+  .blog-content .photo--single.photo--landscape {
+    max-width: min(100%, calc(80vh * var(--ratio)));
+  }
+
+  .blog-content .photo--single.photo--square {
+    max-width: min(80%, calc(75vh * var(--ratio)));
+  }
+
+  .blog-content .photo--single.photo--portrait {
+    max-width: min(62%, calc(75vh * var(--ratio)));
+  }
+
+  .blog-content .photo--single.photo--medium {
+    max-width: min(70%, calc(75vh * var(--ratio)));
+  }
+
+  .blog-content .photo--single.photo--small {
+    max-width: 45%;
+  }
+
+  .blog-content .photo--single.photo--full {
+    max-width: 100%;
+  }
+
+  .blog-content .photo figcaption {
+    margin-top: 0.6rem;
+    font-style: italic;
+    line-height: 1.5;
+    text-align: center;
+  }
+
+  /* Photos side by side: each one's width follows its shape, so they all share one height.
+     A row of tall photos gets narrower so it's never taller than 80% of the screen.
+     (--ratios is the sum of the row's width/height ratios, --count its number of photos.) */
+  .blog-content .photos {
+    --row: min(100%, calc(80vh * var(--ratios) + 0.5rem * (var(--count) - 1)));
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    width: var(--row);
+    margin: 2rem auto;
+  }
+
+  .blog-content .photos .photo {
+    flex: var(--ratio) 1 0;
+    min-width: 0;
+    margin: 0;
+  }
+
+  @media (max-width: 639px) {
+    .blog-content .photo--single.photo--portrait {
+      max-width: min(85%, calc(75vh * var(--ratio)));
+    }
+  }
+
+  /* On wide screens, rows of photos (and photos marked `wide`) can be wider than the text:
+     they start where the text starts and grow to the right, up to 930px (the text column
+     plus 230px), stopping 32px short of the window's right edge. A row too tall to be that
+     wide (see --row) is narrower, and if it's no wider than the text it's centred under it.
+     326px is where the text starts: 96px page margin + 150px left column + 80px gap. */
+  @media (min-width: 1024px) {
+    .blog-content .photos:not(.photos--narrow) {
+      --band: min(calc(100% + 230px), calc(100vw - 326px - 32px));
+      --row: min(var(--band), calc(80vh * var(--ratios) + 0.5rem * (var(--count) - 1)));
+      margin-left: max(0px, calc((100% - var(--row)) / 2));
+    }
+
+    .blog-content .photo--single.photo--wide {
+      width: min(calc(100% + 230px), calc(100vw - 326px - 32px));
+      max-width: none;
+      margin-left: 0;
+    }
+  }
+}
+
+/* A dropdown's content fades in when opened (see .blog-content details) */
+@keyframes dropdown-open {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
   }
 }
 

@@ -1,0 +1,7 @@
+{
+  "name": "gatsby-remark-photos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Turns <photo> and <photos> blocks in blog posts into consistent, well-sized figures",
+  "main": "index.js"
+}

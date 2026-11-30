@@ -19,10 +19,11 @@ const classes = {
 };
 
 // The compact header on post pages: small photo, name and links on one line.
-// On wide screens the photo sits in the left column and the name lines up with the post.
+// On wide screens the name lines up with the post, and the photo sits just left of it
+// (16px away, as on phones), at the right edge of the left column and the gap.
 const compactClasses = {
   wrapper: 'flex items-center lg:grid lg:grid-cols-page lg:gap-x-20',
-  imageWrapper: 'block flex-none w-[52px]',
+  imageWrapper: 'block flex-none w-[52px] lg:justify-self-end lg:translate-x-16',
   contentWrapper: 'pl-4 lg:pl-0',
   name: 'text-xl text-ink font-bold leading-tight tracking-[-0.02em] hover:text-accent',
   list: 'mt-0.5 uppercase tracking-wider',

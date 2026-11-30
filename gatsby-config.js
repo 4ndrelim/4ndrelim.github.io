@@ -1,4 +1,7 @@
 module.exports = {
+  // Write mode (http://localhost:8000/write/) reads and saves posts through this,
+  // only while `npm run develop` is running. See dev/write-api.js.
+  developMiddleware: (app) => require(`./dev/write-api`)(app),
   siteMetadata: {
     // Site URL for when it goes live
     siteUrl: `https://4ndrelim.github.io/`,
@@ -121,12 +124,27 @@ module.exports = {
       resolve: `gatsby-transformer-remark`,
       options: {
         plugins: [
+          // <photo> and <photos> blocks in posts (see plugins/gatsby-remark-photos).
+          // It runs before and after gatsby-remark-images.
+          {
+            resolve: `gatsby-remark-photos`,
+            options: { step: `expand` },
+          },
           {
             resolve: `gatsby-remark-images`,
             options: {
-              maxWidth: 590,
-              wrapperStyle: `margin: 0 0 30px;`,
+              // Photos are shown up to 930px wide (rows on wide screens: text column + 230px)
+              maxWidth: 930,
+              quality: 70,
+              withWebp: { quality: 70 },
+              // Let transparent images (e.g. diagrams) show the page colour behind them
+              backgroundColor: `transparent`,
+              // (No wrapperStyle: spacing around photos comes from src/css/index.css)
             },
+          },
+          {
+            resolve: `gatsby-remark-photos`,
+            options: { step: `finish` },
           },
           {
             resolve: `gatsby-remark-responsive-iframe`,

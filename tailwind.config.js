@@ -31,6 +31,13 @@ module.exports = {
         // Width of the text column
         text: '700px',
       },
+      // The photo viewer fades in (components/lightbox)
+      keyframes: {
+        'fade-in': { from: { opacity: '0' } },
+      },
+      animation: {
+        'fade-in': 'fade-in 180ms ease-out',
+      },
     },
   },
   plugins: [],

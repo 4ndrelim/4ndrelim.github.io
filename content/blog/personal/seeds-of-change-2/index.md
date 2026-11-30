@@ -17,19 +17,11 @@ The 5-day extraordinary Krabi trip left me with a heavy heart. But there wasn't 
 
 Views were stunning. I'll let the pictures speak.
 
-<div>
-  <img src="mountain2.jpg" alt="Mountain"/>
-</div>
+<photo src="mountain2.jpg" alt="Mountain" />
 
-<div>
-  <img src="mountain.jpg" alt="Mountain"/>
-</div>
+<photo src="mountain.jpg" alt="Mountain" />
 
-<div>
-  <img src="trudge.jpg" alt="Trudging up"/>
-</div>
-
-<br>
+<photo src="trudge.jpg" alt="Trudging up" />
 
 ## The Hike Begins
 We begun the track from Syabrubesi, a small village at an altitude of 2,380m above sea level. It serves as the starting point to Langtang Valley. It was a long, narrow, bumpy, **really bumpy** ride from Kathmandu. Occassionally i'll open my eyes, look out to the window, and see how teasingly close we are to the edge of some spiraling road, down to a nausealy tempting valley.
@@ -59,12 +51,8 @@ We celebrated our arrival at Syabrubesi after a long 10-hour bus ride with Bak K
     </span>
 </details>
 
-<div style="width: 55%; text-align: left;">
-    <img src="./bak_kwa.jpg" alt="Bak Kwa" style="width: 55%; height: auto;">
-    <em>Davian cooking Bak Kwa in an inn high up the mountains.</em>
-</div>
+<photo src="bak_kwa.jpg" caption="Davian cooking Bak Kwa in an inn high up the mountains." alt="Bak Kwa" size="small" />
 
-<br>
 <details>
     <summary>Porters..?</summary>
     <span style="font-size:13px;" class="info">
@@ -75,15 +63,9 @@ We celebrated our arrival at Syabrubesi after a long 10-hour bus ride with Bak K
 
 Even though the journey had barely begun, Syabrubesi felt like a gentle prologue to the mountains. The air was sharper, fresher and the river carved through the villages with glass-like clarity.
 
-<div>
-  <img src="river.jpg" alt="River"/>
-</div>
+<photo src="river.jpg" alt="River" />
 
-<div>
-  <img src="river2.jpg" alt="River"/>
-</div>
-
-<br>
+<photo src="river2.jpg" alt="River" />
 
 ## Cheeky Boy
 We spent the next few days steadily gaining altitude. The scenery was pretty, but after a while, the same pine trees and winding paths start to blur into one. Still, the quiet hours spent walking through nature gave plenty of room for solitary reflection.
@@ -95,17 +77,11 @@ We passed through many villages, and in one of them, I had an odd but memorable 
 
 Later, someone mentioned an old Nepalese bride-kidnapping tradition where the groom carries the bride and elopes. _Trust your friends_, they said.
 
-<div>
-  <img src="local.jpg" alt="Meeting a local"/>
-</div>
-
-<br>
+<photo src="local.jpg" alt="Meeting a local" />
 
 Took some cool shots along the way too. This is Alina, our exchanger from Germany. She looks and is every bit the mountaineer.
 
-<div>
-  <img src="alina.jpg" alt="Alina"/>
-</div>
+<photo src="alina.jpg" alt="Alina" />
 
 It wasn’t long before we reached base camp. Weather was great, spirits were high, and breakfast remained amazing. You could tell how much care our guides had put into planning every detail for us.
 
@@ -120,11 +96,7 @@ Though it wouldn’t be long before we learned why Baden Powell Scout Peak is on
     </span>
 </details>
 
-<div>
-  <img src="breakfast.jpg" alt="Breakfast at Base Camp"/>
-</div>
-
-<br>
+<photo src="breakfast.jpg" alt="Breakfast at Base Camp" />
 
 ## Snowy Fields
 The first snow hit, and it hit hard. Soon the ground was blanketed in a thick layer of white. The Summer team usually enjoys gentle weather and clear visibility during the day, but nights can be brutal with blizzards that sometimes bleed into the morning.
@@ -133,52 +105,35 @@ But for now, things were still smooth-sailing.
 
 For now.
 
-<div>
-  <img src="mountain_view.jpg" alt="Morning View"/>
-</div>
+<photo src="mountain_view.jpg" alt="Morning View" />
 
 We woke each morning to a stunning view. Brushing your teeth while staring into a vast expanse of peaks was oddly calming. It makes you pensive, yet small. It's like you’re staring at a world that is far older and wiser than you. It has endured long before we arrived, and will continue long after.
 
 There wasn’t much entertainment besides the snow, so we made full use of it. Rolling in it, throwing snowballs at the guides and helpers, building the largest snowman we could manage, and occasionally rolling giant ice boulders just because we could. Simple fun.
 
-<div style="display: flex; gap: 10px; justify-content: center;">
-  <figure style="margin: 0; text-align: center; flex: 1;">
-    <img src="kim_snow.jpg" alt="Kimberly playing in the snow" style="width: 100%;"/>
-    <figcaption><em>Kimberly in her snowy habitat.</em></figcaption>
-  </figure>
-  <figure style="margin: 0; text-align: center; flex: 1;">
-    <img src="snowman.jpg" alt="Jing xuan's snowman" style="width: 100%;"/>
-    <figcaption><em>Here's a mini one Jing Xuan made herself.</em></figcaption>
-  </figure>
-</div>
-
-<br>
+<photos>
+  <photo src="kim_snow.jpg" caption="Kimberly in her snowy habitat." alt="Kimberly playing in the snow" />
+  <photo src="snowman.jpg" caption="Here's a mini one Jing Xuan made herself." alt="Jing xuan's snowman" />
+</photos>
 
 ## Harsh Cold
 Soon, it was time to head to the Advance Base Camp (ABC). And mother nature decided to hurl some blizzards our way. It got cold. And dark.
 
-<div>
-  <img src="cold.jpg" alt="Feeling cold"/>
-</div>
+<photo src="cold.jpg" alt="Feeling cold" />
 
 Then colder, and darker.
-<div style="width: 66%; height: auto;">
-  <img src="colder.jpg" alt="Feeling cold"/>
-</div>
+
+<photo src="colder.jpg" alt="Feeling cold" />
 
 We had no time to rest upon reaching ABC. We were racing against the storm. The snow was far too thick to pitch tents, so we took out our pickaxes and began mining away the rocks and ice at 5,000m above sea level.
 
 Below is a perfect depiction of most of us after setting up just the first tent.
 
-<div style="width: 66%; height: auto;">
-  <img src="davian.jpg" alt="Davian shivering"/>
-</div>
+<photo src="davian.jpg" alt="Davian shivering" />
 
 Even Kimberly, the doe-eyed bubbly girl, had lost most of her shine.
 
-<div style="width: 66%; height: auto;">
-  <img src="kim_cold.jpg" alt="Kim shivering"/>
-</div>
+<photo src="kim_cold.jpg" alt="Kim shivering" />
 
 We even had to pull out an emergency blanket for one of our teammates who shivered uncontrollably, and wrapped her up like the Dalai Lama. _Scary_.
 
@@ -194,38 +149,29 @@ We even had to pull out an emergency blanket for one of our teammates who shiver
 
 <br>
 Man, it was really, really cold. But it brought us together. Kenn is a warm bear indeed.
-<div>
-  <img src="huddle.jpg" alt="Huddling"/>
-</div>
 
-<br>
+<photo src="huddle.jpg" alt="Huddling" />
 
 ## Training
 Some days, we lucked out and the blizzard stopped before sunrise. The skies cleared, and we squeezed in whatever training we could before the next wave hit. The thickened snow and ice gave us opportunities we wouldn’t have had otherwise.
 
 Here's Calvin and Teng Chung building a pretty solid ice anchor.
-<div>
-  <img src="calvin_anchor.jpg" alt="Calvin making anchor with Teng"/>
-</div>
+
+<photo src="calvin_anchor.jpg" alt="Calvin making anchor with Teng" />
 
 Here's me learning to ice climb with ice axes.
-<div>
-  <img src="andre.jpg" alt="Ice climbing"/>
-</div>
+
+<photo src="andre.jpg" alt="Ice climbing" />
 
 Though some of us were hanging onto dear life.
-<div>
-  <img src="hanging.jpg" alt="Hanging on dear life"/>
-</div>
 
-<br>
+<photo src="hanging.jpg" alt="Hanging on dear life" />
 
 ## Lovely Team
 This is probably one of my favourite pictures of the trip, just us wandering across the vast expanse. <br>
 Bonus if you can guess which one I am!
-<div>
-  <img src="walking_on_snow.jpg" alt="Walking on snow"/>
-</div>
+
+<photo src="walking_on_snow.jpg" alt="Walking on snow" />
 
 I should take this opportunity to briefly introduce my fellow mountaineers. These are friends that will probably (and I do hope) last a lifetime:
 1. Aidan — A proficient climber and a fellow anime fan. We share some J-pop tastes, though overall I hope we could've been closer. It’s unfortunate he had to leave for the States so soon.<br><br>
@@ -240,36 +186,27 @@ I should take this opportunity to briefly introduce my fellow mountaineers. Thes
 10. Teng Chung — Someone I consider a good friend, and I truly hope the feeling is mutual. Though I can't help but sense a barrier between us. We have our differences, and perhaps he doesn't like my gut. More than once he's rejected my hand, though maybe I was over-stepping boundaries. Regardless, I sincerely respect his drive, ambition, and discipline in Mountaineering.
 
 When the skies cleared, the views were mesmerizing. The sun oozed golden light through the snowy arête, painting everything in a soft glow.
-<div>
-  <img src="sunray.jpg" alt="Mesmerizing view"/>
-</div>
 
-<br>
+<photo src="sunray.jpg" alt="Mesmerizing view" />
 
 ## The Push
 The fateful day finally arrived. The culmination of months of training. We started early, around 2 a.m. Snow boots on, wrapped like dumplings, we pushed forward through hail and biting wind.
 
 Soon, the risk of crevices became our biggest threat, and so we roped-up. We were so high up above the clouds the sky was a deep navy blue. Hauntingly clear.
-<div>
-  <img src="rope_up.jpg" alt="Roping up"/>
-</div>
+
+<photo src="rope_up.jpg" alt="Roping up" />
 
 It wasn't easy. The snow was thick and at times, we took one step up only to slide two steps back. Though i'm sure no one had it worse than Kenn. 
-<div>
-  <img src="fight.jpg" alt="Take one step up, fall two steps back"/>
-</div>
+
+<photo src="fight.jpg" alt="Take one step up, fall two steps back" />
 
 Still, we were so close to the summit. And found it within ourselves to smile through it.
-<div>
-  <img src="smile.jpg" alt="Almost there"/>
-</div>
 
-<br>
+<photo src="smile.jpg" alt="Almost there" />
 
 ## The Summit
-<div>
-  <img src="summit2.jpg" alt="Finally, the summit"/>
-</div>
+
+<photo src="summit2.jpg" alt="Finally, the summit" />
 
 It was strangely underwhelming. It was just.. **a rock**. But i'm not sure what I was expecting either. I guess some part of me, the part raised on Pokémon games, secretly hoped that reaching the summit would trigger a cutscene or maybe unlock something within.
 
@@ -277,16 +214,11 @@ But this is reality. Just a rock and a view that doesn't seem too different from
 
 I recalled having to video Alina solve a Rubik's cube so she could flex on her boyfriend (his timing apparently qualifies him for internationals!).
 
-<div>
-  <img src="summit.jpg" alt="summit reached, flags out!"/>
-</div>
+<photo src="summit.jpg" alt="summit reached, flags out!" />
 
 Also, the guides were so high-spirited (probably counting their blessings no one died) that it was infectious.
-<div>
-  <img src="guide.jpg" alt="High-spirited guide"/>
-</div>
 
-<br>
+<photo src="guide.jpg" alt="High-spirited guide" />
 
 # Descent
 We crashed hard after the summit, a well-deserved rest. I never thought “lip-burnt” was a real condition, but apparently it is and every bite was excruciating. Salt hit my lips like betrayal. I also lost a couple of toenails and limped the entire way down the mountain. Otherwise, the descent was relatively uneventful.
@@ -294,32 +226,23 @@ We crashed hard after the summit, a well-deserved rest. I never thought “lip-b
 One of the nights, we even ended up dancing with the guides, singing local songs, and just basking in the moment. I don’t have many photos from that night, but I do have several videos. <br>
 All chaotic, all wholesome.
 
-<div>
-  <img src="guides_dancing.jpg" alt="Guides and helpers dancing."/>
-</div>
-
-<br>
+<photo src="guides_dancing.jpg" alt="Guides and helpers dancing." />
 
 I also made friends with a Nepali gem collector and had a great time bantering with him. <br> _I think_ I avoided being overcharged, but Aidan who paid $25SGD for a rock definitely did not.
 
-<div>
-  <img src="gem_trader.jpg" alt="Gem trader who tried to overcharge us for rocks."/>
-</div>
+<photo src="gem_trader.jpg" alt="Gem trader who tried to overcharge us for rocks." />
 
 The trip ended with a farewell dinner at a nice restaurant. Well, as nice as anything can be after being 21 days away from the city. Courtesy of Mr. Tulsi, our lead guide.
 
-<div>
-  <img src="dinner.jpg" alt="Farewell dinner."/>
-</div>
+<photo src="dinner.jpg" alt="Farewell dinner." />
 
 Here's my haul for the trip. And a warning.
-<div>
-  <img src="haul.jpg" alt="Nepal Haul."/>
-</div>
+
+<photo src="haul.jpg" alt="Nepal Haul." />
 
 <details>
     <summary>My Toes</summary>
-    <img src="nails.jpg" alt="Chipped-off toe nails"/>
+    <photo src="nails.jpg" alt="Chipped-off toe nails" />
 </details>
 
 <br>
@@ -359,7 +282,4 @@ This jourey became the catalyst for many more backpacking trips and impulsive ad
 
 And perhaps, somewhere between the mountains, the cold, the seabed, the soft boat rides into the sunset, and all those random stretches of silence, I finally learned how to listen to myself a little better.
 
-<div style="width: 80%; height: auto; margin: 0 auto; text-align: center;">
-    <img src="norway.jpg" alt="Somewhere in Norway." style="width: 80%; height: auto;">
-    <em>Somewhere in Norway.</em>
-</div>
+<photo src="norway.jpg" caption="Somewhere in Norway." />

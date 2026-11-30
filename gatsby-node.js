@@ -11,10 +11,12 @@ const showDrafts = process.env.NODE_ENV !== `production`;
 exports.createPages = async ({ graphql, actions, reporter }) => {
   const result = await graphql(`
     {
-      allMarkdownRemark {
+      allMarkdownRemark(sort: { frontmatter: { date: DESC } }) {
         nodes {
+          id
           fields {
             slug
+            category
           }
           frontmatter {
             draft
@@ -29,15 +31,36 @@ exports.createPages = async ({ graphql, actions, reporter }) => {
     return;
   }
 
-  result.data.allMarkdownRemark.nodes
-    .filter((post) => showDrafts || !post.frontmatter.draft)
-    .forEach((post) => {
-      actions.createPage({
-        path: post.fields.slug,
-        component: path.resolve(`./src/templates/blog-post.jsx`),
-        context: { slug: post.fields.slug },
-      });
+  // Newest first
+  const posts = result.data.allMarkdownRemark.nodes.filter(
+    (post) => showDrafts || !post.frontmatter.draft
+  );
+
+  posts.forEach((post) => {
+    // The end of each post links to the next older and newer post in the same category
+    const sameCategory = posts.filter(
+      (other) => other.fields.category === post.fields.category
+    );
+    const index = sameCategory.indexOf(post);
+    actions.createPage({
+      path: post.fields.slug,
+      component: path.resolve(`./src/templates/blog-post.jsx`),
+      context: {
+        slug: post.fields.slug,
+        newerId: index > 0 ? sameCategory[index - 1].id : null,
+        olderId: index < sameCategory.length - 1 ? sameCategory[index + 1].id : null,
+      },
     });
+  });
+
+  // Write mode: write and edit posts in the browser. Only in `npm run develop`,
+  // never part of the live site (see dev/write-api.js and src/write/).
+  if (showDrafts) {
+    actions.createPage({
+      path: `/write/`,
+      component: path.resolve(`./src/write/index.jsx`),
+    });
+  }
 };
 
 // The home page and /blog/ list posts. Their queries filter on `$hiddenDrafts`,

@@ -86,21 +86,10 @@ After some persuasion from the same friend, I finally went to A&E. Initial asses
     </span>
 </details>
 
-<br>
-
-
-<div style="display: flex; gap: 10px; justify-content: center;">
-  <figure style="margin: 0; text-align: center; flex: 1;">
-    <img src="curls.jpg" alt="Swelling feet" style="width: 100%;"/>
-    <figcaption><em>Before hospitalised when symptoms developed</em></figcaption>
-  </figure>
-  <figure style="margin: 0; text-align: center; flex: 1;">
-    <img src="chonky.jpg" alt="Swelling feet 2" style="width: 100%"/>
-    <figcaption><em>After hospitalised when it persisted</em></figcaption>
-  </figure>
-</div>
-
-<br>
+<photos>
+  <photo src="curls.jpg" caption="Before hospitalised when symptoms developed" alt="Swelling feet" />
+  <photo src="chonky.jpg" caption="After hospitalised when it persisted" alt="Swelling feet 2" />
+</photos>
 
 The doctor finally came around to see me. It was interesting to watch a calm expression slowly give way to confusion and urgency. She shook her head and murmured that the symptoms didn't add up. What followed was a rectal exam, an impromptu blood test, a urine test, and thirty minutes later, I was effectively under hospital arrest. They refused to let me leave and warded me immediately. <br>_Seems serious._
 
@@ -162,12 +151,7 @@ What followed were weeks of hospitalisation, and likely months of recovery. The 
 
 The proposed fix was simple, but damaging. Suppress the immune system with high doses of steroids (not the muscle-building kind..) enough to break the body, though if prolonged, erodes the mind. **Unfortunate**. _I've always valued the sanctity of the mind._
 
-<div style="width: 66%; height: auto;">
-    <img src="night_pic.jpg" alt="Me in the hospital bed">
-    <figcaption style="text-align: center; font-size: 0.95em; margin-top: 6px;"><em>A picture a nurse took of me, but i don't recall when and why</em></figcaption>
-</div>
-
-<br>
+<photo src="night_pic.jpg" caption="A picture a nurse took of me, but i don't recall when and why" alt="Me in the hospital bed" />
 
 ## It's Not Too Bad
 I like to think it's my straightforward nature, and maybe a genuine effort to connect with people, whether that means speaking my mind or owning up to mistakes, that helps me keep good friends around. It was during this period that I realised **how strong my support system really is, stitched together from different phases of life**: decade-long friends from secondary school, my JC clique, a few from army, and several steadfast, weathered friendships from my current phase in university.
@@ -225,18 +209,10 @@ Ok.. slightly dramatic in wording. More accurately, during one of the routine me
 
 So here I am, had enough blood drawn to start a small bank and a vault of medication enough to start my own pharmacy. Hoping for a quiet, uneventful recovery over December.
 
-<div style="display: flex; gap: 10px; justify-content: center;">
-  <figure style="margin: 0; text-align: center; flex: 1;">
-    <img src="medicine.jpg" alt="morning medicine" style="width: 100%;"/>
-    <figcaption><em>Daily (morning) medicine. Excuse the fatty hands..</em></figcaption>
-  </figure>
-  <figure style="margin: 0; text-align: center; flex: 1;">
-    <img src="more_meds.jpg" alt="Medicine" style="width: 100%"/>
-    <figcaption><em>And more..</em></figcaption>
-  </figure>
-</div>
-
-<br>
+<photos>
+  <photo src="medicine.jpg" caption="Daily (morning) medicine. Excuse the fatty hands.." alt="morning medicine" />
+  <photo src="more_meds.jpg" caption="And more.." alt="Medicine" />
+</photos>
 
 ## Seeds of Change (III) ?
 
@@ -297,6 +273,6 @@ Clarity has been a sharpened knife lately. I've traded some boisterous energy fo
     <summary>The doctors may say its idiopathic..</summary>
     <span style="font-size:13px;" class="info">
         But deep in my heart of hearts.. I know this is the cause: <em>Damned risotto..</em><br>
-        <img src="damned_risotto.jpg" alt="Damned risotto" style="max-width: 100%; margin-top: 10px;"/>
+        <photo src="damned_risotto.jpg" alt="Damned risotto" />
     </span>
 </details>

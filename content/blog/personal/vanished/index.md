@@ -34,7 +34,7 @@ Diving into higher-level exciting ML modules - a sobering yet reassuring realiza
 
 And then, the long nights of LeetCode and job preparation. Man, it felt like I absorbed more in the past 2-3 years of exponential progress than in the previous 20 years, a trajectory i'm eager to continue (at least, still keen on plunging head-first into treacherous waters).
 
-![training](training.jpg)
+<photo src="training.jpg" alt="training" />
 
 ## Mixed Emotions in the Pursuit
 _Most days were fun but some nights were tougher than others_. 
@@ -55,7 +55,7 @@ I was pleasantly surprised to learn I made it to the last rounds, and with it, i
 </span>
 
 <div align="center">
-  <img src="dior.jpg" alt="dior"/>
+  <photo src="dior.jpg" alt="dior" />
   <em>Dior sneaking up as I study</em>
 </div>
 
@@ -82,11 +82,11 @@ Somewhere along the way, school started becoming a little trickier. I know I sig
 
 Don't get me wrong, Ming Yang is an excellent TA by the way. Aside from his thick accent, he's highly committed and well-equipped with knowledge and mathematical prowess.
 
-![whiteboard](yikes.jpg)
+<photo src="yikes.jpg" alt="whiteboard" />
 
 Then the writings got even stranger.
 
-![whiteboard](yikes2.jpg)
+<photo src="yikes2.jpg" alt="whiteboard" />
 
 <span class="thoughts">
   <i>How distressing.</i><p></p>
@@ -142,6 +142,6 @@ But I acknowledge I should not be biting off more than I can chew. I do feel bur
 Gonna roll the dice on this. You'll know what's up if I go on another hiatus.
 
 <div align="center">
-  <img src="dior2.jpg" alt="dior2"/>
+  <photo src="dior2.jpg" alt="dior2" />
   <em>Another picture of Dior because how can you possibly resist?</em>
 </div>

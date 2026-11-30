@@ -4,12 +4,15 @@ import React, { useRef } from 'react';
 import Contents from '../components/contents';
 import Header from '../components/header';
 import Layout from '../components/layout';
+import Lightbox from '../components/lightbox';
+import PostNav from '../components/post-nav';
 import ProgressLine from '../components/progress-line';
 import Seo from '../components/seo';
 
 // On wide screens (1024px+) a post uses the same two columns as the home page:
 // the date and the post's contents on the left, the title and text on the right.
 // On smaller screens everything is one column, with the date under the title.
+// After the text come links to the older and newer posts (components/post-nav).
 const classes = {
   article: 'mt-10 xs:mt-14 lg:grid lg:grid-cols-page lg:gap-x-20',
   title:
@@ -20,10 +23,13 @@ const classes = {
   // Starts level with the first line of the post text
   contents: 'hidden lg:block lg:col-start-1 lg:row-start-2 lg:mt-10',
   content: 'mt-8 xs:mt-10 blog-content lg:col-start-2 lg:row-start-2',
+  // The links after the post sit in the text column too
+  end: 'lg:grid lg:grid-cols-page lg:gap-x-20',
+  endNav: 'lg:col-start-2',
 };
 
 const BlogPost = ({ data, pageContext }) => {
-  const { frontmatter, html } = data.markdownRemark;
+  const { frontmatter, html, fields } = data.markdownRemark;
   const contentRef = useRef(null);
 
   return (
@@ -48,6 +54,16 @@ const BlogPost = ({ data, pageContext }) => {
           dangerouslySetInnerHTML={{ __html: html }}
         />
       </article>
+      <div className={classes.end}>
+        <PostNav
+          className={classes.endNav}
+          older={data.older}
+          newer={data.newer}
+          category={fields.category}
+        />
+      </div>
+      {/* Clicking a photo in the post opens it large */}
+      <Lightbox key={pageContext.slug} contentRef={contentRef} />
     </Layout>
   );
 };
@@ -65,8 +81,9 @@ export const Head = ({ data }) => {
   );
 };
 
+// $olderId and $newerId come from gatsby-node.js (null when there's no such post)
 export const pageQuery = graphql`
-  query BlogPostBySlug($slug: String!) {
+  query BlogPostBySlug($slug: String!, $olderId: String, $newerId: String) {
     site {
       siteMetadata {
         name
@@ -80,10 +97,31 @@ export const pageQuery = graphql`
     markdownRemark(fields: { slug: { eq: $slug } }) {
       excerpt(pruneLength: 160)
       html
+      fields {
+        category
+      }
       frontmatter {
         title
         description
         date(formatString: "MMMM D, YYYY")
+        draft
+      }
+    }
+    older: markdownRemark(id: { eq: $olderId }) {
+      fields {
+        slug
+      }
+      frontmatter {
+        title
+        draft
+      }
+    }
+    newer: markdownRemark(id: { eq: $newerId }) {
+      fields {
+        slug
+      }
+      frontmatter {
+        title
         draft
       }
     }

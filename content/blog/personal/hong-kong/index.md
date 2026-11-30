@@ -6,12 +6,7 @@ description: 'Bustling city. Classy heels. Dazzling lights. Furious pace. Utter 
 
 Okay.. the description was admittedly dramatic. Just click-bait. Not all was bad, of course. But Hong Kong does remind me of an alternate Singapore — similar in so many ways but I am often reminded this isn't home. And as a true blue Singaporean, naturally I would diss a little on my lovable sunny island, and by extension, its twin.
 
-<figure style="margin: 0 auto;">
-  <img src="skyline.jpg" alt="Skyline from Victoria Peak" style="width: 100%;"/>
-  <figcaption><em>Skyline from Victoria Peak.</em></figcaption>
-</figure>
-
-<br>
+<photo src="skyline.jpg" caption="Skyline from Victoria Peak." />
 
 ## The Parallels, and the Cracks
 You see many similarities between Hong Kong and Singapore. Both tiny city-states (debatable for HK..). Both densely packed. Both financial hubs. Late-night diners are a common sight for those on OT. People are always rushing — eating, driving, honking (same angsty drivers..), and generally moving with urgency.
@@ -42,39 +37,23 @@ It was probably through him that I first noticed the jadedness of Hong Kong life
 ## Play
 In my free time, I either went bouldering, hiking, or visited landmarks around Hong Kong. Here are some shots from a hike to see the Big Buddha. You could take a bus and cable car up, but I opted for a six-hour hike to give the journey meaning, turning it into some sort of pilgrimage. The heat nearly killed me though.
 
-<div style="display: flex; gap: 10px; justify-content: center;">
-  <figure style="margin: 0; text-align: center; flex: 1;">
-    <img src="hiking.jpg" alt="Big buddha" style="width: 100%;"/>
-  </figure>
-  <figure style="margin: 0; text-align: center; flex: 1;">
-    <img src="writings.jpg" alt="big buddha from a different angle" style="width: 100%;"/>
-  </figure>
-</div>
+<photos>
+  <photo src="hiking.jpg" alt="Big buddha" />
+  <photo src="writings.jpg" alt="big buddha from a different angle" />
+</photos>
 
-<div style="display: flex; gap: 10px; justify-content: center;">
-  <figure style="margin: 0; text-align: center; flex: 1;">
-    <img src="buddha.jpg" alt="Big buddha" style="width: 100%;"/>
-  </figure>
-  <figure style="margin: 0; text-align: center; flex: 1;">
-    <img src="buddha2.jpg" alt="big buddha from a different angle" style="width: 100%;"/>
-  </figure>
-</div>
-
-<br>
+<photos>
+  <photo src="buddha.jpg" alt="Big buddha" />
+  <photo src="buddha2.jpg" alt="big buddha from a different angle" />
+</photos>
 
 I also visited Ocean Park’s Water World. The rides were fun. I even witnessed a lonely male walrus doing.. well.. what any lonely male does to gratify himself. (I wouldn't believe what im insinuating either, had I not capture it on video.)
 
-<div style="width: 66%; text-align: left;">
-    <img src="./walrus.jpg" alt="A walrus satisfying itself" style="width: 100%; height: auto;">
-</div>
-
-<br>
+<photo src="walrus.jpg" alt="A walrus satisfying itself" />
 
 I wandered night streets too. Hong Kong’s nightlife is undeniably alive.
 
-![night street](./streets.jpg)
-
-<br>
+<photo src="streets.jpg" alt="night street" />
 
 ## The Two Kinds of People You'll Meet Here
 My earlier depiction of Hong Kongers isn’t entirely fair, at least not to a certain group of young, ambitious people. As a financial hub, the city attracts aspiring financiers, lawyers, and twenty-year-olds brimming with bravado.
@@ -105,18 +84,12 @@ Most of the interns fell into the first group. We are a young bunch of ambitious
 
 Anyway, being young in Hong Kong, with stressful days, bustling night life and a chance to don fancy apparels, someone was sure to propose drinks and bars. I figured I should get the full expeirence and tagged along for some.
 
-<div style="display: flex; gap: 10px; justify-content: center;">
-  <figure style="margin: 0; text-align: center; flex: 1;">
-    <img src="shots.jpg" alt="Shots" style="width: 100%;"/>
-  </figure>
-  <figure style="margin: 0; text-align: center; flex: 1;">
-    <img src="drunk.jpg" alt="Drunk Rishi" style="width: 100%;"/>
-  </figure>
-</div>
+<photos>
+  <photo src="shots.jpg" alt="Shots" />
+  <photo src="drunk.jpg" alt="Drunk Rishi" />
+</photos>
 
-![friends](./friends.jpg)
-
-<br>
+<photo src="friends.jpg" alt="friends" />
 
 Yeah I was reminded that clubs are best entered slightly tipsy. The loud music, flashing lights, weird dance-offs, and sudden pukings, make the sober feel really out of place.
 
@@ -125,28 +98,18 @@ One of my biggest takeaways was a fateful encounter with Ed and Kevin.
 
 I first met Kevin at a bouldering gym called Mizu, and he later intorudced me to Ed. Kevin had just returned from an outdoor crag and was cooling down on the MoonBoard. Having never tried moonboard before, i asked for advice. He was friendly, and we became quick friends. He even invited me to join him outdoors, which I really appreciated.
 
-<div style="width: 66%; text-align: left;">
-    <img src="./crag.jpg" alt="Crag" style="width: 100%; height: auto;">
-</div>
-
-<br>
+<photo src="crag.jpg" alt="Crag" />
 
 Then there’s Ed. This man is an absolute clown, and his unnecessary commentary about everything always gets us. Fun fact: he is a teacher too.
 
-<div style="display: flex; gap: 10px; justify-content: center;">
-  <figure style="margin: 0; text-align: center; flex: 1;">
-    <img src="ed_dumb.jpg" alt="Ed and his twin" style="width: 100%;"/>
-  </figure>
-  <figure style="margin: 0; text-align: center; flex: 1;">
-    <img src="ed.jpg" alt="Ed" style="width: 100%;"/>
-  </figure>
-</div>
+<photos>
+  <photo src="ed_dumb.jpg" alt="Ed and his twin" />
+  <photo src="ed.jpg" alt="Ed" />
+</photos>
 
 It was always enjoyable to hang out with them. We would climb hard, ate heavy meals, solve interesting puzzles, or just chill at the gym watching the Olympics. Kevin even made ice cream for those who stayed to watch the games!
 
-<div style="width: 66%; text-align: left;">
-    <img src="./kevin.jpg" alt="Kevin's ice cream" style="width: 100%; height: auto;">
-</div>
+<photo src="kevin.jpg" alt="Kevin's ice cream" />
 
 Home-made matcha ice cream. Excellent.
 
@@ -168,6 +131,4 @@ Anyway, I had the option to extend my stay till the end of the year or go back h
 
 I'll return to Hong Kong some day to visit the boys. But before leaving, one last climb.
 
-<div style="width: 66%; text-align: left;">
-    <img src="./ed_kevin_me.jpg" alt="3 idiots at the bouldering gym" style="width: 100%; height: auto;">
-</div>
+<photo src="ed_kevin_me.jpg" alt="3 idiots at the bouldering gym" />

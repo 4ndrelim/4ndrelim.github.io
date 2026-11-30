@@ -47,6 +47,6 @@ I'm quite the pragmatist, but in this regard, i'm every bit the _romanticist_.
 
 So, these are what will keep me really busy this semester. To cope with my heavy involvement in school work and club activities, i've finally (after 2 years of staying off-campus) decided it would be best to make NUS my home for the next 4 months. Hopefully, my trusty Mac alongside the life-saving monitor, handy chalkbag, and smelly harness will tide me through the storms to come 🫠.
 
-![room](humble_abode.jpeg)
+<photo src="humble_abode.jpeg" alt="room" />
 
 <span style="font-size: 0.7em;">P.S. Title was inspired by a quote by Michael from The Good Place. It was an enjoyable series. </span>

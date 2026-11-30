@@ -18,7 +18,7 @@ It was around early March when during one of the training sessions, the club's p
 
 The only hitch I anticipated was the tight schedule; I would be heading to Krabi just 2 days after exams and would be back just 2 days before my month-long trip in Nepal. Interestingly, I wasn't alone in this mad rush, a fellow teammate set to join the Himalayan trip was just as spontaneously silly.
 
-![dive group](diving_group.jpg)
+<photo src="diving_group.jpg" alt="dive group" />
 
 ## Wonderful Food
 
@@ -42,23 +42,20 @@ Food there was amazing and fairly affordable. Dishes like fried rice, Tom Yum we
 
 I also recalled an interesting encounter with the waiters on one of the nights. We had travelled a long way and finally reached [Ruen Mai restaurant](https://www.tripadvisor.com.sg/Restaurant_Review-g297927-d7297906-Reviews-Ruenmai_Krabi-Krabi_Town_Krabi_Province.html) (Strongly recommended if you're nearby!). Famished, we quickly ordered a myriad of dishes and it wasn't long before the table big enough for perhaps 8-9 but sitting the 5 of us, were fully filled. We overheard the staff giggling and one sheepishly questioned if we could finish.
 
-<div style="width: 50%; height: auto; margin: 0 auto;">
-    <img src="amazing_vegetables.jpg" alt="Amazing Vegetables" style="width: 100%; height: auto;">
-</div>
+<photo src="amazing_vegetables.jpg" alt="Amazing Vegetables" size="small" />
 
-<div style="width: 62%; height: auto; margin: 0 auto;">
-    <img src="food.jpg" alt="More Food" style="width: 62%; height: auto;">
-</div>
+<photo src="food.jpg" alt="More Food" />
 
 Imagine the shock on their faces the second time they had to return with the menu 🙃
 
 Not many pictures of food, so here's one at a restaurant. Dinner on most nights was by the sea side.
-![restaurant](dinner_by_the_sea.jpg)
+
+<photo src="dinner_by_the_sea.jpg" alt="restaurant" />
 
 ## Wonderful Friends
 This journey was more than just about the thrills of diving and the delight of Thai cuisine. It was a trip where we discovered new facets of each other's personalities, our outlook on life, and motivations to continue mountaineering.
 
-![friends](krabi_friends.jpg)
+<photo src="krabi_friends.jpg" alt="friends" />
 
 Then there's Rizhao, who went from being an ordinary acquaintance, to a close friend I occasionally seek advice from. He's 1 year my senior, studying Computer Science as well, but with a world of experience. You can find him [here]() (**EDIT:** It's no longer up.. Read on to find out why!) where he detailed his very interesting life encounters. 
 
@@ -169,11 +166,8 @@ Oh, I suppose one thing that didn't fare well was his GPA. Exchange abroad gave 
   <br/>
   <b>Rizhao</b>: <em>"Oh.. there's no need to. I'm no longer sad."</em>
 </div>
-<br/>
 
-<div style="width: 65%; height: auto">
-    <img src="rizhao.jpg" alt="Rizhao" style="width: 100%; height: auto;">
-</div>
+<photo src="rizhao.jpg" alt="Rizhao" />
 
 ## Somewhere, Beyond the Sea
 Rizhao's life stories left me with a heavy heart. Already, the boat rides into the sunset, the breeze brushing face, the contemplative discussions, left me brooding over my own direction in life. As I looked out over the horizon on one of the many rides, a song I haven't played in awhile re-surfaced in my mind. I had a hearty time singing with the boys.
@@ -182,9 +176,9 @@ Rizhao's life stories left me with a heavy heart. Already, the boat rides into t
 
 Spotify informed I've replayed it 439 times since May. Proud fan.
 
-![island](island.jpg)
+<photo src="island.jpg" alt="island" />
 
 ## Getting Ready
 The 5-day trip was extraordinary, but as dusk set in, it was time to return. I came, slightly apprehensive, worried squeezing in this trip might be a mistake. Yet, I left with much to ponder. Though back then, I haven't had the time to fully reflect on these experiences. So, I carried them to Nepal instead.
 
-![dusk](dusk.jpg)
+<photo src="dusk.jpg" alt="dusk" />
