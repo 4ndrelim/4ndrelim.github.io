@@ -9,7 +9,7 @@ import Seo from '../components/seo';
 
 const Index = ({ data }) => {
   const metadata = data.site.siteMetadata;
-  const { about, projects, experience, skills } = metadata;
+  const { about, projects, pastProjects, experience, skills } = metadata;
   const posts = data.allMarkdownRemark.nodes.map(postToItem);
 
   return (
@@ -17,6 +17,9 @@ const Index = ({ data }) => {
       <Header metadata={metadata} isHome />
       {about && <SectionAbout about={about} />}
       {projects?.length > 0 && <SectionList title="Ongoing" items={projects} />}
+      {pastProjects?.length > 0 && (
+        <SectionList title="Past Projects" items={pastProjects} />
+      )}
       {experience?.length > 0 && (
         <SectionList title="Experience" items={experience} />
       )}
@@ -54,6 +57,12 @@ export const pageQuery = graphql`
           name
           description
           link
+        }
+        pastProjects {
+          name
+          description
+          link
+          date
         }
         experience {
           name

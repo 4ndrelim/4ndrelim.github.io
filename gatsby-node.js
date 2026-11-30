@@ -116,6 +116,7 @@ exports.createSchemaCustomization = ({ actions }) => {
       research: String
       about: String
       projects: [SectionItem]
+      pastProjects: [SectionItem]
       experience: [SectionItem]
       skills: [SectionItem]
     }

@@ -10,7 +10,7 @@ module.exports = {
     // Main Site Title
     title: `Andre Lin | My Simple Site`,
     // Description that goes under your name in main bio
-    description: `Aspiring software engineer and machine learning hobbyist — turning paper to pipeline.`,
+    description: `Machine learning hobbyist turned researcher. Reads paper, builds pipelines.`,
     // Optional: Email address
     email: `andre_lin@u.nus.edu`,
     // Optional: Github account URL
@@ -20,36 +20,52 @@ module.exports = {
     // Optional: Research URL
     research: `https://scholar.google.com/citations?user=8V3uqYAAAAAJ&hl=en`,
     // Content of the About Me section
-    about: `Hey! My name is Andre. I'm a final year undergraduate studying Mathematics & Computer Science at the National University of Singapore (NUS).
-      Machine learning is an exciting field at the intersection of mathematical theory (brutal math courses finally paying off.. *_*) and software engineering. There's no shortage of groundbreaking research in the ML landscape, and I desire to be among those who bring these innovations into real-world applications.
-      I am now particularly interested in the intricacies of parallelism in training/inference optimization and distributed systems. I aspire to design the infrastructure of next-generation ML systems and pipelines.
-      Beyond academia, I am a casual climber (an occasional diver, and avid backpacker) and I am part of the university's Mountaineering club and Climbing club. Together with a couple of 𝘸𝘰𝘯𝘥𝘦𝘳𝘧𝘶𝘭𝘭𝘺 𝘧𝘶𝘯-𝘭𝘰𝘷𝘪𝘯𝘨 𝘤𝘶𝘤𝘬𝘰𝘰𝘴, we scaled the Himalayas and it was simply fantastic!`,
+    about: `Hey! My name is Andre. I did my undergrad in Mathematics & Computer Science at the National University of Singapore (NUS). And i'm currently back in school at Stanford University because there is too much happening right now not to be at the frontier.
+      Machine learning is at the intersection of mathematical theory (brutal math courses finally paying off.. *_*) and software engineering. There's no shortage of groundbreaking research in the ML landscape, and I aspire to be among those who turn it into systems in the real world.
+      These days i'm mostly interested in high-performance training, inference serving and AI infrastructure. I'm also learning how to be a Deep Learning Alchemist: predicting how models behave as they scale, and when scaling laws break down.
+      Beyond academia, I am a casual climber (an occasional diver, and avid backpacker) and I was part of NUS' Mountaineering club and Climbing club. Together with a couple of 𝘸𝘰𝘯𝘥𝘦𝘳𝘧𝘶𝘭𝘭𝘺 𝘧𝘶𝘯-𝘭𝘰𝘷𝘪𝘯𝘨 𝘤𝘶𝘤𝘬𝘰𝘰𝘴, we scaled the Himalayas and it was simply fantastic!`,
     // Optional: List your projects, they must have `name` and `description`. `link` is optional.
     projects: [
       {
-        name: 'PaperDebugger: 𝘞𝘳𝘪𝘵𝘦 𝘉𝘦𝘵𝘵𝘦𝘳, 𝘎𝘦𝘵 𝘈𝘤𝘤𝘦𝘱𝘵𝘦𝘥',
+        name: 'Emotional Machines',
         description:
-          'Originally my Final Year Thesis, this work has grown into a self-driven production system: a multi-agent platform integrated with Overleaf for LaTeX-aware debugging and revision. Our work is open source! https://github.com/PaperDebugger/paperdebugger',
-        link: 'https://www.paperdebugger.com/'
+          'Researching and building Jarvis.'
+        },
+    ],
+    // Optional: notable past projects, shown under "Past Projects" right after "Ongoing".
+    // Same fields as `projects`, plus an optional `date` (e.g. '2024'). The section only
+    // appears once this list has something in it.
+    pastProjects: [
+      {
+        name: 'Undergrad Final Year Project - PaperDebugger: 𝘞𝘳𝘪𝘵𝘦 𝘉𝘦𝘵𝘵𝘦𝘳, 𝘎𝘦𝘵 𝘈𝘤𝘤𝘦𝘱𝘵𝘦𝘥',
+        description:
+          `One of the earlier AI Research systems before the current wave.
+          A LaTeX-aware academic writing assistant integrated directly into Overleaf. 
+          It\'s now fully [open source](https://github.com/PaperDebugger/paperdebugger), because code is no longer a moat and competing against the AI labs wasn\'t wise. (_Also, we got banned by OpenAI during the launch and development phase lol. They never gave a reason. One could only speculate why._)`,
+          link: 'https://www.paperdebugger.com/'
         },
       {
-        name: 'Machine Learning Research @ Xtra Computing, NUS',
+        name: 'Machine Learning Research @ XtraComputing Lab, NUS',
         description:
-          'Part of Prof He Bingsheng\'s research group, focusing on distributed ML systems and adaptations of the transformer architecture. Fortunate enough to make some publications along the way!',
-        link: 'https://scholar.google.com/citations?user=8V3uqYAAAAAJ&hl=en',
-      },
-      {
-        name: 'Data Structures & Algorithms Teaching Resource',
-        description:
-          'My stint as a lead TA for CS2040s (Discrete Structures \& Algorithms) has convinced several capable and passionate ex-students to join me in developing this teaching resource for future cohorts.',
-        link: 'https://github.com/4ndrelim/data-structures-and-algorithms/tree/main',
+          'I was in Prof. He Bingsheng\'s research group, focusing on distributed ML systems and performance optimization. Fortunate enough to make some [publications](https://scholar.google.com/citations?user=8V3uqYAAAAAJ&hl=en) along the way!',
       },
     ],
     // Optional: List your experience, they must have `name` and `description`. `link` and `date` are optional.
     // `date` is shown on the right of the name, exactly as written here.
     experience: [
       {
-        name: 'Software Engineer Intern @ JPMorganChase',
+        name: 'Incoming QR @ TwoSigma',
+        date: 'Pending',
+        description: 'If Trump reinstates CPT for F1 students.. Fate still unknown.',
+      },
+      {
+        name: 'Machine Learning Engineer @ TikTok',
+        date: 'Jan 2026 - Sep 2026',
+        description: 'Optimized LLM inference across the model and serving stack (e.g. KV-cache tuning and speculative decoding) to cut latency and maximize throughput. Also built ML systems that process 20B+ model scores a day, powering a dynamic thresholding system.',
+        link: 'https://www.tiktok.com/about?lang=en'
+      },
+      {
+        name: 'Summer Analyst (Quant Dev) @ JPMorganChase',
         date: 'Jun 2025 – Aug 2025',
         description: 'The bank was in its Agentic AI phase, so I learnt, built, and extended custom MCP integration and validation logic for backend. My primary work was ensuring equity market data was ready for downstream use.',
         link: 'https://www.jpmorganchase.com/',
@@ -69,19 +85,19 @@ module.exports = {
       {
         name: 'Machine Learning Engineer Intern @ Pints.ai (Singapore)',
         date: 'Aug 2024 – Dec 2024',
-        description: 'Worked on finetuning LLMs using data and model parallelism techniques to contend with larger models at lower cost. Also learnt to design, build, and deploy ML pipelines in production. I trace my origins here.',
+        description: 'Worked on finetuning LLMs using model parallelism techniques to contend with larger models at lower cost. Also learnt to design, build, and deploy ML pipelines in production. I trace my origins here.',
         link: 'https://www.pints.ai/',
       },
       {
-        name: 'Machine Learning Engineer Intern @ ASTRI (Hong Kong, SAR)',
+        name: 'Machine Learning Intern @ ASTRI (Hong Kong, SAR)',
         date: 'Jun 2024 – Aug 2024',
-        description: 'Learnt ML production and deployment lifecycle, and worked on Quant Research projects affiliated with QRT.',
+        description: 'Worked on Quant dev research projects affiliated with QRT (Cube).',
         link: 'https://www.astri.org/',
       },
       {
-        name: 'School of Computing (NUS)',
-        date: 'Aug 2022 – Aug 2024',
-        description: 'Teaching Assistant for CS1010s (Programming Methodology in Python) and CS2040s (Data Structures and Algorithms); Won a teaching excellence award!',
+        name: '(Lead) Teaching Assistant @ School of Computing (NUS)',
+        date: 'Aug 2022 – May 2025',
+        description: 'TA for CS1010s (Programming Methodology) and CS2040s (Data Structures and Algorithms) and won some teaching excellence awards; Check out the [open-sourced DSA learning resource](https://github.com/4ndrelim/data-structures-and-algorithms/tree/main).',
         link: 'https://www.comp.nus.edu.sg/',
       },
     ],
@@ -90,24 +106,19 @@ module.exports = {
       {
         name: 'Languages (Ordered by proficiency)',
         description:
-          'Python, Java, C++, Go, TypeScript',
+          'Python, C++, Java, Go',
       },
       {
         name: 'Libraries',
-        description: 'TensorFlow, PyTorch, Scikit-learn, OpenCV, pandas, NumPy',
+        description: 'PyTorch, TensorFlow, NumPy, Scikit-learn',
       },
       {
         name: 'Notable LLM Frameworks',
-        description: 'vLLM, llama.cpp, DeepSpeed, Lightning AI, LitGPT, LangChain',
+        description: 'vLLM, TensorRT, Megatron-LM, DeepSpeed, llama.cpp',
       },
       {
         name: 'Data Processing/Databases',
         description: 'PostgreSQL, Spark, Flink, Kafka',
-      },
-      {
-        name: 'Backend',
-        description:
-          'Docker, Django, FastAPI, Spring Boot, Express, Nodejs',
       },
     ],
   },

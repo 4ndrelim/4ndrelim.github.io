@@ -1,6 +1,8 @@
 import { Link } from 'gatsby';
 import React from 'react';
 
+import RichText from '../rich-text';
+
 const classes = {
   wrapper: 'mb-6',
   // Small line above the name, e.g. "Dec 2025 · 12 min read" for posts
@@ -14,9 +16,10 @@ const classes = {
 };
 
 const SummaryItem = ({ name, description, link, internal = false, meta, date }) => {
-  let title = name;
+  // Names can have _italics_ and **bold** too (see components/rich-text)
+  let title = <RichText text={name} links={false} />;
   if (link) {
-    title = internal ? <Link to={link}>{name}</Link> : <a href={link}>{name}</a>;
+    title = internal ? <Link to={link}>{title}</Link> : <a href={link}>{title}</a>;
   }
 
   const heading = (
@@ -39,7 +42,9 @@ const SummaryItem = ({ name, description, link, internal = false, meta, date }) 
       {description && (
         <div className={classes.description}>
           {description.split('\n').map((line, index) => (
-            <p key={index}>{line}</p>
+            <p key={index}>
+              <RichText text={line} />
+            </p>
           ))}
         </div>
       )}
