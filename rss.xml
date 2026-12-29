@@ -1,50 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Andre Lin's Blog]]></title><description><![CDATA[Machine learning hobbyist turned researcher. Reads paper, builds pipelines.]]></description><link>https://4ndrelim.github.io</link><generator>GatsbyJS</generator><lastBuildDate>Mon, 30 Nov 2026 09:40:26 GMT</lastBuildDate><item><title><![CDATA[Sisyphus' Revolt]]></title><description><![CDATA[Anyone with an ombré of seemingly self-regarding IQ eventually runs into Camus. Some of us meet him early, maybe in our teenage years, in…]]></description><link>https://4ndrelim.github.io/blog/the-absurd/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/the-absurd/</guid><pubDate>Wed, 17 Dec 2025 03:23:00 GMT</pubDate><content:encoded>&lt;style&gt;
-.philo {
-  color: #00897B; /* deep teal */
-  font-family: &quot;Georgia&quot;, &quot;Times New Roman&quot;, serif;
-  background: #e0f7fa;
-  border-radius: 6px;
-  padding: 1em 1.5em;
-  margin: 1.5em 0;
-  box-shadow: 0 2px 8px rgba(0,137,123,0.07);
-}
-.philo blockquote {
-  border-left: 4px solid #00897B;
-  padding-left: 1em;
-  margin-left: 0;
-  background: none;
-  font-size: 1.13em;
-  font-style: italic;
-  line-height: 1.6;
-}
-.note-block {
-  color: #616161;
-  font-family: &quot;Helvetica Neue&quot;, Arial, sans-serif;
-  background: #f5f5f5;
-  border-left: 4px solid #90caf9;
-  padding: 1em;
-  margin: 1.5em 0;
-  font-size: 0.98em;
-  font-style: normal;
-}
-.existential {
-  color: #C62828; /* deep red for urgency */
-  font-family: &quot;Georgia&quot;, &quot;Times New Roman&quot;, serif;
-  font-size: 1.15em;
-  background: #fff8f6;
-  border-left: 4px solid #C62828;
-  padding-left: 1em;
-  margin: 1.5em 0;
-  font-style: italic;
-}
-&lt;/style&gt;
-&lt;div class=&quot;philo&quot;&gt;
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Andre Lin's Blog]]></title><description><![CDATA[Machine learning hobbyist turned researcher. Read papers, build pipelines.]]></description><link>https://4ndrelim.github.io</link><generator>GatsbyJS</generator><lastBuildDate>Tue, 29 Dec 2026 13:24:55 GMT</lastBuildDate><item><title><![CDATA[Sisyphus' Revolt]]></title><description><![CDATA[Anyone with an ombré of seemingly self-regarding IQ eventually runs into Camus. Some of us meet him early, maybe in our teenage years, in…]]></description><link>https://4ndrelim.github.io/blog/the-absurd/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/the-absurd/</guid><pubDate>Wed, 17 Dec 2025 03:23:00 GMT</pubDate><content:encoded>&lt;div class=&quot;big-quote&quot;&gt;
 &lt;blockquote&gt;
 &quot;To live with the absurd is to accept that life has no ultimate meaning — &lt;br&gt;
 and still live &lt;b&gt;fully&lt;/b&gt;, love &lt;b&gt;fiercely&lt;/b&gt;, act &lt;b&gt;ethically&lt;/b&gt;, and create &lt;b&gt;passionately&lt;/b&gt;.&quot;
 &lt;/blockquote&gt;
 &lt;/div&gt;
-&lt;div class=&quot;note-block&quot;&gt;
+&lt;div class=&quot;side-note&quot;&gt;
   &lt;blockquote&gt;
     Note: This piece is provisional. It reflects raw thoughts from ym reading awhile back, and fragments from a podcast I listened to while recovering from the hospital bed. There are some ideas I intend to revisit after re-reading &lt;em&gt;The Myth of Sisyphus&lt;/em&gt; and discussing it with a friend: Matthias Simone Canenella (or Matthew Simon Tan Castaneda).
   &lt;/blockquote&gt;
@@ -64,7 +24,7 @@ and still live &lt;b&gt;fully&lt;/b&gt;, love &lt;b&gt;fiercely&lt;/b&gt;, act &
 &lt;p&gt;We humans need purpose, coherence, and meaning. But the universe does not. It simply offers the brute facts of existence — mountains, streams, stars, heat, silence.&lt;/p&gt;
 &lt;p&gt;And it is in this disparity, &lt;strong&gt;between our hunger for meaning and the world’s indifference&lt;/strong&gt;, that the absurd is born.&lt;/p&gt;
 &lt;br&gt;
-&lt;div class=&quot;existential&quot;&gt;
+&lt;div class=&quot;question&quot;&gt;
   &lt;blockquote&gt;So then, what&apos;s the point of it all?&lt;/blockquote&gt;
 &lt;/div&gt;
 &lt;p&gt;Camus did not set out to answer this question with metaphysics or illusion. He confronted it directly, without flinching, without appeal to higher power or convenient covers. What matters is not what the world refuses to give us, but what we choose to do in the face of that refusal.&lt;/p&gt;
@@ -117,23 +77,7 @@ If you do not feel what is expected of you, &lt;strong&gt;should you fake it? Co
 &lt;p&gt;But Camus is asking something simpler, and arguably harder.&lt;/p&gt;
 &lt;p&gt;See the world as it is. &lt;br&gt;
 Refuse illusion. &lt;br&gt;
-And still say yes. &lt;br&gt;&lt;/p&gt;</content:encoded></item><item><title><![CDATA[Hospitalised]]></title><description><![CDATA[Life works in mysterious ways. It seems to know how to tailor its challenges, delivered at precisely the wrong time, to precisely the right…]]></description><link>https://4ndrelim.github.io/blog/hospital/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/hospital/</guid><pubDate>Mon, 01 Dec 2025 03:23:00 GMT</pubDate><content:encoded>&lt;style&gt;
-.info {
-    color: #008080; /* teal */
-}
-.steve {
-    color: #6B7280;
-    font-family: &quot;Helvetica Neue&quot;;
-}
-.steve blockquote {
-    border-left: 4px solid #9CA3AF;
-    padding-left: 1em;
-    margin-left: 0;
-    color: #6B7280;
-    background: none;
-}
-&lt;/style&gt;
-&lt;p&gt;Life works in mysterious ways. It seems to know how to tailor its challenges, delivered at precisely the wrong time, to precisely the right people. &lt;strong&gt;Enough to shake us. Rarely enough to break us.&lt;/strong&gt;&lt;/p&gt;
+And still say yes. &lt;br&gt;&lt;/p&gt;</content:encoded></item><item><title><![CDATA[Hospitalised]]></title><description><![CDATA[Life works in mysterious ways. It seems to know how to tailor its challenges, delivered at precisely the wrong time, to precisely the right…]]></description><link>https://4ndrelim.github.io/blog/hospital/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/hospital/</guid><pubDate>Mon, 01 Dec 2025 03:23:00 GMT</pubDate><content:encoded>&lt;p&gt;Life works in mysterious ways. It seems to know how to tailor its challenges, delivered at precisely the wrong time, to precisely the right people. &lt;strong&gt;Enough to shake us. Rarely enough to break us.&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Lately, many of my friends have been dealing with their own quiet crises. One is navigating the jilted loss of a love. Another is locked in a bitter standoff with his father, who has threatened to withdraw all support. One lost a month-long, painstakingly prepared bundle of gifts for his beloved studying abroad to a thief. Another was hurt, wrongly and unjustifiably, by a careless friend of mine, who somehow still found it in him to fervently pursue yet another girl quite immediately after, who also happened to be a close friend.&lt;/p&gt;
 &lt;p&gt;Tricky times. And yet, none of it seemed like it would ever reach me. &lt;strong&gt;I had stability&lt;/strong&gt;: did well academically, offers lined up, relationships intact. And i’d say I had a fairly strong grip on my own emotions and convictions too. &lt;strong&gt;I felt insulated. Unfazed.&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;That is, until life (or God, if you don’t mind) decided to take my health away.&lt;/p&gt;
@@ -158,7 +102,7 @@ And still say yes. &lt;br&gt;&lt;/p&gt;</content:encoded></item><item><title><![
 &lt;br&gt;
 &lt;h2&gt;The Symptoms&lt;/h2&gt;
 &lt;p&gt;The symptoms unfolded quietly over the week. It began with my legs looking slightly swollen. I thought little of it, figuring it was just due to running hard the previous day (see above dropdown).
-&lt;em&gt;Dead wrong.&lt;/em&gt;&lt;/p&gt;
+&lt;span class=&quot;thoughts&quot;&gt;&lt;em&gt;Dead wrong.&lt;/em&gt;&lt;/span&gt;&lt;/p&gt;
 &lt;p&gt;I lost my appetite on Monday. Food poisoning, maybe, except there wasn’t the diarrhoea I was expecting, just one minor episode. I found myself sticking to soup and porridge.&lt;/p&gt;
 &lt;p&gt;By Tuesday, the swelling had worsened. Walking became much harder. Still, I thought I could tough it out.&lt;/p&gt;
 &lt;p&gt;By Wednesday, I figured I should probably exercise. I felt heavy. Bloated and fat even. I blamed excess calories from the past few days. Climbing helped a little, but in hindsight it was probably due to adrenaline. A friend commented that my feet looked ridiculously swollen, and indeed, I couldn’t fit into my climbing shoes without forcing them on. The signs should have been obvious. I was struggling on climbs that had previously come easily. Little did I know I was &lt;a href=&quot;https://5.life/blog/2024/05/01/crimp-climbing-101-the-essential-techniques-and-training-tips/&quot;&gt;crimping&lt;/a&gt; far above my body weight.&lt;/p&gt;
@@ -205,7 +149,7 @@ And still say yes. &lt;br&gt;&lt;/p&gt;</content:encoded></item><item><title><![
           &lt;img class=&quot;gatsby-resp-image-image&quot; src=&quot;/static/60bc33f078985454d70aba7bac724e41/9e48d/chonky.jpg&quot; alt=&quot;Swelling feet 2&quot; title=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot;&gt;
         &lt;/picture&gt;&lt;/a&gt;
     &lt;/span&gt;&lt;figcaption&gt;After hospitalised when it persisted&lt;/figcaption&gt;&lt;/figure&gt;&lt;/div&gt;
-&lt;p&gt;The doctor finally came around to see me. It was interesting to watch a calm expression slowly give way to confusion and urgency. She shook her head and murmured that the symptoms didn’t add up. What followed was a rectal exam, an impromptu blood test, a urine test, and thirty minutes later, I was effectively under hospital arrest. They refused to let me leave and warded me immediately. &lt;br&gt;&lt;em&gt;Seems serious.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;The doctor finally came around to see me. It was interesting to watch a calm expression slowly give way to confusion and urgency. She shook her head and murmured that the symptoms didn’t add up. What followed was a rectal exam, an impromptu blood test, a urine test, and thirty minutes later, I was effectively under hospital arrest. They refused to let me leave and warded me immediately. &lt;br&gt;&lt;span class=&quot;thoughts&quot;&gt;&lt;em&gt;Seems serious.&lt;/em&gt;&lt;/span&gt;&lt;/p&gt;
 &lt;p&gt;The junior doctor had no idea what was going on but the blood results showed severe abnormalities. That’s when the senior doctors stepped in. But they were equally unsure. So began the race against time.&lt;/p&gt;
 &lt;p&gt;It was around then that I was escorted by the nurse to check my weight. &lt;strong&gt;A whopping 84kg&lt;/strong&gt;. It was a confusing number. My first thought was that the scale was wrong. It had to be. &lt;strong&gt;I was 64kg&lt;/strong&gt; a week ago.&lt;/p&gt;
 &lt;details&gt;
@@ -247,7 +191,7 @@ And still say yes. &lt;br&gt;&lt;/p&gt;</content:encoded></item><item><title><![
 &lt;/details&gt;
 &lt;br&gt;
 &lt;p&gt;What followed were weeks of hospitalisation, and likely months of recovery. The doctors eventually concluded its nephrotic syndrome, an umbrella diagnosis, but suspected that my immune system had turned on my kidneys. &lt;em&gt;Strange.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;The proposed fix was simple, but damaging. Suppress the immune system with high doses of steroids (not the muscle-building kind..) enough to break the body, though if prolonged, erodes the mind. &lt;strong&gt;Unfortunate&lt;/strong&gt;. &lt;em&gt;I’ve always valued the sanctity of the mind.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;The proposed fix was simple, but damaging. Suppress the immune system with high doses of steroids (not the muscle-building kind..) enough to break the body, though if prolonged, erodes the mind. &lt;strong&gt;Unfortunate&lt;/strong&gt;. &lt;span class=&quot;thoughts&quot;&gt;&lt;em&gt;I’ve always valued the sanctity of the mind.&lt;/em&gt;&lt;/span&gt;&lt;/p&gt;
 &lt;figure class=&quot;photo photo--single photo--portrait&quot; style=&quot;--ratio: 0.749&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;&lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/5ad82508c98762d97a56c0efd61cc8c0/71613/night_pic.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
       &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 133.4763948497854%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEBQL/xAAYAQACAwAAAAAAAAAAAAAAAAAAAwECBP/aAAwDAQACEAMQAAABhsqiVekrAzVj9COTOCf/xAAcEAEBAQABBQAAAAAAAAAAAAABAgMRAAQhMkH/2gAIAQEAAQUCk4o8knBIWaZsPbo45adVNXc2QUBfyvb/xAAXEQEBAQEAAAAAAAAAAAAAAAAAAREC/9oACAEDAQE/AWr1Y2v/xAAXEQADAQAAAAAAAAAAAAAAAAAAAREC/9oACAECAQE/ASGcqER//8QAHhAAAgICAgMAAAAAAAAAAAAAAAECERAxEiFBcYH/2gAIAQEABj8C942daONojdWOpIuMvrON9rY14wz/xAAcEAEAAgMAAwAAAAAAAAAAAAABABEhMUFRgbH/2gAIAQEAAT8hQ1ENWZJ5mCynUFipmCXpH44KcRi1jqav3GlgSB9N4DsIgAQCK0jdjt+z/9oADAMBAAIAAwAAABBszfL/xAAYEQEBAAMAAAAAAAAAAAAAAAABABAhUf/aAAgBAwEBPxA3g4hHa//EABcRAQEBAQAAAAAAAAAAAAAAAAEAEFH/2gAIAQIBAT8QwoLPO//EAB0QAQADAAIDAQAAAAAAAAAAAAEAESFBUTFhgcH/2gAIAQEAAT8QPHWhjLiqOBOJqEltYzx5IZfj5EpRUXCd5+ynw2U6nMNUowtuSdqlGzBwtra9TDqisO1QR40MCAoauo74E1yn/9k=&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
   &lt;picture&gt;
@@ -265,7 +209,7 @@ And still say yes. &lt;br&gt;&lt;/p&gt;</content:encoded></item><item><title><![
 &lt;h2&gt;It’s Not Too Bad&lt;/h2&gt;
 &lt;p&gt;I like to think it’s my straightforward nature, and maybe a genuine effort to connect with people, whether that means speaking my mind or owning up to mistakes, that helps me keep good friends around. It was during this period that I realised &lt;strong&gt;how strong my support system really is, stitched together from different phases of life&lt;/strong&gt;: decade-long friends from secondary school, my JC clique, a few from army, and several steadfast, weathered friendships from my current phase in university.&lt;/p&gt;
 &lt;p&gt;I enjoy their company. They brought me food, sat around for chats, and played games with me. My paranoid friend even tutored me on Mathematical Logic. Small things, but they mattered.&lt;/p&gt;
-&lt;p&gt;But I could feel it. &lt;strong&gt;The fatigue, the weariness, the moments of daze, and the the flesh weakening&lt;/strong&gt;. Still, days passed better with people coming by and I felt more optimistic for a quick recovery. Maybe I could still make it for my month-long Japan backpacking trip. Maybe even the Standard Chartered Marathon in early December.&lt;br&gt;&lt;em&gt;Stupidly optimistic.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;But I could feel it. &lt;strong&gt;The fatigue, the weariness, the moments of daze, and the the flesh weakening&lt;/strong&gt;. Still, days passed better with people coming by and I felt more optimistic for a quick recovery. Maybe I could still make it for my month-long Japan backpacking trip. Maybe even the Standard Chartered Marathon in early December.&lt;br&gt;&lt;span class=&quot;thoughts&quot;&gt;&lt;em&gt;Stupidly optimistic.&lt;/em&gt;&lt;/span&gt;&lt;/p&gt;
 &lt;details&gt;
     &lt;summary&gt;An Attempt at Getting Mala..&lt;/summary&gt;
     &lt;span style=&quot;font-size:13px;&quot; class=&quot;info&quot;&gt;
@@ -332,7 +276,7 @@ And still say yes. &lt;br&gt;&lt;/p&gt;</content:encoded></item><item><title><![
     &lt;/span&gt;&lt;figcaption&gt;And more..&lt;/figcaption&gt;&lt;/figure&gt;&lt;/div&gt;
 &lt;h2&gt;Seeds of Change (III) ?&lt;/h2&gt;
 &lt;br&gt;
-&lt;div class=&quot;steve&quot;&gt;
+&lt;div class=&quot;quote&quot;&gt;
 &lt;blockquote&gt;
 I grow little of the food I eat, and of the little I do grow&lt;br&gt;
 I did not breed or perfect the seeds.&lt;br&gt;
@@ -375,7 +319,7 @@ Sent from my Ipad
 &lt;details&gt;
     &lt;summary&gt;The doctors may say its idiopathic..&lt;/summary&gt;
     &lt;span style=&quot;font-size:13px;&quot; class=&quot;info&quot;&gt;
-        But deep in my heart of hearts.. I know this is the cause: &lt;em&gt;Damned risotto..&lt;/em&gt;&lt;br&gt;
+        But deep in my heart of hearts.. I know this is the cause: &lt;span class=&quot;thoughts&quot;&gt;&lt;em&gt;Damned risotto..&lt;/em&gt;&lt;/span&gt;&lt;br&gt;
         &lt;figure class=&quot;photo photo--single photo--portrait&quot; style=&quot;--ratio: 0.749&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;&lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/1de5ac41bf9306ef39a144c5dc277410/71613/damned_risotto.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
       &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 133.4763948497854%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAEDBAX/xAAWAQEBAQAAAAAAAAAAAAAAAAACAwT/2gAMAwEAAhADEAAAAVaM812dErLE+foKuREf/8QAHBAAAgMAAwEAAAAAAAAAAAAAAQIAAxESEyEi/9oACAEBAAEFAqKxWpSmwZ1Rz7uwD5cRVWNcQWY7WY4HL//EABcRAQEBAQAAAAAAAAAAAAAAAAARAQL/2gAIAQMBAT8BzjIqq//EABgRAAMBAQAAAAAAAAAAAAAAAAABEQIQ/9oACAECAQE/AXp3kIf/xAAdEAEAAQMFAAAAAAAAAAAAAAABAAIQERIgITFh/9oACAEBAAY/As19s5pSaUW5meQdv//EAB0QAAMAAwEAAwAAAAAAAAAAAAABESExQVFhcbH/2gAIAQEAAT8hcPoCD+Z0O+Jad4Q60NNKhT2ml0zNW/gWqsr0Y1Z4Ws9GRZHMkf/aAAwDAQACAAMAAAAQW9qO/8QAFxEBAQEBAAAAAAAAAAAAAAAAAREAQf/aAAgBAwEBPxCBXKGYUmg5v//EABgRAQEBAQEAAAAAAAAAAAAAAAEAESEx/9oACAECAQE/ENRIBNk+wnu3/8QAHRABAQADAAIDAAAAAAAAAAAAAREAITFBUWFx8P/aAAgBAQABPxBShjB4PX3kGJYbQ4TnVT6XMcJruJw/OaBux777MIjBLs4KQU0WOCUJSr59ecncB0l1jLNwk3TFSCzP/9k=&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
   &lt;picture&gt;
@@ -391,7 +335,7 @@ Sent from my Ipad
         &lt;/picture&gt;&lt;/a&gt;
     &lt;/span&gt;&lt;/figure&gt;
     &lt;/span&gt;
-&lt;/details&gt;</content:encoded></item><item><title><![CDATA[Hong Kong: The City That Never Sleeps]]></title><description><![CDATA[Okay.. the description was admittedly dramatic. Just click-bait. Not all was bad, of course. But Hong Kong does remind me of an alternate…]]></description><link>https://4ndrelim.github.io/blog/hong-kong/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/hong-kong/</guid><pubDate>Mon, 18 Nov 2024 03:23:00 GMT</pubDate><content:encoded>&lt;p&gt;Okay.. the description was admittedly dramatic. Just click-bait. Not all was bad, of course. But Hong Kong does remind me of an alternate Singapore — similar in so many ways but I am often reminded this isn’t home. And as a true blue Singaporean, naturally I would diss a little on my lovable sunny island, and by extension, its twin.&lt;/p&gt;
+&lt;/details&gt;</content:encoded></item><item><title><![CDATA[Hong Kong: The City That Never Sleeps]]></title><description><![CDATA[Okay.. the description was admittedly dramatic. Click-bait. Not all was bad, of course. But Hong Kong does remind me of an alternate…]]></description><link>https://4ndrelim.github.io/blog/hong-kong/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/hong-kong/</guid><pubDate>Mon, 18 Nov 2024 03:23:00 GMT</pubDate><content:encoded>&lt;p&gt;Okay.. the description was admittedly dramatic. Click-bait. Not all was bad, of course. But Hong Kong does remind me of an alternate Singapore — similar in so many ways but I am often reminded this isn’t home. And as a true blue Singaporean, naturally I would diss a little on my lovable sunny island, and by extension, its twin.&lt;/p&gt;
 &lt;figure class=&quot;photo photo--single photo--landscape&quot; style=&quot;--ratio: 1.331&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
       &lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/bbe3a3c1346482c6c12cfaaa518586e6/d79eb/skyline.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
     &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 75.10729613733905%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAPABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQFAv/EABUBAQEAAAAAAAAAAAAAAAAAAAEC/9oADAMBAAIQAxAAAAFN6PuGsShP/8QAGRAAAwEBAQAAAAAAAAAAAAAAAAECERMh/9oACAEBAAEFAoeCpDuT06PbtW//xAAUEQEAAAAAAAAAAAAAAAAAAAAQ/9oACAEDAQE/AT//xAAVEQEBAAAAAAAAAAAAAAAAAAABEP/aAAgBAgEBPwEn/8QAGBAAAwEBAAAAAAAAAAAAAAAAAAEQESH/2gAIAQEABj8CnYtZp//EABsQAAMBAAMBAAAAAAAAAAAAAAABESFBUXGR/9oACAEBAAE/IaNOyJvS+mWuPGNNBxGB2n//2gAMAwEAAgADAAAAELMf/8QAFBEBAAAAAAAAAAAAAAAAAAAAEP/aAAgBAwEBPxA//8QAFREBAQAAAAAAAAAAAAAAAAAAABH/2gAIAQIBAT8QI//EABwQAQACAgMBAAAAAAAAAAAAAAEAESFRMUFhkf/aAAgBAQABPxANPdNfYYFGYeANeJRhefGBlJgBWyHLUM9V5P/Z&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
@@ -404,18 +348,17 @@ Sent from my Ipad
 /static/bbe3a3c1346482c6c12cfaaa518586e6/a7c53/skyline.jpg 465w,
 /static/bbe3a3c1346482c6c12cfaaa518586e6/9e48d/skyline.jpg 930w,
 /static/bbe3a3c1346482c6c12cfaaa518586e6/d79eb/skyline.jpg 1280w&quot; sizes=&quot;(min-width: 1024px) 700px, 100vw&quot; type=&quot;image/jpeg&quot;&gt;
-          &lt;img class=&quot;gatsby-resp-image-image&quot; src=&quot;/static/bbe3a3c1346482c6c12cfaaa518586e6/9e48d/skyline.jpg&quot; alt=&quot;Skyline from Victoria Peak.&quot; title=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot;&gt;
+          &lt;img class=&quot;gatsby-resp-image-image&quot; src=&quot;/static/bbe3a3c1346482c6c12cfaaa518586e6/9e48d/skyline.jpg&quot; alt=&quot;Skyline from Victoria Peak&quot; title=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot;&gt;
         &lt;/picture&gt;
   &lt;/a&gt;
-    &lt;/span&gt;&lt;figcaption&gt;Skyline from Victoria Peak.&lt;/figcaption&gt;&lt;/figure&gt;
+    &lt;/span&gt;&lt;figcaption&gt;Skyline from Victoria Peak&lt;/figcaption&gt;&lt;/figure&gt;
 &lt;h2&gt;The Parallels, and the Cracks&lt;/h2&gt;
-&lt;p&gt;You see many similarities between Hong Kong and Singapore. Both tiny city-states (debatable for HK..). Both densely packed. Both financial hubs. Late-night diners are a common sight for those on OT. People are always rushing — eating, driving, honking (same angsty drivers..), and generally moving with urgency.&lt;/p&gt;
+&lt;p&gt;You see many similarities between Hong Kong and Singapore. Both tiny city-states (well, might be debatable for HK..). Both densely packed. Both financial hubs. Late-night diners are a common sight for those on OT. People are always rushing — eating, driving, honking (same angsty drivers..), and generally moving with urgency.&lt;/p&gt;
 &lt;p&gt;Even the metro system feels familiar, right down to the colour schemes. And yet, every now and then, you’re reminded things aren’t quite the same. In Singapore, we have the MRT; here, it’s the MTR. Here, people speak Cantonese, and maybe it’s the dialect, but it often comes across more abrasive than Mandarin (or maybe Singlish softens our tone and makes us feel warmer).&lt;/p&gt;
 &lt;p&gt;Food prices are roughly similar, though portions here tend to be more generous. I’ve never received a full-moon slice of luncheon meat in Singapore, but that seems to be the norm here. In Singapore, we keep left when walking. Here, the default is the right.&lt;/p&gt;
 &lt;p&gt;I also noticed that Hong Kong feels like a more extreme version of Singapore’s inequality gap. Older areas like Kowloon, Sham Shui Po, Mong Kok have fuzzy streets littered with trash, cockroaches running amok, stalls and picnic mats propped up wherever space permits. Tight, messy, compact. Just really chaotic.&lt;/p&gt;
 &lt;p&gt;This stands in stark contrast to Hong Kong Island. Clean, immaculate, and almost surgical. Walking through Causeway Bay and Wan Chai, I couldn’t believe how pristine everything looked. It felt as though the city had quietly given up on its older parts and poured all its resources into the new.&lt;/p&gt;
 &lt;p&gt;And i’m not sure why but I sensed a certain dread in people’s eyes. Back in Singapore, there’s still an energy, you hear people complain, even if it’s just the loud minority on Reddit. Here, people seem quieter. Less inclined to talk, less inclined to complain (except when rushing you out during lunch hour). Just trudging along.&lt;/p&gt;
-&lt;br&gt;
 &lt;h2&gt;Life at Hong Kong&lt;/h2&gt;
 &lt;h3&gt;Work&lt;/h3&gt;
 &lt;p&gt;I was glad to have landed an internship, an ML one, no less. A good learning opportunity. My accommodation was about an hour away from the office, which wasn’t ideal, but it did help me develop a reading habit.&lt;/p&gt;
@@ -525,17 +468,17 @@ Sent from my Ipad
 &lt;p&gt;&lt;strong&gt;They speak with gusto&lt;/strong&gt;. Big plans. Six-figure salaries. Seven-figure bonuses. The prototype of a stereotypical romantic hustler. You hear endless yappery about optimisation, wanting furious pace, intense growth, and the same “work hard, play hard” narrative, often used to justify wild nights and heavy drinking sessions across Hong Kong night clubs.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;The thrill of life has to match the intensity of their work or passion&lt;/strong&gt;, they’d say. &lt;br&gt;
 &lt;em&gt;tsk&lt;/em&gt;.&lt;/p&gt;
-&lt;br&gt;
 &lt;p&gt;Give it a few years. Then speak to the survivors.&lt;/p&gt;
 &lt;p&gt;They are successful, but jaded. Sunken eyes in their early thirties. Vast wealth accumulated, so much that trivialities no longer matter. They eat without looking at prices, spend without batting an eyelid. &lt;strong&gt;After all, they can well afford it, so why stress over balancing desires and costs?&lt;/strong&gt; &lt;br&gt; And yet, when you speak to them, something clearly went awry.&lt;/p&gt;
 &lt;p&gt;I met a lawyer in her late 30s/early 40s. She’s partner now but it came at a cost. She told me she came to Hong Kong originally for exposure, intending to stay only for a year before returning to Singapore, settling down and starting a family. Years passed and some plans dissolved. Before she realised it, a decade had gone by. Now, she remains single and doesn’t know what else to do but continue. And soon, she’ll have spent more time in Hong Kong than she lived in Singapore. How does she feel about all these? She doesn’t know either.&lt;/p&gt;
 &lt;p&gt;I met a jaded quant at the bouldering gym. Early 30s and currently working at one of the big names HFT. Strangely, i’d always see him at the gym, no matter what erratic timing I chose to visit. One would think he’d be busy tracking the market or have better things to do on rest days. When I asked why he visits so often, he said that sometimes he doesn’t know where else to go. So he heads to the gym, not always to climb, but also to meet people and chat. That helps to kill time.&lt;/p&gt;
-&lt;p&gt;And then a fellow SWE working remotely. He told me he has a girlfriend back in Canada whom he had met during University days. They’ve been long-distance for awhile and he hasn’t seen her in a year. &lt;em&gt;“Why not visit?”&lt;/em&gt; I asked. His response was peculiar.. &lt;em&gt;“Yeah I would if I were happier I guess. I don’t know.”&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;And then a fellow SWE working remotely. He told me he has a girlfriend back in Canada whom he had met during University days. They’ve been long-distance for awhile and he hasn’t seen her in a year. &lt;br&gt;
+&lt;em&gt;&lt;span style=&quot;color: var(--color-caption)&quot;&gt;“Why not visit?”&lt;/span&gt;&lt;/em&gt; I asked. His response was peculiar.. &lt;em&gt;&lt;span style=&quot;color: var(--color-caption)&quot;&gt;“Yeah I would if I were happier I guess. I don’t know.”&lt;/span&gt;&lt;/em&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;&lt;em&gt;“I don’t know”&lt;/em&gt;&lt;/strong&gt; seems to be a common appendix to many conversations here. A quiet sign of being lost.&lt;/p&gt;
 &lt;br&gt;
 &lt;h2&gt;Friends That Made Life Less Jaded&lt;/h2&gt;
-&lt;p&gt;Most of the interns fell into the first group. We are a young bunch of ambitious 20s. Many were from from fancy western ivy league schools too with high aspirations. There was some bragging, some one-upping. Still, not unwelcomed, they balanced out the pessimism.&lt;/p&gt;
-&lt;p&gt;Anyway, being young in Hong Kong, with stressful days, bustling night life and a chance to don fancy apparels, someone was sure to propose drinks and bars. I figured I should get the full expeirence and tagged along for some.&lt;/p&gt;
+&lt;p&gt;Most of the interns fell into the first group. We are a young bunch of ambitious twenty-something-year-olds. Many were from from fancy western ivy league schools too with high aspirations. There was some bragging, some one-upping. Still, not unwelcomed, they balanced out the pessimism.&lt;/p&gt;
+&lt;p&gt;Anyway, being young in Hong Kong, with stressful days, bustling night life and a chance to don fancy apparels, someone was sure to propose drinks and bars. I figured I should get the full experience and tagged along for some.&lt;/p&gt;
 &lt;div class=&quot;photos&quot; style=&quot;--ratios: 1.498; --count: 2&quot;&gt;&lt;figure class=&quot;photo photo--portrait&quot; style=&quot;--ratio: 0.749&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
       &lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/780fa630132d7da53678f17f2f5ed625/71613/shots.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
     &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 133.4763948497854%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDAQT/xAAXAQEBAQEAAAAAAAAAAAAAAAACAAED/9oADAMBAAIQAxAAAAGuKhchRmeJXKR2lz//xAAdEAABBAIDAAAAAAAAAAAAAAABAAIDERASIjJC/9oACAEBAAEFAgo6cpOwkFHVPoHanOda5L1j/8QAFxEBAQEBAAAAAAAAAAAAAAAAAQAQEv/aAAgBAwEBPwHFu2//xAAWEQEBAQAAAAAAAAAAAAAAAAARABD/2gAIAQIBAT8BI3//xAAbEAACAgMBAAAAAAAAAAAAAAAAIRExARAgIv/aAAgBAQAGPwI95gWpsQixcf/EABwQAAMBAQADAQAAAAAAAAAAAAABIRExEEFRcf/aAAgBAQABPyHhwZWJb6YdNPcV2oZ6p2QeU8aF0Hp9Ab/LwxbwXD//2gAMAwEAAgADAAAAEGPb/f/EABcRAQEBAQAAAAAAAAAAAAAAAAEAERD/2gAIAQMBAT8QcDmE1//EABgRAAMBAQAAAAAAAAAAAAAAAAARIQEx/9oACAECAQE/EKbMjo4M/8QAHRAAAgIDAAMAAAAAAAAAAAAAAREAITFRYUGR0f/aAAgBAQABPxCiWsomg+bhlkgIfWoBJSVkbgm1yFDBWWCvGA0Gg0fMDwSxmHI3FpYgCRpo/I1IVKQKT//Z&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
@@ -653,16 +596,14 @@ Sent from my Ipad
   &lt;/a&gt;
     &lt;/span&gt;&lt;/figure&gt;
 &lt;p&gt;Home-made matcha ice cream. Excellent.&lt;/p&gt;
-&lt;br&gt;
 &lt;h2&gt;Getting Out.&lt;/h2&gt;
 &lt;p&gt;Ok but the jadedness was starting to creep in. Maybe it was listening too much of &lt;a href=&quot;https://www.youtube.com/watch?v=qu_FSptjRic&quot;&gt;Beyond’s 海闊天空&lt;/a&gt; or &lt;a href=&quot;https://www.youtube.com/watch?v=xpSh3OgTNdY&quot;&gt;Lowell Lo’s 一生所愛&lt;/a&gt; but the existential thoughts came.&lt;/p&gt;
 &lt;p&gt;All the stories, the contrast between youthful hustle and quiet cynicism, and jaded vibes reminded me of Will Emerson from &lt;a href=&quot;https://en.wikipedia.org/wiki/Margin_Call&quot;&gt;&lt;em&gt;Margin Call&lt;/em&gt;&lt;/a&gt; (an excellent movie by the way). Will Emerson was the Head of Trading at the bank, an intense trader bagging home a million dollar in bonuses and would spend it all on cocaine and hookers. He is clearly highly intelligent, highly aware, and highly critical.&lt;/p&gt;
 &lt;p&gt;But these people reject beliefs and tear meaning down, and for awhile it works. They become critics of everything — religion, morality, love, family — until they are alone in a desert of their own making, proud of the emptiness, calling it clarity. Their logic is airtight, convincing, but it leaves them no reason to hope. Then they wonder why they feel like ghosts in their own skin.&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;&lt;em&gt;“A slow erosion masked by eloquence, intelligence, insight. One day they are dissecting morality, the next, they are rationalizing cruelty. And by the end, they are nothing but clever corpses playing with words.. The smarter they are, the more intricate the justification.”&lt;/em&gt;
-— &lt;strong&gt;Excerpt from Dostoevsky&lt;/strong&gt;&lt;/p&gt;
+— &lt;strong&gt;Podcast on the Works of Dostoevsky&lt;/strong&gt;&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;br&gt;
 &lt;p&gt;Anyway, I had the option to extend my stay till the end of the year or go back home and take a pay cut. I chose the latter. That decision would later become the origin of my ML full-stack journey.&lt;/p&gt;
 &lt;p&gt;I’ll return to Hong Kong some day to visit the boys. But before leaving, one last climb.&lt;/p&gt;
 &lt;figure class=&quot;photo photo--single photo--portrait&quot; style=&quot;--ratio: 0.749&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
@@ -680,12 +621,7 @@ Sent from my Ipad
           &lt;img class=&quot;gatsby-resp-image-image&quot; src=&quot;/static/f253b380a87b82ead3d19784e3aa0c57/9e48d/ed_kevin_me.jpg&quot; alt=&quot;3 idiots at the bouldering gym&quot; title=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot;&gt;
         &lt;/picture&gt;
   &lt;/a&gt;
-    &lt;/span&gt;&lt;/figure&gt;</content:encoded></item><item><title><![CDATA[Norway ain't no way!]]></title><description><![CDATA[No way ain’t Norway. The North Norway is the furthest north i’ve ever been. The month-long back packing trip in Norway was split into two…]]></description><link>https://4ndrelim.github.io/blog/norway/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/norway/</guid><pubDate>Mon, 01 Jul 2024 03:23:00 GMT</pubDate><content:encoded>&lt;style&gt;
-.info {
-    color: #008080; /* teal */
-}
-&lt;/style&gt;
-&lt;p&gt;&lt;em&gt;No way ain’t Norway.&lt;/em&gt;&lt;/p&gt;
+    &lt;/span&gt;&lt;/figure&gt;</content:encoded></item><item><title><![CDATA[Norway ain't no way!]]></title><description><![CDATA[No way ain’t Norway. The North Norway is the furthest north i’ve ever been. The month-long back packing trip in Norway was split into two…]]></description><link>https://4ndrelim.github.io/blog/norway/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/norway/</guid><pubDate>Mon, 01 Jul 2024 03:23:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;span style=&quot;color: var(--color-caption)&quot;&gt;&lt;em&gt;No way ain’t Norway.&lt;/em&gt;&lt;/span&gt;&lt;/p&gt;
 &lt;figure class=&quot;photo photo--single photo--landscape&quot; style=&quot;--ratio: 1.331&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
       &lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/4005ab457a63a32c912eb2ea7e15e289/d79eb/norway.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
     &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 75.10729613733905%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAPABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMFBP/EABYBAQEBAAAAAAAAAAAAAAAAAAIBA//aAAwDAQACEAMQAAABGYV6OkTw3//EABoQAAMBAAMAAAAAAAAAAAAAAAABAhIDEyL/2gAIAQEAAQUCUGTJ4k63Q45Ef//EABgRAAMBAQAAAAAAAAAAAAAAAAABUQIS/9oACAEDAQE/AU1DrMP/xAAXEQEAAwAAAAAAAAAAAAAAAAAAAREi/9oACAECAQE/AZtt/8QAGhAAAgIDAAAAAAAAAAAAAAAAAAECESAhof/aAAgBAQAGPwLC0zU+n//EABoQAAMBAAMAAAAAAAAAAAAAAAABETEhQVH/2gAIAQEAAT8hpjTJzsljSq7yWYnlJidJ6P/aAAwDAQACAAMAAAAQ+P8A/8QAFhEBAQEAAAAAAAAAAAAAAAAAARAh/9oACAEDAQE/EDGwP//EABcRAAMBAAAAAAAAAAAAAAAAAAABESH/2gAIAQIBAT8QviZB/8QAGxABAAIDAQEAAAAAAAAAAAAAAQARIUFhMVH/2gAIAQEAAT8QKn0MIwNtXG57jJyXD3FXfmo0fXu1sIiJGRs5P//Z&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
@@ -703,7 +639,7 @@ Sent from my Ipad
   &lt;/a&gt;
     &lt;/span&gt;&lt;/figure&gt;
 &lt;h1&gt;The North&lt;/h1&gt;
-&lt;p&gt;Norway is the furthest north i’ve ever been. The month-long back packing trip in Norway was split into two parts: first two weeks with friends from my ACJC days, and the next two, a solo trip making my way from Tromsø back down to Oslo. I’ll keep this post short. It’s part of a series of trips that grew from the &lt;a href=&quot;../seeds-of-change-2/&quot;&gt;seeds&lt;/a&gt;. But Norway was at least special enough to pause and write about.&lt;/p&gt;
+&lt;p&gt;Norway is the furthest north i’ve ever been. The month-long back packing trip in Norway was split into two parts: first two weeks with friends from my &lt;a href=&quot;https://www.acjc.moe.edu.sg/&quot;&gt;ACJC&lt;/a&gt; days, and the next two, a solo trip making my way from Tromsø back down to Oslo. I’ll keep this post short. It’s part of a series of trips that grew from the &lt;a href=&quot;../seeds-of-change-2/&quot;&gt;seeds&lt;/a&gt;. But Norway was at least special enough to pause and write about.&lt;/p&gt;
 &lt;figure class=&quot;photo photo--single photo--small photo--square&quot; style=&quot;--ratio: 0.886&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
       &lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/ece5e709bd1e844c6369a266547cb9d4/2b1a2/globe.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
     &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 112.87553648068669%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAXABQDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAIDBAX/xAAWAQEBAQAAAAAAAAAAAAAAAAABAgD/2gAMAwEAAhADEAAAAeOnRcGhLnsM0Af/xAAaEAADAAMBAAAAAAAAAAAAAAAAAQIQESES/9oACAEBAAEFAlHNSOO+hipaVFVLx//EABYRAQEBAAAAAAAAAAAAAAAAAAAREP/aAAgBAwEBPwFUz//EABYRAQEBAAAAAAAAAAAAAAAAAAAREP/aAAgBAgEBPwFFz//EABkQAAIDAQAAAAAAAAAAAAAAAAERABAgIf/aAAgBAQAGPwLsRFIa/8QAGhABAQEBAQEBAAAAAAAAAAAAAQARITFBgf/aAAgBAQABPyH3D8kHTswg6QvpaHvtgcsk2Ew2Xb//2gAMAwEAAgADAAAAEF83AP/EABYRAQEBAAAAAAAAAAAAAAAAAAEREP/aAAgBAwEBPxCtwhbn/8QAFhEBAQEAAAAAAAAAAAAAAAAAARAR/9oACAECAQE/EACNT//EABsQAQADAAMBAAAAAAAAAAAAAAEAESExQVFh/9oACAEBAAE/EH1lePE2ICszemfDkbJXdFvPLAwLbtivABsumEy/n2VkR73HV8HR5P/Z&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
@@ -947,7 +883,7 @@ Sent from my Ipad
   &lt;/a&gt;
     &lt;/span&gt;&lt;/figure&gt;
 &lt;h2&gt;We Feasted&lt;/h2&gt;
-&lt;p&gt;Oh we did not hold back on food. We enjoyed both cheap and fancy options throughout our stay. &lt;br&gt;Below were some of the fancier ones.&lt;/p&gt;
+&lt;p&gt;Oh we did not hold back on food. We enjoyed both cheap and fancy options throughout our stay. Below were some of the fancier ones.&lt;/p&gt;
 &lt;div class=&quot;photos&quot; style=&quot;--ratios: 1.498; --count: 2&quot;&gt;&lt;figure class=&quot;photo photo--portrait&quot; style=&quot;--ratio: 0.749&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
       &lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/9d07c3b7345e2457ab971e4a1e52693d/71613/food5.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
     &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 133.4763948497854%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIEAwH/xAAYAQADAQEAAAAAAAAAAAAAAAABAwQAAv/aAAwDAQACEAMQAAABkZlkq6VC2E1Lc7M1Af/EABwQAAICAwEBAAAAAAAAAAAAAAECABEDBBMQEv/aAAgBAQABBQIa4nBYMfyMjN0trjKHh17gSoPf/8QAGREAAwEBAQAAAAAAAAAAAAAAAAERAhIh/9oACAEDAQE/AbleQ5Q8pkP/xAAbEQACAQUAAAAAAAAAAAAAAAAAARECEiEiMf/aAAgBAgEBPwHd5kuYqmuEs//EAB4QAAEEAQUAAAAAAAAAAAAAAAEAEBEhAhIgMUGB/9oACAEBAAY/ArtoWnpCM5D3HgXJ2f/EAB4QAQACAgEFAAAAAAAAAAAAAAEAESExEEFhkaGx/9oACAEBAAE/IQGT8S7E3CCGjace4XFDvvCkshheE0nSASxfJCGyJXn/2gAMAwEAAgADAAAAEOsfg//EABgRAQEBAQEAAAAAAAAAAAAAAAEAQREx/9oACAEDAQE/EOqDEvQIBl//xAAXEQEBAQEAAAAAAAAAAAAAAAABACER/9oACAECAQE/EDhD22x1Lat//8QAHRABAQADAAIDAAAAAAAAAAAAAREAITFBUXGBsf/aAAgBAQABPxA4Jb5r6GLBAYARY3mHF4grHlYQSaBnPrCUBH2byFXddFZADNWL8t4zChtWfmTC6yt74x7n/9k=&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
@@ -1073,7 +1009,7 @@ Sent from my Ipad
   &lt;/a&gt;
     &lt;/span&gt;&lt;/figure&gt;&lt;/div&gt;
 &lt;p&gt;&lt;em&gt;Pricey.. oh but,&lt;/em&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot;&gt;&lt;b&gt;&lt;em&gt;this is it, man!&lt;/em&gt;&lt;/b&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot;&gt;&lt;span class=&quot;thoughts&quot;&gt;&lt;em&gt;this is it, man!&lt;/em&gt;&lt;/span&gt;&lt;/p&gt;
 &lt;br&gt;
 &lt;h2&gt;Games and Chill&lt;/h2&gt;
 &lt;p&gt;Some days we decided to just chill at our Airbnb. Interestingly, the owner was a man named Miguel originally from Africa. He fits, almost too well, the image of a mysterious man with a past. A well-built figure with scars and tattoos. Seeing him don an apron and vacuum the floor somehow better completed the picture.&lt;/p&gt;
@@ -1173,7 +1109,7 @@ Sent from my Ipad
   &lt;/a&gt;
     &lt;/span&gt;&lt;/figure&gt;
 &lt;p&gt;Some mornings, I’d wake up, and sigh to myself:&lt;/p&gt;
-&lt;p align=&quot;center&quot;&gt;&lt;b&gt;&lt;em&gt;This is it, man.&lt;/em&gt;&lt;/b&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot;&gt;&lt;span class=&quot;thoughts&quot;&gt;&lt;em&gt;This is it, man.&lt;/em&gt;&lt;/span&gt;&lt;/p&gt;
 &lt;figure class=&quot;photo photo--single photo--landscape&quot; style=&quot;--ratio: 1.331&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
       &lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/279b5649be254c0779199d9863698ea8/d79eb/the_goat.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
     &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 75.10729613733905%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAPABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAEFBP/EABUBAQEAAAAAAAAAAAAAAAAAAAAC/9oADAMBAAIQAxAAAAHY5yuapND/xAAZEAACAwEAAAAAAAAAAAAAAAAAAgEREhP/2gAIAQEAAQUC2pakZJaDot7U/8QAFREBAQAAAAAAAAAAAAAAAAAAECH/2gAIAQMBAT8Bh//EABYRAQEBAAAAAAAAAAAAAAAAAAARAf/aAAgBAgEBPwG6r//EABgQAAIDAAAAAAAAAAAAAAAAAAExECAh/9oACAEBAAY/AnkMU//EAB0QAQABAwUAAAAAAAAAAAAAAAEAESExQVFhcZH/2gAIAQEAAT8hwtEbDWJmLtmqb5qE5kEur5P/2gAMAwEAAgADAAAAEPQP/8QAFhEBAQEAAAAAAAAAAAAAAAAAABEB/9oACAEDAQE/EIzH/8QAFhEBAQEAAAAAAAAAAAAAAAAAABFR/9oACAECAQE/EDWv/8QAGhABAAMBAQEAAAAAAAAAAAAAAQARIZExQf/aAAgBAQABPxBShF9NWLJUuRk3xpDEZY3E2CHIvbb5tkObFbwZ0n//2Q==&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
@@ -1190,8 +1126,8 @@ Sent from my Ipad
         &lt;/picture&gt;
   &lt;/a&gt;
     &lt;/span&gt;&lt;figcaption&gt;The view right outside my lodge.&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;I visited an ice bar on my first day at Lofoten. Had a few drinks and chatted with locals. Managed to find my accommodation for the night, recommended by the bartender.&lt;br&gt;
-It was a cozy house with a sweet old lady who had been hosting backpackers for years. Her bathroom walls were filled with messages from travellers all over the world. I left a small note too, a mark from Singapore.&lt;/p&gt;
+&lt;p&gt;I visited an ice bar on my first day at Lofoten. Had a few drinks and chatted with locals. Managed to find my accommodation for the night, recommended by the bartender.&lt;/p&gt;
+&lt;p&gt;It was a cozy house with a sweet old lady who had been hosting backpackers for years. Her bathroom walls were filled with messages from travellers all over the world. I left a small note too, a mark from Singapore.&lt;/p&gt;
 &lt;p&gt;Here’s Turbo, her cat.&lt;/p&gt;
 &lt;div class=&quot;photos&quot; style=&quot;--ratios: 1.498; --count: 2&quot;&gt;&lt;figure class=&quot;photo photo--portrait&quot; style=&quot;--ratio: 0.749&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
       &lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/def82fbaabaf63b55e24cfd6cabb132b/71613/ice_bar.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
@@ -1242,7 +1178,7 @@ It was a cozy house with a sweet old lady who had been hosting backpackers for y
   &lt;/a&gt;
     &lt;/span&gt;&lt;/figure&gt;
 &lt;h2&gt;Brief Reflection&lt;/h2&gt;
-&lt;p&gt;There was plenty of time for solitary reflection. Travelling alone offers a kind of experience I think everyone should try at least once. It creates space for self-exploration, and nudges you to engage more openly with the locals or fellow travellers. You meet like-minded people with stories to tell. Some light, some heavy. You talk and drink, laugh and then bid the goodnight, fully aware you’ll likely never meet again. &lt;em&gt;Slightly melodramatic&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;There was plenty of time for solitary reflection. Travelling alone offers a kind of experience I think everyone should try at least once. It creates space for self-exploration, and nudges you to engage more openly with the locals or fellow travellers. You meet like-minded people with stories to tell. Some light, some heavy. You talk and drink, laugh and then bid the goodnight, fully aware you’ll likely never meet again. &lt;span class=&quot;thoughts&quot;&gt;&lt;em&gt;Slightly melodramatic&lt;/em&gt;&lt;/span&gt;.&lt;/p&gt;
 &lt;figure class=&quot;photo photo--single photo--landscape&quot; style=&quot;--ratio: 1.331&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
       &lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/d67e199d7eb3ad13a576465e6a92e768/d79eb/friend.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
     &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 75.10729613733905%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAPABQDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQBAwX/xAAWAQEBAQAAAAAAAAAAAAAAAAABAAL/2gAMAwEAAhADEAAAAYZQv0NGYF//xAAaEAADAQADAAAAAAAAAAAAAAAAAQIDBBET/9oACAEBAAEFAlmLI8idOydSuW1X/8QAFhEAAwAAAAAAAAAAAAAAAAAAAAER/9oACAEDAQE/AYiI/8QAFxEBAQEBAAAAAAAAAAAAAAAAAQACEv/aAAgBAgEBPwFW61f/xAAYEAACAwAAAAAAAAAAAAAAAAAAAREgMf/aAAgBAQAGPwKmDhH/xAAbEAACAgMBAAAAAAAAAAAAAAAAARExIUFxUf/aAAgBAQABPyGbRho5KkFssl0SCIXrZ//aAAwDAQACAAMAAAAQU8//xAAWEQADAAAAAAAAAAAAAAAAAAABEEH/2gAIAQMBAT8QFFf/xAAVEQEBAAAAAAAAAAAAAAAAAAAQQf/aAAgBAgEBPxCEP//EABwQAAICAgMAAAAAAAAAAAAAAAERADEhUWGh8P/aAAgBAQABPxA6OBlrcTwpWGd5MWgTRbO46OkGCe5//9k=&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
@@ -1261,14 +1197,9 @@ It was a cozy house with a sweet old lady who had been hosting backpackers for y
     &lt;/span&gt;&lt;figcaption&gt;Another backpacking stranger I met&lt;/figcaption&gt;&lt;/figure&gt;
 &lt;p&gt;But i’ve also realised we are social creatures. The trip was fun, adventurous, and had a kind of unencumbered poetic energy. By 4pm, the sky would be dark and the streets empty. Perhaps it was the short daylight hours or Norway’s quiet melancholy, but more than once, I found myself walking down a lonely winding street lit by a single lamp, and I couldn’t help but wonder:&lt;/p&gt;
 &lt;br&gt;
-&lt;p align=&quot;center&quot;&gt;&lt;em&gt;Is this it..?&lt;/em&gt;&lt;/p&gt;</content:encoded></item><item><title><![CDATA[Krabi Once More: Old Friends, New Connections]]></title><description><![CDATA[Krabi has this annoying habit of leaving me nostalgic and a little bittersweet. The beaches are calm, the food is cheap, the backpacking…]]></description><link>https://4ndrelim.github.io/blog/krabi/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/krabi/</guid><pubDate>Sat, 01 Jun 2024 03:23:00 GMT</pubDate><content:encoded>&lt;style&gt;
-.info {
-    color: #008080; /* teal */
-}
-&lt;/style&gt;
-&lt;p&gt;Krabi has this annoying habit of leaving me nostalgic and a little bittersweet. The beaches are calm, the food is cheap, the backpacking vibe is alive and well, and Thai people somehow manage to be warm without trying too hard. It’s a quintessential backpacker’s place for youngsters like us who still think sleep debt is negotiable.&lt;/p&gt;
+&lt;p align=&quot;center&quot;&gt;&lt;span class=&quot;thoughts&quot;&gt;&lt;em&gt;Is this it..?&lt;/em&gt;&lt;/span&gt;&lt;/p&gt;</content:encoded></item><item><title><![CDATA[Krabi Once More: Old Friends, New Connections]]></title><description><![CDATA[Krabi has this annoying habit of leaving me nostalgic and a little bittersweet. The beaches are calm, the food is cheap, the backpacking…]]></description><link>https://4ndrelim.github.io/blog/krabi/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/krabi/</guid><pubDate>Sat, 01 Jun 2024 03:23:00 GMT</pubDate><content:encoded>&lt;p&gt;Krabi has this annoying habit of leaving me nostalgic and a little bittersweet. The beaches are calm, the food is cheap, the backpacking vibe is alive and well, and Thai people somehow manage to be warm without trying too hard. It’s a quintessential backpacker’s place for youngsters like us who still think sleep debt is negotiable.&lt;/p&gt;
 &lt;p&gt;Last year, I got close to Rizhao (see this &lt;a href=&quot;../seeds-of-change/&quot;&gt;post&lt;/a&gt;). We shared plenty over that trip, and some of the things he said stuck with me longer than I expected. This year, it’s my turn to leave an impact. I’m bringing 34 fellow climbers, some of whom have never touched outdoor rocks, into the wild and hoping everyone comes back with all their skin intact.&lt;/p&gt;
-&lt;p&gt;This trip was the culmination of a year’s worth of effort. A product of my brainchild (Well, not exactly, see the dropdown below). Over the past year, I’ve barged through hurdles and regulations with ambitious, uncharted outdoor climbing plans for the school. We have run multiple successful trips to Batu Caves in Malaysia (see our pilot trip &lt;a href=&quot;../many-more-to-come/&quot;&gt;post&lt;/a&gt;) but Krabi was on a completely different scale. Those were uncertain times, and I’ll admit there were moments where the entire plan was held together not by backup options but by hustle and the kind of faith you only earn after it works. Not everyone was fully onboard, and coordination was difficult, and sometimes things looked bleak.&lt;/p&gt;
+&lt;p&gt;This trip was the culmination of a year’s worth of effort. A product of my brainchild (Well, not just me, see the dropdown below). Over the past year, I’ve barged through hurdles and regulations with ambitious, uncharted outdoor climbing plans for the school. We have run multiple successful trips to Batu Caves in Malaysia (see our pilot trip &lt;a href=&quot;../many-more-to-come/&quot;&gt;post&lt;/a&gt;) but Krabi was on a completely different scale. Those were uncertain times, and I’ll admit there were moments where the entire plan was held together not by backup options but by hustle and the kind of faith you only earn after it works. Not everyone was fully onboard, and coordination was difficult, and more often than not, things looked bleak.&lt;/p&gt;
 &lt;p&gt;But here we are :)&lt;/p&gt;
 &lt;details&gt;
     &lt;summary&gt;The OGs&lt;/summary&gt;
@@ -1307,8 +1238,8 @@ It was a cozy house with a sweet old lady who had been hosting backpackers for y
     &lt;summary&gt;Well, there was one slight hiccup..&lt;/summary&gt;
     &lt;span style=&quot;font-size:13px;&quot; class=&quot;info&quot;&gt;
       This trip marked the end of my 1-year term as EXCO (leadership role) in both the Mountaineering and Climbing club. It&apos;s also It&apos;s also where I identified two prospective understudies, one from each club, to take over and continue collaboration.
-      &lt;br&gt;&lt;br&gt;
-      Nyan (Mountaineering club) was also the logistics guy for the mountain of gear we were hauling. He underestimated the time needed to get to the airport and we nearly couldn&apos;t check-in our massive baggage. &lt;em&gt;What a scare&lt;/em&gt;.
+      &lt;br&gt;
+      Nyan (Mountaineering club) was also the logistics guy for the mountain of gear we were hauling. He underestimated the time needed to get to the airport and we nearly couldn&apos;t check-in our massive baggage. &lt;span class=&quot;thoughts&quot;&gt;&lt;em&gt;What a scare&lt;/em&gt;&lt;/span&gt;.
       &lt;br&gt;&lt;br&gt;
       Somehow, we managed to convince airport staff to let it through. Partly because of flight delays, but mostly because of Nyan&apos;s shamelessness. He is a total clown, but somehow has this scrappy ability to deliver. Far too many incidents later, he earned the title of “weirdest host.” His humour is.. for the bros. Maybe not so much for the ladies.
     &lt;/span&gt;
@@ -1717,7 +1648,8 @@ It was a cozy house with a sweet old lady who had been hosting backpackers for y
     &lt;/span&gt;&lt;/figure&gt;
 &lt;h2&gt;Farewells&lt;/h2&gt;
 &lt;p&gt;You might notice the pictures feature mostly the same people. That’s intentional. They are closer friends who I figured wouldn’t mind me writing about them and posting some unglams.&lt;/p&gt;
-&lt;p&gt;But here’s (mostly) everyone who joined the trip. Each has their own unglams taken, stories told, and memorable moments. These stories shall stay in Krabi, and in our memories.&lt;br&gt;Glad to have crossed paths with everyone.&lt;/p&gt;
+&lt;p&gt;But here’s (mostly) everyone who joined the trip. Each has their own unglams taken, stories told, and memorable moments. These stories shall stay in Krabi, and in our memories.&lt;/p&gt;
+&lt;p&gt;Glad to have crossed paths with everyone.&lt;/p&gt;
 &lt;figure class=&quot;photo photo--single photo--landscape&quot; style=&quot;--ratio: 1.503&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
       &lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/d45949cbbb4af09e4eaeb13b5244b42a/d79eb/club.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
     &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 66.52360515021459%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAANABQDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAMCBAX/xAAUAQEAAAAAAAAAAAAAAAAAAAAB/9oADAMBAAIQAxAAAAFsM0FxXE//xAAaEAEAAgMBAAAAAAAAAAAAAAABAAIDBBFC/9oACAEBAAEFAjYoVcoxudak9cn/xAAUEQEAAAAAAAAAAAAAAAAAAAAQ/9oACAEDAQE/AT//xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAgBAgEBPwFH/8QAGhAAAgIDAAAAAAAAAAAAAAAAEBEAMRIhIv/aAAgBAQAGPwLq4sdlux//xAAbEAACAgMBAAAAAAAAAAAAAAABEQAhMUFRYf/aAAgBAQABPyEwBMM1C6egEdU3M7tmEFWPbcQVyf/aAAwDAQACAAMAAAAQqN//xAAVEQEBAAAAAAAAAAAAAAAAAAAQMf/aAAgBAwEBPxCH/8QAFREBAQAAAAAAAAAAAAAAAAAAABH/2gAIAQIBAT8QiH//xAAcEAACAgMBAQAAAAAAAAAAAAABEQAhMUFRgaH/2gAIAQEAAT8QGEO66pl1iOSoUmfPsbgqwIEBFDoPMF6CErjMfIAol2f/2Q==&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
@@ -1750,7 +1682,7 @@ It was a cozy house with a sweet old lady who had been hosting backpackers for y
         &lt;/picture&gt;
   &lt;/a&gt;
     &lt;/span&gt;&lt;figcaption&gt;And who can forget the committee that made it happen.&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;All good things must come to an end. Temporality is what gives them meaning.&lt;br&gt;For the main group, this was the end of the trip. But for &lt;strong&gt;a few lost souls yearning for one more encore&lt;/strong&gt;, it was the start of a backpacking trip across Thailand, from Krabi to Bangkok.&lt;/p&gt;
+&lt;p&gt;All good things must come to an end. Temporality is what gives them meaning. For the main group, this was the end of the trip. But for &lt;strong&gt;a few lost souls yearning for one more encore&lt;/strong&gt;, it was the start of a backpacking trip across Thailand, from Krabi to Bangkok.&lt;/p&gt;
 &lt;br&gt;
 &lt;h1&gt;Wen Wu — A Dear Friend That Came To Be&lt;/h1&gt;
 &lt;p&gt;Before I share about our Thailand escapades, I want to dedicate a small section to a friendship that grew over the past year. We were from different mountaineering expeditions. I was in Summer and he was in Winter, right before mine. But our EXCO terms coincided, and we would find ourselves working increasingly more with each other.&lt;/p&gt;
@@ -1769,9 +1701,9 @@ It was a cozy house with a sweet old lady who had been hosting backpackers for y
           &lt;img class=&quot;gatsby-resp-image-image&quot; src=&quot;/static/2321fac2625a644c92abaab1158beeec/9e48d/dumbass.jpg&quot; alt=&quot;Wen Wu on a flying fox&quot; title=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot;&gt;
         &lt;/picture&gt;
   &lt;/a&gt;
-    &lt;/span&gt;&lt;figcaption&gt;This is Wen Wu.&lt;br&gt;&quot;I wasn&apos;t sure where to put my limbs, so I defaulted to being lowered..&quot;&lt;/figcaption&gt;&lt;/figure&gt;
+    &lt;/span&gt;&lt;figcaption&gt;This is Wen Wu.&lt;br&gt;&quot;I wasn&apos;t sure where to put my limbs, so I defaulted to being lowered&quot;&lt;/figcaption&gt;&lt;/figure&gt;
 &lt;p&gt;And things were rough at the start. He ran for president and I backed out from core leadership to pursue this project instead, knowing it would distract me from routine work, and also buoyed by his promise of steadfast support.&lt;/p&gt;
-&lt;p&gt;But that support wasn’t always present. &lt;strong&gt;On one hand, he would say his support is unwavering&lt;/strong&gt;, that he would assist as best as he could, &lt;strong&gt;yet on the other, he’d be the one objecting, poking holes, pointing out flaws, and refusing commitment&lt;/strong&gt;. To me, it felt like betrayal. &lt;em&gt;Pure frustration&lt;/em&gt;. The club president, paralysed by indecision and constant worries, very disappointingly displayed a marked lack of trust in me.&lt;/p&gt;
+&lt;p&gt;But that support wasn’t always present. &lt;strong&gt;On one hand, he would say his support is unwavering&lt;/strong&gt;, that he would assist as best as he could, &lt;strong&gt;yet on the other, he’d be the one objecting, poking holes, pointing out flaws, and refusing commitment&lt;/strong&gt;. To me, it felt like betrayal. &lt;span class=&quot;thoughts&quot;&gt;&lt;em&gt;Pure frustration&lt;/em&gt;&lt;/span&gt;. The club president, paralysed by indecision and constant worries, very disappointingly displayed a marked lack of trust in me.&lt;/p&gt;
 &lt;p&gt;The tinder and wood were set, just needed some embers to light the flame. &lt;strong&gt;And it came&lt;/strong&gt;.&lt;br&gt;I don’t remember the trigger, but what followed was a heated argument.&lt;/p&gt;
 &lt;p&gt;A much needed heartfelt, heated argument. But it is also why I find this friendship very much worth the effort. We are similar (&lt;em&gt;save, perhaps the indecision part; i’d say i’m a bit more reckless..&lt;/em&gt;) We poke holes. We see flaws. We want to be honest and genuine. And we both have enough maturity to recognise when we’re wrong, even if stubborn souls like us aren’t exactly easy to convince.&lt;/p&gt;
 &lt;p&gt;After that, his support became real. Lots of late night discussion, balancing school, pushing this project forward, ungodly hours (1-2am) at USC boulder wall, and a stronger friendship than before.&lt;/p&gt;
@@ -1843,8 +1775,9 @@ It was a cozy house with a sweet old lady who had been hosting backpackers for y
         &lt;/picture&gt;
   &lt;/a&gt;
     &lt;/span&gt;&lt;/figure&gt;
-&lt;p&gt;&lt;strong&gt;Blasting music, blurry reflections, very Japanese retro — &lt;a href=&quot;https://open.spotify.com/track/7rU6Iebxzlvqy5t857bKFq&quot;&gt;&lt;em&gt;Plastic Love&lt;/em&gt;&lt;/a&gt; by &lt;strong&gt;&lt;em&gt;Mariya Takeuchi&lt;/em&gt;&lt;/strong&gt; vibes&lt;/strong&gt;.&lt;br&gt;If you’re observant, you might notice the onset of couples forming.&lt;/p&gt;
-&lt;p&gt;Though of course, Wen Wu and I would be none the wiser until much later. &lt;em&gt;Hindsight they said&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Blasting music, blurry reflections, very Japanese retro — &lt;a href=&quot;https://open.spotify.com/track/7rU6Iebxzlvqy5t857bKFq&quot;&gt;&lt;em&gt;Plastic Love&lt;/em&gt;&lt;/a&gt; by &lt;strong&gt;&lt;em&gt;Mariya Takeuchi&lt;/em&gt;&lt;/strong&gt; vibes&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;If you’re observant, you might notice the onset of couples forming.&lt;/p&gt;
+&lt;p&gt;Though of course, Wen Wu and I would be none the wiser until much later. &lt;span class=&quot;thoughts&quot;&gt;&lt;em&gt;Hindsight they said&lt;/em&gt;&lt;/span&gt;.&lt;/p&gt;
 &lt;p&gt;We visited several night markets too. Here is Na Wei being ambitious.&lt;/p&gt;
 &lt;figure class=&quot;photo photo--single photo--portrait&quot; style=&quot;--ratio: 0.749&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
       &lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/4339172151be85ad4ba809461df8ba36/71613/ambitious.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
@@ -1942,12 +1875,7 @@ It was a cozy house with a sweet old lady who had been hosting backpackers for y
           &lt;img class=&quot;gatsby-resp-image-image&quot; src=&quot;/static/484131a7241512dad587ee5cd1e23ec7/9e48d/till_next_time.jpg&quot; alt=&quot;Time to go home&quot; title=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot;&gt;
         &lt;/picture&gt;
   &lt;/a&gt;
-    &lt;/span&gt;&lt;/figure&gt;</content:encoded></item><item><title><![CDATA[Seeds of Change (2)]]></title><description><![CDATA[“We cannot lower the mountains, therefore, we must elevate ourselves.” Himalayas, Nepal The 5-day extraordinary Krabi trip left me with a…]]></description><link>https://4ndrelim.github.io/blog/seeds-of-change-2/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/seeds-of-change-2/</guid><pubDate>Tue, 09 Jan 2024 03:23:00 GMT</pubDate><content:encoded>&lt;style&gt;
-.info {
-    color: #008080; /* teal */
-}
-&lt;/style&gt;
-&lt;p&gt;&lt;b&gt;&lt;em&gt;“We cannot lower the mountains, therefore, we must elevate ourselves.”&lt;/em&gt;&lt;/b&gt;&lt;/p&gt;
+    &lt;/span&gt;&lt;/figure&gt;</content:encoded></item><item><title><![CDATA[Seeds of Change (2)]]></title><description><![CDATA[“We cannot lower the mountains, therefore, we must elevate ourselves.” Himalayas, Nepal The 5-day extraordinary Krabi trip left me with a…]]></description><link>https://4ndrelim.github.io/blog/seeds-of-change-2/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/seeds-of-change-2/</guid><pubDate>Tue, 09 Jan 2024 03:23:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;em&gt;&lt;span style=&quot;color: var(--color-quote)&quot;&gt;“We cannot lower the mountains, therefore, we must elevate ourselves.”&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;
 &lt;h1&gt;Himalayas, Nepal&lt;/h1&gt;
 &lt;p&gt;The 5-day extraordinary Krabi trip left me with a heavy heart. But there wasn’t any time to ruminate over parts of life just yet. We have undergone roughly 4 months of grueling training. Now, it’s time to scale the Himalayas, time to witness its ethereal beauty. The energy within the team was vibrantly infectious. And why wouldn’t it be?&lt;/p&gt;
 &lt;p&gt;Views were stunning. I’ll let the pictures speak.&lt;/p&gt;
@@ -2000,11 +1928,11 @@ It was a cozy house with a sweet old lady who had been hosting backpackers for y
   &lt;/a&gt;
     &lt;/span&gt;&lt;/figure&gt;
 &lt;h2&gt;The Hike Begins&lt;/h2&gt;
-&lt;p&gt;We begun the track from Syabrubesi, a small village at an altitude of 2,380m above sea level. It serves as the starting point to Langtang Valley. It was a long, narrow, bumpy, &lt;strong&gt;really bumpy&lt;/strong&gt; ride from Kathmandu. Occassionally i’ll open my eyes, look out to the window, and see how teasingly close we are to the edge of some spiraling road, down to a nausealy tempting valley.&lt;/p&gt;
+&lt;p&gt;We begun the track from Syabrubesi, a small village at an altitude of 2,380m above sea level. It serves as the starting point to Langtang Valley. It was a long, narrow, bumpy, &lt;strong&gt;really bumpy-ass&lt;/strong&gt; ride from Kathmandu. Occasionally i’ll open my eyes, look out to the window, and see how teasingly close we are to the edge of some spiraling road, down to a nauseatingly tempting valley.&lt;/p&gt;
 &lt;details&gt;
     &lt;summary&gt;Nepalese Car Horns Are Strangely Musical&lt;/summary&gt;
     &lt;span style=&quot;font-size:13px;&quot; class=&quot;info&quot;&gt;
-      I noticed the car horns had an interesting rhythm to them. Not the typical jarring blasts you hear in Singapore, nor, honestly, in most parts of the world. There&apos;s a reason for this. The roads are narrow, under-developed, and often exposed to sheer cliffs, with mirror aids almost non-existent. So what happens when you approach a bend or blind spot? Drivers use their horns to announce their presence. It’s a form of echolocation. And over time, I suppose the manufacturers decided that if everyone was going to be honking half the day, the horns might as well sound a little more melodic.
+      I noticed the car horns had an interesting rhythm to them. Not the typical jarring blasts you hear in Singapore, nor, honestly, in most parts of the world. There&apos;s a reason for this. The roads are narrow, under-developed, and often exposed to sheer cliffs, with mirror aids almost non-existent. So what happens when you approach a bend or blind spot? Drivers use their horns to announce their presence. It’s a form of echolocation. And over time, I suppose the manufacturers decided that if everyone was going to be honking most of the drive, the horns might as well sound a little more melodic.
     &lt;/span&gt;
 &lt;/details&gt;
 &lt;br&gt;
@@ -2014,11 +1942,11 @@ It was a cozy house with a sweet old lady who had been hosting backpackers for y
     &lt;span style=&quot;font-size:13px;&quot; class=&quot;info&quot;&gt;
       We brought a total of 4 kg of Bak Kwa to share, and man did it prove to be a lifesaver later on at high altitude. Heated Bak Kwa in the damning cold was simply bliss. Our Nepalese friends enjoyed it just as much. And for that, we have Davian — arguably the most resourceful of our bunch — to thank. But he went through great peril to acquire it.
       &lt;br&gt;&lt;br&gt;
-      The stash was split into 0.5 kg of packaged Bak Kwa and another 2.5 kg of fresh slices from a famous Malaysian chain. Davian is well known for two things: his bike and his willingness to cross the border into JB for side-hustles and food adventures. Right before the trip, he embarked on a covert mission to bring back as much Bak Kwa as humanly possible. The only issue, of course, was that pork imports into Malaysia are technically illegal. But that didn’t deter him from attempting to smuggle 3 kg of fresh meat across the causeway.
+      The stash was split into 0.5 kg of packaged Bak Kwa and another 2.5 kg of fresh slices from a famous Malaysian chain. Davian is well known for two things: his bike and his willingness to cross the border into JB for side-hustles and food adventures. Right before the trip, he embarked on a covert mission to bring back as much Bak Kwa as humanly possible. The only issue, of course, was that pork imports from Malaysia are illegal. But that didn’t deter him from attempting to smuggle 3 kg of fresh meat across the causeway.
       &lt;br&gt;&lt;br&gt;
       &lt;b&gt;That fateful day, he got caught.&lt;/b&gt;
       &lt;br&gt;&lt;br&gt;
-      Funnily enough, the immigration officer checked only the front boot, where a measly 500g sat, and completely missed the remaining 2.5 kg hidden at the back. Davian has often insisted he is terrible at maintaining a poker face, and in his panic, he accidentally offered a Muslim officer pork. Fortunately, the officer found his panic hilarious, had a good laugh, and let him go.
+      Funnily enough, the immigration officer checked only the front boot, where a measly 500g sat, and completely missed the remaining 2.5 kg hidden at the back. Davian has often insisted he is terrible at maintaining a poker face, and in his panic, he accidentally offered the Muslim officer pork. Fortunately, the officer found his panic hilarious, had a good laugh, and let him go without checking the boot.
       &lt;br&gt;&lt;br&gt;
       And that is how close we were to losing our lovely haul of meat — hundreds of dollars’ worth.
     &lt;/span&gt;
@@ -2101,7 +2029,7 @@ Walking behind her made it even funnier.&lt;/p&gt;
         &lt;/picture&gt;
   &lt;/a&gt;
     &lt;/span&gt;&lt;/figure&gt;
-&lt;p&gt;Took some cool shots along the way too. This is Alina, our exchanger from Germany. She looks and is every bit the mountaineer.&lt;/p&gt;
+&lt;p&gt;Took some cool shots along the way too. This is Alina, our exchanger from Germany. She looks and is every bit a Mountaineer.&lt;/p&gt;
 &lt;figure class=&quot;photo photo--single photo--portrait&quot; style=&quot;--ratio: 0.749&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
       &lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/ee6f3e9f47ce7d3c7ecd0fd248c9cc9f/71613/alina.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
     &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 133.4763948497854%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAbABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAwAEAQL/xAAVAQEBAAAAAAAAAAAAAAAAAAAAA//aAAwDAQACEAMQAAABLujxaZyweRwjR6j/xAAdEAACAgIDAQAAAAAAAAAAAAAAAQIRAxIEExQy/9oACAEBAAEFAtTU1O5keS2eodohVXiRmblL5k4o/8QAFxEAAwEAAAAAAAAAAAAAAAAAABASEf/aAAgBAwEBPwGSVh//xAAWEQEBAQAAAAAAAAAAAAAAAAAAERL/2gAIAQIBAT8B22qv/8QAHRAAAgICAwEAAAAAAAAAAAAAAAERMRAhAjJxkf/aAAgBAQAGPwLNFFL4S9D3qTryfiHLkhVj/8QAHBAAAgIDAQEAAAAAAAAAAAAAAAEhURExcUFh/9oACAEBAAE/IcqE1GRjv08BHwhsWivpC5UIBJpdYIZyUxpMjoIOEf/aAAwDAQACAAMAAAAQIA98/8QAFhEBAQEAAAAAAAAAAAAAAAAAABFx/9oACAEDAQE/ENtoh//EABcRAAMBAAAAAAAAAAAAAAAAAAAQcRH/2gAIAQIBAT8QklNn/8QAHxABAQACAQQDAAAAAAAAAAAAAREAIUExUZGxYYGh/9oACAEBAAE/EECqjzMXN49GYMaLgJJMuhTBVNpg6Tj764hQD8We8MQr3wcW0o6OMQiJUKfuVLF2U8YKnke8LECHLn//2Q==&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
@@ -2198,7 +2126,7 @@ Walking behind her made it even funnier.&lt;/p&gt;
   &lt;/a&gt;
     &lt;/span&gt;&lt;figcaption&gt;Here&apos;s a mini one Jing Xuan made herself.&lt;/figcaption&gt;&lt;/figure&gt;&lt;/div&gt;
 &lt;h2&gt;Harsh Cold&lt;/h2&gt;
-&lt;p&gt;Soon, it was time to head to the Advance Base Camp (ABC). And mother nature decided to hurl some blizzards our way. It got cold. And dark.&lt;/p&gt;
+&lt;p&gt;Soon, it was time to head to the Advance Base Camp. And mother nature decided to hurl some blizzards our way. It got cold. And dark.&lt;/p&gt;
 &lt;figure class=&quot;photo photo--single photo--landscape&quot; style=&quot;--ratio: 1.331&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
       &lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/6b05336189414b3cd620e44f490d3795/d79eb/cold.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
     &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 75.10729613733905%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAPABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIDAf/EABUBAQEAAAAAAAAAAAAAAAAAAAAC/9oADAMBAAIQAxAAAAGlWapDQ//EABoQAAICAwAAAAAAAAAAAAAAAAECABIDECL/2gAIAQEAAQUCytRFPMZbDX//xAAUEQEAAAAAAAAAAAAAAAAAAAAQ/9oACAEDAQE/AT//xAAUEQEAAAAAAAAAAAAAAAAAAAAQ/9oACAECAQE/AT//xAAZEAACAwEAAAAAAAAAAAAAAAAQEQABAjH/2gAIAQEABj8CmX1BWf/EABoQAQEAAgMAAAAAAAAAAAAAAAEhABARMaH/2gAIAQEAAT8hdUK+ZIVaBgcdQmv/2gAMAwEAAgADAAAAEAQf/8QAFBEBAAAAAAAAAAAAAAAAAAAAEP/aAAgBAwEBPxA//8QAFBEBAAAAAAAAAAAAAAAAAAAAEP/aAAgBAgEBPxA//8QAGhABAAMBAQEAAAAAAAAAAAAAAQARITFhgf/aAAgBAQABPxBgzYCNOOzoMi31zZUXkI+cgCyiKGtnyf/Z&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
@@ -2232,7 +2160,7 @@ Walking behind her made it even funnier.&lt;/p&gt;
         &lt;/picture&gt;
   &lt;/a&gt;
     &lt;/span&gt;&lt;/figure&gt;
-&lt;p&gt;We had no time to rest upon reaching ABC. We were racing against the storm. The snow was far too thick to pitch tents, so we took out our pickaxes and began mining away the rocks and ice at 5,000m above sea level.&lt;/p&gt;
+&lt;p&gt;We had no time to rest upon reaching the higher base camp. We were racing against the storm. The snow was far too thick to pitch tents, so we took out our pickaxes and began mining away the rocks and ice at 5,000m above sea level.&lt;/p&gt;
 &lt;p&gt;Below is a perfect depiction of most of us after setting up just the first tent.&lt;/p&gt;
 &lt;figure class=&quot;photo photo--single photo--portrait&quot; style=&quot;--ratio: 0.749&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
       &lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/93b817efe3417f743a23daf633da7fc0/71613/davian.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
@@ -2371,7 +2299,7 @@ Bonus if you can guess which one I am!&lt;/p&gt;
 &lt;li&gt;Aidan — A proficient climber and a fellow anime fan. We share some J-pop tastes, though overall I hope we could’ve been closer. It’s unfortunate he had to leave for the States so soon.&lt;br&gt;&lt;br&gt;&lt;/li&gt;
 &lt;li&gt;Alina — She loves the mountains and now regularly visits the Alps since returning to Switzerland for studies. We still text occasionally, and I always enjoy the stories and pictures she shares. If I ever visit the Alps, which I plan to, I’d love to have her as my guide.&lt;br&gt;&lt;br&gt;&lt;/li&gt;
 &lt;li&gt;Calvin — The “kid” of our bunch; our resident optimist. His alter-ego “Kevin” appears every night after 8:30pm sharp. By day he chats with anyone and everyone, by night the chatter turns into endearing babbling that leaves us confused half the time.&lt;br&gt;&lt;br&gt;&lt;/li&gt;
-&lt;li&gt;Davian — The gadgets guy. The resourceful one. The chill dude. He is known by many things. I always enjoy conversations with him. We talked about his side-hustles, experiments, gadgets geek talk, and how his ideal holiday involves lounging on a beach in a summer shirt.. which makes him question why on earth he’s shivering high up in the mountains with us.&lt;br&gt;&lt;br&gt;&lt;/li&gt;
+&lt;li&gt;Davian — The gadgets guy. The resourceful one. The chill dude. He is known by many things. I always enjoy conversations with him. We talked about his side-hustles, experiments, gadgets geek talk, and how his ideal holiday involves lounging on a beach in a summer shirt.. which makes him question why on earth he’s high up in the mountains shivering with us.&lt;br&gt;&lt;br&gt;&lt;/li&gt;
 &lt;li&gt;Evie — She is perhaps the one i’m closest with in our Summer team. Not romantically, but we’ve been through a fair bit together. We somehow keep ending up in each other’s company. Probably because we live nearby. Along with Wen Wu (who also lives nearby), the three of us are forming an endearing friendship, despite our many differences, built on honesty and the willingness to call each other’s bullshit in delulu times.&lt;br&gt;&lt;br&gt;&lt;/li&gt;
 &lt;li&gt;Jing Xuan — Quiet and reserved, but always thoughtful and observant. She notices things most people miss, and I value her insights deeply. She has empathy and cares for others in the same gentle way Kenn and Sarah do, but in her own quieter fashion. I’ve learned she hides many things; I hope she’ll one day feel comfortable opening up and leaning on us too.&lt;br&gt;&lt;br&gt;&lt;/li&gt;
 &lt;li&gt;Kenn — My fellow buffet devourer. A glutton at heart but such enjoyable company. He’ll bring you to the best food places and and make sure everyone is taken care of. Despite his cheerful nature, he’s surprisingly reflective and some of our conversations ended up unexpectedly pensive.&lt;br&gt;&lt;br&gt;&lt;/li&gt;
@@ -2522,7 +2450,7 @@ All chaotic, all wholesome.&lt;/p&gt;
         &lt;/picture&gt;
   &lt;/a&gt;
     &lt;/span&gt;&lt;/figure&gt;
-&lt;p&gt;I also made friends with a Nepali gem collector and had a great time bantering with him. &lt;br&gt; &lt;em&gt;I think&lt;/em&gt; I avoided being overcharged, but Aidan who paid $25SGD for a rock definitely did not.&lt;/p&gt;
+&lt;p&gt;I also made friends with a Nepali gem collector and had a great time bantering with him. &lt;br&gt; &lt;em&gt;I think&lt;/em&gt; I avoided being overcharged, but Aidan who paid $25SGD for a rock most definitely did not.&lt;/p&gt;
 &lt;figure class=&quot;photo photo--single photo--landscape&quot; style=&quot;--ratio: 1.331&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
       &lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/9901b75ed14cdbcceb3fb1ddbe9b4f97/d79eb/gem_trader.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
     &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 75.10729613733905%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAPABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAECBP/EABYBAQEBAAAAAAAAAAAAAAAAAAACA//aAAwDAQACEAMQAAABdrFOlDD/xAAaEAACAgMAAAAAAAAAAAAAAAABAgMRACEi/9oACAEBAAEFAk5xZDbyM7SWVBoAa//EABkRAAIDAQAAAAAAAAAAAAAAAAABAhESIf/aAAgBAwEBPwFRvphn/8QAFxEAAwEAAAAAAAAAAAAAAAAAAAEREv/aAAgBAgEBPwFU2j//xAAfEAACAQIHAAAAAAAAAAAAAAAAAQIScREhIjFBUYH/2gAIAQEABj8CuOqWmxjUorgb2Y+zKS9R/8QAGxABAAMAAwEAAAAAAAAAAAAAAQARMSFBUXH/2gAIAQEAAT8hfBw9mSzBRzxKtcwvUHDPAlgvEdL82E//2gAMAwEAAgADAAAAEHvP/8QAFxEBAQEBAAAAAAAAAAAAAAAAAQBBUf/aAAgBAwEBPxAi4Llf/8QAFxEBAQEBAAAAAAAAAAAAAAAAAQARIf/aAAgBAgEBPxBZ5ION/8QAHRABAAICAgMAAAAAAAAAAAAAAQARITFRYUGx4f/aAAgBAQABPxBPPduDDFsodKA6DTe4kL2veD7lLmU7Cj7MkqIXuFAiZSq4Op//2Q==&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
@@ -2556,7 +2484,7 @@ All chaotic, all wholesome.&lt;/p&gt;
         &lt;/picture&gt;
   &lt;/a&gt;
     &lt;/span&gt;&lt;/figure&gt;
-&lt;p&gt;Here’s my haul for the trip. And a warning.&lt;/p&gt;
+&lt;p&gt;Here’s my haul for the trip.&lt;/p&gt;
 &lt;figure class=&quot;photo photo--single photo--landscape&quot; style=&quot;--ratio: 1.331&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
       &lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/a509183796d4634137136349f3817dfa/d79eb/haul.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
     &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 75.10729613733905%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAPABQDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAECAwT/xAAWAQEBAQAAAAAAAAAAAAAAAAACAAH/2gAMAwEAAhADEAAAASkFZupZ/8QAGxAAAgIDAQAAAAAAAAAAAAAAAQIAEQMSIRP/2gAIAQEAAQUC7OmPas26D1Ii51r/xAAWEQEBAQAAAAAAAAAAAAAAAAAAESH/2gAIAQMBAT8BjX//xAAVEQEBAAAAAAAAAAAAAAAAAAAAIf/aAAgBAgEBPwFH/8QAHRAAAQQCAwAAAAAAAAAAAAAAAAECESESgSIxcf/aAAgBAQAGPwKetGyFLxVCmtk52vh//8QAGRABAAIDAAAAAAAAAAAAAAAAAQARITFB/9oACAEBAAE/IRYFBGECrQWG47Tnc0jhhQSdOYElj7H/2gAMAwEAAgADAAAAEAgv/8QAGBEAAwEBAAAAAAAAAAAAAAAAAAERIVH/2gAIAQMBAT8QcLC8H//EABgRAAMBAQAAAAAAAAAAAAAAAAABETFB/9oACAECAQE/EK3pG6f/xAAbEAEAAwADAQAAAAAAAAAAAAABABEhMUFh4f/aAAgBAQABPxBTFrgb0nPkywkMpWnPGKkKANVkChPgpK+zIJNigZR9FLGz/9k=&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
@@ -2573,6 +2501,7 @@ All chaotic, all wholesome.&lt;/p&gt;
         &lt;/picture&gt;
   &lt;/a&gt;
     &lt;/span&gt;&lt;/figure&gt;
+&lt;p&gt;And a warning.&lt;/p&gt;
 &lt;details&gt;
     &lt;summary&gt;My Toes&lt;/summary&gt;
     &lt;figure class=&quot;photo photo--single photo--portrait&quot; style=&quot;--ratio: 0.749&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
@@ -2597,11 +2526,11 @@ All chaotic, all wholesome.&lt;/p&gt;
 &lt;br&gt;
 &lt;h1&gt;Thoughts&lt;/h1&gt;
 &lt;p&gt;The trip wasn’t without tense moments. A month in close proximity with anyone, much less a group, is enough to ruffle feathers.&lt;/p&gt;
-&lt;p&gt;There were factors beyond our control too. The day before reaching ABC, our guides warned us that the snow might be too thick to safely summit. They suggested turning back or attempting a different peak. Some of us were showing signs of weariness. Still, we held a vote. The tie-breaker fell to me.&lt;/p&gt;
+&lt;p&gt;There were factors beyond our control too. The day before reaching the higher base camp, our guides warned us that the snow might be too thick to safely summit. They suggested turning back or attempting a different peak. Some of us were showing signs of weariness. Still, we held a vote. The tie-breaker fell to me.&lt;/p&gt;
 &lt;p&gt;We forged ahead, which explains why we ended up mining snow at 5,300m, but it was the first time I saw the disparity and fractures in our mountaineering spirit.&lt;/p&gt;
 &lt;p&gt;At night, in the quiet, I found myself wrestling with things i had shoved aside for months. &lt;strong&gt;What did I want in life? What was I optimizing for?&lt;/strong&gt; Some mornings, staring at the peaks beyond — Shishapangma, Everest, Lhotse — I wondered if a nomadic life of adventure was what I wanted. But by evening, I was anxious about losing all I had built in the virtual world: skills, routine, momentum.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;I worried about trivialities.&lt;/strong&gt; I worried about not solving LeetCode problems. Not passing interviews. Not learning fast enough. Falling behind my nerdy friends. I wanted too many things, and we know those who chase 2 rabbits often end up with neither.&lt;/p&gt;
-&lt;p&gt;The thought of not letting go of work brought back other memories. I had been a wreck who stubbornly clung onto an old flame. &lt;strong&gt;I met the most amazing girl yet I did not hold her tightly enough&lt;/strong&gt; in my pursuit of studies and work. Soon, I found myself partially obsessed with self-inflicted punishment as atonement and intentionally maintained my distance with any romantic prospects.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;I worried about trivialities.&lt;/strong&gt; I worried about not solving LeetCode problems. Not passing interviews. Not learning fast enough. Falling behind my friends. I wanted too many things, and we know those who chase 2 rabbits often end up with neither.&lt;/p&gt;
+&lt;p&gt;The thought of not letting go of work brought back other memories. I had been a wreck who stubbornly clung onto an old flame. &lt;strong&gt;I met the most amazing girl yet I did not hold her tightly enough&lt;/strong&gt; in my pursuit of personal ambition. Soon, I found myself partially obsessed with self-inflicted punishment as atonement and intentionally maintained my distance with any romantic prospects.&lt;/p&gt;
 &lt;p&gt;Maybe I needed to change, maybe mountaineering could shine the path forward.&lt;/p&gt;
 &lt;p&gt;Or was I just running away and refusing to admit my own inadequacies. How is it that I had done so much, prepared so thoroughly, yet still struggled to find an internship? &lt;br&gt;
 &lt;strong&gt;&lt;em&gt;Madness&lt;/em&gt;&lt;/strong&gt;.&lt;/p&gt;
@@ -2627,12 +2556,7 @@ All chaotic, all wholesome.&lt;/p&gt;
           &lt;img class=&quot;gatsby-resp-image-image&quot; src=&quot;/static/4005ab457a63a32c912eb2ea7e15e289/9e48d/norway.jpg&quot; alt=&quot;Somewhere in Norway.&quot; title=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot;&gt;
         &lt;/picture&gt;
   &lt;/a&gt;
-    &lt;/span&gt;&lt;figcaption&gt;Somewhere in Norway.&lt;/figcaption&gt;&lt;/figure&gt;</content:encoded></item><item><title><![CDATA[Seeds of Change (1)]]></title><description><![CDATA[I’m travelling around Norway and currently on board sailing the arctic sea. This journey has been nothing short of marvelous — food, people…]]></description><link>https://4ndrelim.github.io/blog/seeds-of-change/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/seeds-of-change/</guid><pubDate>Sun, 07 Jan 2024 03:23:00 GMT</pubDate><content:encoded>&lt;style&gt;
-.info {
-    color: #008080; /* teal */
-}
-&lt;/style&gt;
-&lt;p&gt;I’m travelling around Norway and currently on board sailing the arctic sea. This journey has been nothing short of marvelous — food, people, sights, all in equal measure. But these experiences deserve their own detailed recounting another time. Today’s piece is about a memorable trip that left me yearning for more, the catalyst for many adventures in the Nordic regions and beyond.&lt;/p&gt;
+    &lt;/span&gt;&lt;figcaption&gt;Somewhere in Norway.&lt;/figcaption&gt;&lt;/figure&gt;</content:encoded></item><item><title><![CDATA[Seeds of Change (1)]]></title><description><![CDATA[I’m travelling around Norway and currently on board sailing the arctic sea. This journey has been nothing short of marvelous — food, people…]]></description><link>https://4ndrelim.github.io/blog/seeds-of-change/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/seeds-of-change/</guid><pubDate>Sun, 07 Jan 2024 03:23:00 GMT</pubDate><content:encoded>&lt;p&gt;I’m travelling around Norway and currently on board sailing the arctic sea. This journey has been nothing short of marvelous — food, people, sights, all in equal measure. But these experiences deserve their own detailed recounting another time. Today’s piece is about a memorable trip that left me yearning for more, the catalyst for many adventures in the Nordic regions and beyond.&lt;/p&gt;
 &lt;h1&gt;Krabi, Thailand&lt;/h1&gt;
 &lt;h2&gt;An Impromptu Dive Trip&lt;/h2&gt;
 &lt;p&gt;It was around early March when during one of the training sessions, the club’s president, Ryan Jansen, asked me if I would like to join him in exploring Krabi’s dive sites. He’s an intriguing character to say the least. Somewhat of a ladies’ man, though opinions vary wildly depending on who you ask. If his charm doesn’t work, his lobster risotto will. Our mountaineering club tends to attract these sort of adventurous souls. &lt;br/&gt;And i’m not much different — &lt;em&gt;young and dumb&lt;/em&gt;, so why not?&lt;/p&gt;
@@ -2655,8 +2579,8 @@ All chaotic, all wholesome.&lt;/p&gt;
     &lt;/span&gt;&lt;/figure&gt;
 &lt;h2&gt;Wonderful Food&lt;/h2&gt;
 &lt;div&gt;
-&lt;div style=&quot;color:plum&quot;&gt;
-  &lt;em&gt;&quot;Eh Andre, damn.. it looks good. Should I just have some Green Curry Crab? It&apos;s not a vegan dish though..&quot;&lt;/em&gt;
+&lt;div class=&quot;conversation&quot;&gt;
+  &lt;em&gt;&quot;Eh Andre, damn.. it looks good. Should I just have some of the Green Curry Crab? It&apos;s not a vegan dish though..&quot;&lt;/em&gt;
   &lt;br/&gt;
   &lt;em&gt;&quot;Eh Andre..&quot;&lt;/em&gt;
   &lt;br/&gt;
@@ -2665,11 +2589,11 @@ All chaotic, all wholesome.&lt;/p&gt;
   &lt;em&gt;&quot;Actually, I realised, crabs aren&apos;t technically meat. They are kinda like insects of the sea y&apos;know.&quot;&lt;/em&gt;
   &lt;br/&gt;
 &lt;/div&gt;
-  - Wang Rizhao
+  - Wang Rizhao (who turned vegan recently)
 &lt;/div&gt;
 &lt;br/&gt;
 &lt;p&gt;Food there was amazing and fairly affordable. Dishes like fried rice, Tom Yum were a constant presence at every dinner’s table. But my god, it was the Thai-fried omelettes that never fail to impress. That perfect blend of crispiness and tenderness was irresistible, and indeed, I ordered one after another. My love for eggs became a well-known fact among the restuarant staff at every meal.&lt;/p&gt;
-&lt;p&gt;I also recalled an interesting encounter with the waiters on one of the nights. We had travelled a long way and finally reached &lt;a href=&quot;https://www.tripadvisor.com.sg/Restaurant_Review-g297927-d7297906-Reviews-Ruenmai_Krabi-Krabi_Town_Krabi_Province.html&quot;&gt;Ruen Mai restaurant&lt;/a&gt; (Strongly recommended if you’re nearby!). Famished, we quickly ordered a myriad of dishes and it wasn’t long before the table big enough for perhaps 8-9 but sitting the 5 of us, were fully filled. We overheard the staff giggling and one sheepishly questioned if we could finish.&lt;/p&gt;
+&lt;p&gt;I recalled an interesting encounter with the waiters on one of the nights. We had travelled a long way and finally reached &lt;a href=&quot;https://www.tripadvisor.com.sg/Restaurant_Review-g297927-d7297906-Reviews-Ruenmai_Krabi-Krabi_Town_Krabi_Province.html&quot;&gt;Ruen Mai restaurant&lt;/a&gt; (Strongly recommended if you’re nearby!). Famished, we quickly ordered a myriad of dishes and it wasn’t long before the table big enough for perhaps 8-9 but sitting the 5 of us, were fully filled. We overheard the staff giggling and one sheepishly questioned if we could finish.&lt;/p&gt;
 &lt;figure class=&quot;photo photo--single photo--small photo--portrait&quot; style=&quot;--ratio: 0.749&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
       &lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/50386d24bd97a16141a7e1aafbe6421a/71613/amazing_vegetables.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
     &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 133.4763948497854%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAbABQDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAMEAQIF/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAIBA//aAAwDAQACEAMQAAABk2uPlaBo2hXqbULOw//EABwQAAIDAQADAAAAAAAAAAAAAAECAAMRExAhMf/aAAgBAQABBQLi5nBs+S18hc4pfLKmLCp4voDz/8QAFBEBAAAAAAAAAAAAAAAAAAAAIP/aAAgBAwEBPwEf/8QAFhEBAQEAAAAAAAAAAAAAAAAAABES/9oACAECAQE/AarKP//EAB4QAAIBAwUAAAAAAAAAAAAAAAABERAhQRIgIjJR/9oACAEBAAY/AupNNKJWS0jaRyVlg82f/8QAHBAAAwACAwEAAAAAAAAAAAAAAAERITFRYXGR/9oACAEBAAE/IVkr6GlmSi4ZXjofk+9C3NbWiHpKyK7geafbC4zwaDIf/9oADAMBAAIAAwAAABCc5Q7/xAAXEQADAQAAAAAAAAAAAAAAAAAAAREh/9oACAEDAQE/EE3KRl0p/8QAFhEBAQEAAAAAAAAAAAAAAAAAAQAR/9oACAECAQE/EEbhYmGL/8QAHBABAQADAQEBAQAAAAAAAAAAAREAITFRQXGR/9oACAEBAAE/EBh0fQP8yEuLTZ+mL6Vu4kxDv8a07XLmQUUAT5Ozne5UBviVMCEJKrN6vzN3rdsovhhHDZQEmJjebXAeZ//Z&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
@@ -2707,7 +2631,7 @@ All chaotic, all wholesome.&lt;/p&gt;
   &lt;/a&gt;
     &lt;/span&gt;&lt;/figure&gt;
 &lt;p&gt;Imagine the shock on their faces the second time they had to return with the menu 🙃&lt;/p&gt;
-&lt;p&gt;Not many pictures of food, so here’s one at a restaurant. Dinner on most nights was by the sea side.&lt;/p&gt;
+&lt;p&gt;Not many pictures of food, so here’s one at a restaurant. Dinner on most nights were by the sea side.&lt;/p&gt;
 &lt;figure class=&quot;photo photo--single photo--landscape&quot; style=&quot;--ratio: 1.331&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
       &lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/976f6a4de918edab9d0ff9a17ee01297/d79eb/dinner_by_the_sea.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
     &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 75.10729613733905%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAPABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIEA//EABUBAQEAAAAAAAAAAAAAAAAAAAEC/9oADAMBAAIQAxAAAAHZZ0lsEE//xAAaEAEAAgMBAAAAAAAAAAAAAAACAQMAERMh/9oACAEBAAEFAq5PKHWp1GH2AELC95//xAAUEQEAAAAAAAAAAAAAAAAAAAAQ/9oACAEDAQE/AT//xAAUEQEAAAAAAAAAAAAAAAAAAAAQ/9oACAECAQE/AT//xAAZEAEBAQEBAQAAAAAAAAAAAAABABFBIVH/2gAIAQEABj8CNGwW7d35KXt//8QAGxABAAMAAwEAAAAAAAAAAAAAAQARIRAxQVH/2gAIAQEAAT8hsJM3iitncE7/AB+JpCvixTikan//2gAMAwEAAgADAAAAED8v/8QAFhEAAwAAAAAAAAAAAAAAAAAAEBFh/9oACAEDAQE/EFB//8QAFhEBAQEAAAAAAAAAAAAAAAAAABGB/9oACAECAQE/ENV//8QAHhABAAMAAQUBAAAAAAAAAAAAAQARIVExcaHB0fD/2gAIAQEAAT8QZQrZp8xSgmInR4/cQtCjtFggcBx9v1M7hpm2uYtRvANz/9k=&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
@@ -2742,11 +2666,11 @@ All chaotic, all wholesome.&lt;/p&gt;
         &lt;/picture&gt;
   &lt;/a&gt;
     &lt;/span&gt;&lt;/figure&gt;
-&lt;p&gt;Then there’s Rizhao, who went from being an ordinary acquaintance, to a close friend I occasionally seek advice from. He’s 1 year my senior, studying Computer Science as well, but with a world of experience. You can find him &lt;a href=&quot;&quot;&gt;here&lt;/a&gt; (&lt;strong&gt;EDIT:&lt;/strong&gt; It’s no longer up.. Read on to find out why!) where he detailed his very interesting life encounters.&lt;/p&gt;
+&lt;p&gt;Then there’s Rizhao, who went from being an ordinary acquaintance, to a close friend I occasionally seek advice from. He’s 1 year my senior, studying Computer Science as well, but with a world of experience. You can find him &lt;a href=&quot;https://therizhao.com/&quot;&gt;here&lt;/a&gt; where he details his very interesting life encounters.&lt;/p&gt;
 &lt;p&gt;We’ve had long, drawn-out conversations, particularly the night when Ko Lanta faced an island-wide power outage. He told me all sorts of stories, some he’s shared online, and others you’d think he’d keep to himself, especially not with someone whom he’d only just met. I really valued the trust he showed in me, and listened attentively to all he had to share.&lt;/p&gt;
 &lt;h2&gt;A Look Into the Life of a Fascinating Youth&lt;/h2&gt;
-&lt;h3&gt;The Trailblazer&lt;/h3&gt;
-&lt;p&gt;Young Rizhao in highschool showed signs of being a &lt;em&gt;trailblazer&lt;/em&gt;, with a knack for innovation. And that meant he often found himself at odds with the school authorities.&lt;/p&gt;
+&lt;h3&gt;The Entrepreneur&lt;/h3&gt;
+&lt;p&gt;Young Rizhao in highschool already showed signs of being an &lt;em&gt;entrepreneur&lt;/em&gt;, with a knack for innovation. And that meant he often found himself at odds with the school authorities.&lt;/p&gt;
 &lt;details&gt;
     &lt;summary&gt;Mama Shop&lt;/summary&gt;
     &lt;span style=&quot;font-size:13px;&quot; class=&quot;info&quot;&gt;
@@ -2755,20 +2679,19 @@ All chaotic, all wholesome.&lt;/p&gt;
 &lt;/details&gt;
 &lt;p&gt;He launched his own mama shop, cleverly sourcing snacks in bulk from Malaysia at low prices and selling them to his fellow students at a profit. It didn’t take long for the school’s shop owners to realise something was amiss and reported it to the school authorities.&lt;/p&gt;
 &lt;p&gt;Bored, he wandered the school grounds and found an abandoned shed in a deserted corner. Over the next few weeks, he transformed it into a gaming room, outfitting it with a TV, PlayStations, and anything else he could obtain. It quickly got popular and just as quickly, got himself busted again. He didn’t seem to care much though (he claims); it seemed the thrill of building the shed was enough for him.&lt;/p&gt;
-&lt;p&gt;A romantic at heart, Rizhao would write poems and pursue love with fervor. It was delightfully medieval, though his efforts met with little success. He even tried to launch a company at the tender age of 16.&lt;/p&gt;
-&lt;p&gt;Truly an eccentric individual determined to live vibrantly.&lt;/p&gt;
+&lt;p&gt;A romantic at heart, Rizhao would write poems and pursue love fervently. It was delightfully old-school, though his efforts met with little success.&lt;/p&gt;
+&lt;p&gt;He even tried to launch a company at the tender age of 16. Truly an eccentric individual determined to live vibrantly.&lt;/p&gt;
 &lt;h3&gt;The Rebel In Army&lt;/h3&gt;
 &lt;p&gt;Next came the &lt;em&gt;rebel&lt;/em&gt; in the army.&lt;/p&gt;
 &lt;p&gt;Never one to tread the conventional route, it was not surprising he would land himself into trouble in a place where regimentation and discipline takes precedence. Some of his stunts were.. pretty out there (nearly landing him in military prison 😮). He didn’t commit any heinous crimes of course; it’s just that he does not conform to authority well.&lt;/p&gt;
-&lt;p&gt;I suppose most of his penalties stemmed from standing up for what he believed was right. He is an idealist; and a highly capable one. &lt;br/&gt;
-And they can be quite stubborn after all.&lt;/p&gt;
+&lt;p&gt;I suppose most of his penalties stemmed from standing up for what he believed was right. He is an idealist, and a highly capable one. And they can be quite stubborn after all.&lt;/p&gt;
 &lt;details&gt;
     &lt;summary&gt;China&lt;/summary&gt;
     &lt;span style=&quot;font-size:13px;&quot; class=&quot;info&quot;&gt;
         I should add his parents (at least one of them, can&apos;t quite recall) was originally from mainland China. So their family might have some relatives or connections there. Or not. Maybe he was just YOLO-ing, and honestly, I wouldn&apos;t be surprised in the least.
     &lt;/span&gt;
 &lt;/details&gt;
-&lt;p&gt;In one particular incident, with escape from the army never far from his mind, his series of ‘experiments’, as he dubbed them, unexpectedly landed him in Beijing. He brought nothing, except whatever little cash he had on him and his phone. But thought to himself that he would never return to Singapore. He wanted to start anew elsewhere.&lt;/p&gt;
+&lt;p&gt;In one particular incident, with escape from the army never far from his mind, his series of ‘experiments’, as he dubbed them, unexpectedly landed him in Beijing. This effectively constitutes desertation, a rather serious offence in the Army. He brought nothing, except whatever little cash he had on him and his phone. But thought to himself that he would never return to Singapore. He wanted to start anew elsewhere.&lt;/p&gt;
 &lt;p&gt;With tears in his eyes, he informed his parents. His concerned father flew over immediately. He hugged his son and told him it’s fine if he wishes to leave permanently. That was much needed solace for Rizhao, and he broke into tears. His father intended to return the next day, and left some cash with Rizhao the night before. But when dawn broke, he managed to goad his son onto the flight back to Singapore. &lt;br/&gt;
 It seems he understands how to deal with his troubled son well.&lt;/p&gt;
 &lt;p&gt;Many of us goody-2-shoes, law-abiding normies would label him as a madman, though might secretly harbour some feelings of admiration. Despite his unconventional approach, or maybe because of it, he gained newfound respect from his peers back in camp.&lt;/p&gt;
@@ -2785,15 +2708,15 @@ It seems he understands how to deal with his troubled son well.&lt;/p&gt;
 &lt;strong&gt;For what, he didn’t know.&lt;/strong&gt;&lt;/p&gt;
 &lt;h3&gt;Live, Love, Tears&lt;/h3&gt;
 &lt;p&gt;Soon, he went for exchange abroad in Europe. He said it felt liberating, and for the first time in a while, he was excited about the future. And this was partly because of a girl. They were part of the same group on exchange.&lt;/p&gt;
-&lt;p&gt;They were close. Really close. He was head over heels for her. And she spent most of her waking hours with him. With less than two months left, he mustered the courage to pour his heart out. He handcrafted a variety of gifts - poems, cards, picture montages, and even flowers. &lt;br/&gt;
+&lt;p&gt;They were close. Really close. He was head over heels for her. And she spent most of her waking hours with him. With less than two months left, he mustered the courage to pour his heart out. He handcrafted a variety of gifts – poems, cards, picture montages, and even flowers. &lt;br/&gt;
 Yet, when the big day came, his feelings were unreciprocated.&lt;/p&gt;
-&lt;p&gt;He underwent a whirlpool of emotions. Felt lost yet again. And on the spur of the moment, he mailed most of his baggage back to Singapore, bought a flight ticket, and forsaked whatever travel arrangements he had with the others in the last month.&lt;/p&gt;
+&lt;p&gt;He underwent a whirlpool of emotions. Felt lost yet again. And on the spur of the moment, he mailed most of his baggage back to Singapore, bought a flight ticket, and forsook whatever travel arrangements he had with the others in the last month.&lt;/p&gt;
 &lt;p&gt;Having only the equivalent of 80SGD in his pocket, he wandered the heartlands of Europe, by foot and train, and occasionally working for accommodation — all while nursing a shattered heart.&lt;/p&gt;
 &lt;details&gt;
 &lt;summary&gt;How Was The Money Spent?&lt;/summary&gt;
     &lt;span style=&quot;font-size:13px;&quot; class=&quot;info&quot;&gt;
         Travelling and living like a nomad. Still, that&apos;s barely enough.&lt;br/&gt;
-        Nearly half of which he blew on deep water solo (pretty much climbing up then jumping into the sea). But it was during or nearing winter and the water was too cold. So he bailed. lol. &lt;br/&gt; &lt;br/&gt;
+        Nearly half of which he blew on deep water solo (an activity where you climb up then jump into the sea). But it was during or nearing winter and the water was too cold. So he bailed. lol. &lt;br/&gt; &lt;br/&gt;
         So, how did he travel far and wide across Europe? I don&apos;t know too :P &lt;br/&gt;
         But here&apos;s a fun fact: Some trains don&apos;t check for a boarding pass until you&apos;re on it and the train has set off. They&apos;ll kick you out at the next station of course. &lt;br/&gt;
         But who&apos;s stopping you from boarding the next one? Now, i&apos;m not saying he did it, just some trivia.
@@ -2809,14 +2732,14 @@ Yet, when the big day came, his feelings were unreciprocated.&lt;/p&gt;
     &lt;/span&gt;
 &lt;/details&gt;
 &lt;br/&gt;
-&lt;div style=&quot;color:grey&quot;&gt;
-  &lt;b&gt;&lt;em&gt;What a broken man. But what a lad.&lt;/em&gt;&lt;/b&gt;
+&lt;div class=&quot;thoughts&quot;&gt;
+  &lt;em&gt;What a broken man. But what a lad.&lt;/em&gt;
 &lt;/div&gt;
 &lt;br/&gt;
 &lt;h3&gt;At Peace, At Last&lt;/h3&gt;
 &lt;p&gt;Fortunately, his story ends well. After returning from exchange, he landed himself at a reputable firm, committed further to climbing, eventually met a lovely girl — who has since become his fiancée, became a vegan (??), continued travelling around, and most importantly, he seems at peace now.&lt;/p&gt;
-&lt;p&gt;Oh, I suppose one thing that didn’t fare well was his GPA. Exchange abroad gave him a new perspective on life, and he felt school just wasn’t worth his time. So, he took on a full-time internship while juggling other commitments on top of school. His GPA plummeted from well within First-Class to the depths of oblivion.. but who cares? He landed his &lt;a href=&quot;https://stripe.com/en-sg/billing?gad_campaignid=22254888863&amp;#x26;gad_source=1&amp;#x26;gbraid=0AAAAADKNRO52MVwVTNPDyG-s6ZqT1eDES&amp;#x26;gclid=Cj0KCQjw3aLHBhDTARIsAIRij58Sbx9rb3Sl7Nj0_7JoZvppKWKfVcHSFrvN1BXrWoWAk5Czoj2uGtEaAjtXEALw_wcB&amp;#x26;utm_adposition=&amp;#x26;utm_campaign=APAC_SG_EN_Search_Brand_Billing_EXA-PHR-22254888863&amp;#x26;utm_content=733491423048&amp;#x26;utm_device=c&amp;#x26;utm_matchtype=e&amp;#x26;utm_medium=cpc&amp;#x26;utm_source=google&amp;#x26;utm_term=stripe+billing+platform&quot;&gt;dream job&lt;/a&gt; anyway.&lt;/p&gt;
-&lt;div style=&quot;color:plum&quot;&gt;
+&lt;p&gt;Oh, I suppose one thing that didn’t fare well was his GPA. Exchange abroad gave him a new perspective on life, and he felt school just wasn’t worth his time. So, he took on a full-time internship while juggling other commitments on top of school. His GPA plummeted from First-Class to the depths of oblivion.. but who cares? He landed his &lt;a href=&quot;https://stripe.com/&quot;&gt;dream job&lt;/a&gt; anyway.&lt;/p&gt;
+&lt;div class=&quot;conversation&quot;&gt;
   &lt;b&gt;Andre&lt;/b&gt;: &lt;em&gt;&quot;Hey, how come you stopped writing about your encounters?&quot;&lt;/em&gt;
   &lt;br/&gt;
   &lt;b&gt;Rizhao&lt;/b&gt;: &lt;em&gt;&quot;Oh.. there&apos;s no need to. I&apos;m no longer sad.&quot;&lt;/em&gt;
@@ -2874,25 +2797,21 @@ Yet, when the big day came, his feelings were unreciprocated.&lt;/p&gt;
           &lt;img class=&quot;gatsby-resp-image-image&quot; src=&quot;/static/d5e0321803f5b284a81730c16aa522b7/9e48d/dusk.jpg&quot; alt=&quot;dusk&quot; title=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot;&gt;
         &lt;/picture&gt;
   &lt;/a&gt;
-    &lt;/span&gt;&lt;/figure&gt;</content:encoded></item><item><title><![CDATA[Monthly Diaries Didn't Last.. Oops]]></title><description><![CDATA[I’m back Vanished for a little while, but i’m glad Y3S1 is wrapping up. A much-needed winter break is ahead, though it’s packed with…]]></description><link>https://4ndrelim.github.io/blog/vanished/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/vanished/</guid><pubDate>Fri, 08 Dec 2023 03:23:00 GMT</pubDate><content:encoded>&lt;style&gt;
-.thoughts {
-    color: #4682B4; /* SteelBlue */
-}
-&lt;/style&gt;
-&lt;h2&gt;I’m back&lt;/h2&gt;
-&lt;p&gt;Vanished for a little while, but i’m glad Y3S1 is wrapping up. A much-needed winter break is ahead, though it’s packed with activities. I’m returning to the army for a week, then off to Batu caves with a new bunch. But the highlight of the holidays is a month-long long adventure in the Nordic lands (mostly Norway). Prep’s going to be tight.&lt;/p&gt;
+    &lt;/span&gt;&lt;/figure&gt;</content:encoded></item><item><title><![CDATA[Monthly Diaries Didn't Last.. Oops]]></title><description><![CDATA[I’m back Vanished for a little while, but i’m glad Y3S1 is wrapping up. A much-needed winter break is ahead, though it’s packed with…]]></description><link>https://4ndrelim.github.io/blog/vanished/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/vanished/</guid><pubDate>Fri, 08 Dec 2023 03:23:00 GMT</pubDate><content:encoded>&lt;h2&gt;I’m back&lt;/h2&gt;
+&lt;p&gt;Vanished for a little while, but i’m glad Y3S1 is wrapping up. A much-needed winter break is ahead, though it’s packed with activities. I’m returning to the army for a week, then off to Batu caves with a new bunch. But the highlight of the holidays is a month-long long adventure in the Nordic lands (Norway). Prep’s going to be tight.&lt;/p&gt;
 &lt;h2&gt;Growth Spurt&lt;/h2&gt;
 &lt;h3&gt;2022: A Year of Expansion&lt;/h3&gt;
 &lt;p&gt;2022 was a tough year, I ventured into new territories and hopped from one place to another. Some relationships faded, regrettable, but new ones were forged too. Though it wasn’t until a few months had gone by and high up in the Himalayas for me to lament the absence of old flames.&lt;/p&gt;
-&lt;p&gt;But the path of learning has been incredible. I’ve gained so much knowledge and skills, and it feels like i’m accelerating and gaining more momentum with each passing day.&lt;/p&gt;
+&lt;p&gt;But the path of learning has been incredible. I’ve learnt so much – both in school and life skills, and it feels like i’m accelerating and gaining more momentum with each passing day.&lt;/p&gt;
 &lt;h3&gt;2023: Intense and Defining but a Ridiculous Timetable&lt;/h3&gt;
 &lt;p&gt;In many ways, 2023 was even tougher, but brought alongside more defining moments.&lt;/p&gt;
 &lt;p&gt;Frequent, intense trainings for my first ever mountaineering expedition in Nepal.&lt;/p&gt;
 &lt;p&gt;Software engineer by day and tragic mugger by night.&lt;/p&gt;
 &lt;p&gt;Balancing academic load with teaching duties.&lt;/p&gt;
 &lt;p&gt;Getting experience with research projects.&lt;/p&gt;
-&lt;p&gt;Diving into higher-level exciting ML modules - a sobering yet reassuring realization that I’m just skimming the surface of an immense field.&lt;/p&gt;
-&lt;p&gt;And then, the long nights of LeetCode and job preparation. Man, it felt like I absorbed more in the past 2-3 years of exponential progress than in the previous 20 years, a trajectory i’m eager to continue (at least, still keen on plunging head-first into treacherous waters).&lt;/p&gt;
+&lt;p&gt;Diving into higher-level exciting ML modules – a sobering yet reassuring realization that I’m just skimming the surface of an immense field.&lt;/p&gt;
+&lt;p&gt;And then, the long nights of LeetCode and job preparation.&lt;/p&gt;
+&lt;p&gt;Man, it felt like I absorbed more in the past 2-3 years of exponential progress than in the previous 20 years, a trajectory i’m eager to continue (still keen on plunging head-first into treacherous waters. &lt;span style=&quot;color: var(--color-thoughts)&quot;&gt;&lt;em&gt;Very romanticist..&lt;/em&gt;&lt;/span&gt;).&lt;/p&gt;
 &lt;figure class=&quot;photo photo--single photo--landscape&quot; style=&quot;--ratio: 1.331&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
       &lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/aae4b8dfd96b33c8afc87a0d9a434e2c/d79eb/training.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
     &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 75.10729613733905%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAPABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAgX/xAAVAQEBAAAAAAAAAAAAAAAAAAACAf/aAAwDAQACEAMQAAAB5zrNiyjAH//EABsQAQABBQEAAAAAAAAAAAAAAAECABAREyEi/9oACAEBAAEFAva4S2rsoqcK/8QAFREBAQAAAAAAAAAAAAAAAAAAEBH/2gAIAQMBAT8Bh//EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oACAECAQE/AVf/xAAbEAACAQUAAAAAAAAAAAAAAAAAARARISIxQf/aAAgBAQAGPwLJF4rtnI//xAAcEAEAAgMAAwAAAAAAAAAAAAABABEhMUFRYYH/2gAIAQEAAT8h6/5iDC6Rzk0+6gaWo6zWsfMKwd9yz//aAAwDAQACAAMAAAAQSy//xAAUEQEAAAAAAAAAAAAAAAAAAAAQ/9oACAEDAQE/EB//xAAXEQADAQAAAAAAAAAAAAAAAAAAARFh/9oACAECAQE/EHGYP//EAB4QAQACAgIDAQAAAAAAAAAAAAEAESExUYFBYfDx/9oACAEBAAE/EKICaxY8OGE2Qql+1AsvNGHpquRhUYyhyvUsA2wXfyIMFF22dT//2Q==&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
@@ -2912,7 +2831,7 @@ Yet, when the big day came, his feelings were unreciprocated.&lt;/p&gt;
 &lt;h2&gt;Mixed Emotions in the Pursuit&lt;/h2&gt;
 &lt;p&gt;&lt;em&gt;Most days were fun but some nights were tougher than others&lt;/em&gt;.&lt;/p&gt;
 &lt;h3&gt;The Grind&lt;/h3&gt;
-&lt;p&gt;The later half of the year saw me doubling down on my efforts in the internship hunt. I would retreat to my comfy quarters, play some lo-fi or city pop and grind leetcode questions. There is something strangely soothing with tackling these problem-solving questions. I suppose its because they are closed questions, an unequivocal answer exists, and this brought a peculiar comfort amidst the chaos.&lt;/p&gt;
+&lt;p&gt;The later half of the year saw me doubling down on my efforts in the internship hunt. I would retreat to my comfy quarters, play some lo-fi or city pop and grind coding questions. There is something strangely soothing with tackling these problem-solving questions. I suppose its because they are closed questions, an unequivocal answer exists, and this brought a peculiar comfort amidst the chaos.&lt;/p&gt;
 &lt;p&gt;Competition has become so much more intense. It isn’t just sufficient to be all-round technically competent, now there’s a whole emphasis on behavioural fit, diversity inclusion imbued into the many rounds of interview. Securing a spot among hundreds of applicants for just a few measly positions was daunting. &lt;br/&gt;
 &lt;span class=&quot;thoughts&quot;&gt;
 &lt;i&gt;How worrying.&lt;/i&gt;
@@ -2947,7 +2866,7 @@ Yet, when the big day came, his feelings were unreciprocated.&lt;/p&gt;
 &lt;i&gt;How frustrating.&lt;/i&gt;
 &lt;/span&gt;&lt;/p&gt;
 &lt;p&gt;I decided to expand my search globally. Since i’m facing troubles finding a local internship, might as well gun for overseas ones and take the opportunity to travel abroad. The thought excited me, travelling while working.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Finally, spreading my wings eh, heh&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;&lt;span style=&quot;color: #83603F&quot;&gt;Finally, spreading my wings eh, heh&lt;/span&gt;&lt;/em&gt;.&lt;/p&gt;
 &lt;p&gt;So I began blasting out applications indiscriminately to anywhere and everywhere. I knew obtaining a work visa might be problematic but securing overseas internship isn’t unheard of and so I figured, surely it would eventually work out right? Just focus on the technicals and the path will reveal itself. &lt;br/&gt;
 &lt;span class=&quot;thoughts&quot;&gt;
 &lt;i&gt;How naive.&lt;/i&gt;
@@ -2993,7 +2912,7 @@ Yet, when the big day came, his feelings were unreciprocated.&lt;/p&gt;
 &lt;span class=&quot;thoughts&quot;&gt;
   &lt;i&gt;How distressing.&lt;/i&gt;&lt;p&gt;&lt;/p&gt;
 &lt;/span&gt;
-&lt;p&gt;Fortunately, things got better and I gradually started to assimilate the content and derived great pleasure from understanding. &lt;em&gt;ML rocks!&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Fortunately, things got better and I gradually started to assimilate the content and derived great pleasure from understanding. &lt;em&gt;&lt;span style=&quot;color: var(--color-thoughts)&quot;&gt;ML rocks!&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;I soon found myself spending an excessive amount of time on my ML mods and less on other mods which on hindsight, probably isn’t the academically-wisest choice for pulling GPA up. That said, I picked up more than the average student (will be finishing up the blog on LLMs!) and my grades for these modules were stellar. The others, well, they aren’t bad, but probably could’ve done better.&lt;/p&gt;
 &lt;p&gt;My local internship hunt wasn’t going too well and it was nearing the end of the semester. Overseas hunt sent me on a wild goose chase. Remember the Visa issue mentioned? Well, yeah that kinda came back biting me in the ass. Turns out, securing a visa internship outside the states was more problematic that I had imagined. Process is convoluted and most firms (less the well-known ones) naturally wouldn’t know much about facilitating the visa process. TLDR, the ones that I had high hopes for, which coincidentally happened to be outside of the states, figured they can continue their lives fine without me. &lt;br/&gt;
 &lt;span class=&quot;thoughts&quot;&gt;
@@ -3020,9 +2939,9 @@ How selfish of a man I might become.
 &lt;/span&gt;&lt;/p&gt;
 &lt;h2&gt;Old Habits Die Hard&lt;/h2&gt;
 &lt;p&gt;So I started the semester all ra-ra and ambitious. Found myself in a slump a couple of times along the way and questioning why the heck am I doing this to myself. Do I really need to pile on such a heavy academic load? Probably not, with the modules I have taken, I can opt for a pretty easy route with minimal load till Y4S2. And this would leave me more room in other ventures. &lt;br/&gt;&lt;strong&gt;Yet, the persistent thought that there’s always more to learn lingers.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;This thirst for more knowledge isn’t too surprising. After all, ML is a huge field encompassing various complex sub-disciplines. There’s the mathematics and algorithms aspect. Then, there’s the whole bulk with OS and parallelism to optimize training time. A good ML engineer would also need to have strong mastery over databases and managing data pipelines. And if we discuss real-time training and scaling resources, it’s difficult not to mention cloud computing. All these are deep, deep rabbit-holes.&lt;/p&gt;
-&lt;p align=&quot;center&quot;&gt;&lt;em&gt;The man who chases two rabbits catches neither.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;But I acknowledge I should not be biting off more than I can chew. I do feel burnt-out at times and I doubt that’s any good health-wise nor conducive to learning. Knowledge retention is one other issue I am currently grappling with - somehow i’m forgetting quicker than I would like and concepts get mumbled-jumbled up in my head if I leave them alone for too long. An intentional effort to recap needs to be present and I suppose this calls for a break from another ridiculous semester. &lt;br/&gt;
+&lt;p&gt;This thirst for more knowledge isn’t too surprising. After all, ML is a huge field encompassing various complex sub-disciplines. There’s the mathematics and algorithms aspect. Then, there’s the whole bulk with OS and parallelism to optimize training time. A good ML engineer would also need to handle data well and manage pipelines. And if we discuss real-time training and scaling resources, it’s difficult not to mention cloud computing. All these are deep, deep rabbit-holes.&lt;/p&gt;
+&lt;p align=&quot;center&quot;&gt;&lt;em&gt;&lt;span style=&quot;color: #83603F&quot;&gt;The man who chases two rabbits catches neither.&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;But I acknowledge I should not be biting off more than I can chew. I do feel burnt-out at times and I doubt that’s any good health-wise nor conducive to learning. Knowledge retention is one other issue I am currently grappling with – i find myself forgetting quicker than I would like and concepts get mumbled-jumbled up in my head if I leave them alone for too long. An intentional effort to recap needs to be present and I suppose this calls for a break from another ridiculous semester. &lt;br/&gt;
 &lt;span class=&quot;thoughts&quot;&gt;
 &lt;i&gt;Or not lol.&lt;/i&gt;
 &lt;/span&gt;&lt;/p&gt;
@@ -3045,7 +2964,7 @@ How selfish of a man I might become.
   &lt;/a&gt;
     &lt;/span&gt;&lt;/figure&gt;
   &lt;em&gt;Another picture of Dior because how can you possibly resist?&lt;/em&gt;
-&lt;/div&gt;</content:encoded></item><item><title><![CDATA[Many More To Come!]]></title><description><![CDATA[It’s Finally Time The past 1.5 months had been a real scramble - juggling between heavy academic workload and a vibrant campus life…]]></description><link>https://4ndrelim.github.io/blog/many-more-to-come/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/many-more-to-come/</guid><pubDate>Sun, 01 Oct 2023 05:23:00 GMT</pubDate><content:encoded>&lt;figure class=&quot;photo photo--single photo--landscape&quot; style=&quot;--ratio: 1.503&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
+&lt;/div&gt;</content:encoded></item><item><title><![CDATA[Many More To Come!]]></title><description><![CDATA[It’s Finally Time The past 1.5 months had been a real scramble – juggling between heavy academic workload and a vibrant campus life…]]></description><link>https://4ndrelim.github.io/blog/many-more-to-come/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/many-more-to-come/</guid><pubDate>Sun, 01 Oct 2023 05:23:00 GMT</pubDate><content:encoded>&lt;figure class=&quot;photo photo--single photo--landscape&quot; style=&quot;--ratio: 1.503&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
       &lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/d82ab68f9a864a0552d4111d67997457/764c0/the_gang.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
     &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 66.52360515021459%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAANABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIEAf/EABUBAQEAAAAAAAAAAAAAAAAAAAEA/9oADAMBAAIQAxAAAAFtkcawI//EABkQAQADAQEAAAAAAAAAAAAAAAEAAhESIf/aAAgBAQABBQKxHCdM2D4Urn//xAAUEQEAAAAAAAAAAAAAAAAAAAAQ/9oACAEDAQE/AT//xAAUEQEAAAAAAAAAAAAAAAAAAAAQ/9oACAECAQE/AT//xAAZEAACAwEAAAAAAAAAAAAAAAAAEAEhUWH/2gAIAQEABj8CWrhFH//EAB0QAAICAQUAAAAAAAAAAAAAAAABESFRMUFhcYH/2gAIAQEAAT8hy1W418yYvRN9cjGmlqUDLm0xk//aAAwDAQACAAMAAAAQ2B//xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAgBAwEBPxCq/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAER/9oACAECAQE/EJGP/8QAHRABAQACAQUAAAAAAAAAAAAAAREAITFBUcHh8f/aAAgBAQABPxCKMAheBv7iPVjNWJiroDs1lvLCMVuFjFWKGzxluILPXP/Z&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
   &lt;picture&gt;
@@ -3066,7 +2985,7 @@ How selfish of a man I might become.
   &lt;/a&gt;
     &lt;/span&gt;&lt;/figure&gt;
 &lt;h2&gt;It’s Finally Time&lt;/h2&gt;
-&lt;p&gt;The past 1.5 months had been a real scramble - juggling between heavy academic workload and a vibrant campus life. Actually, life outside school work was pretty much just kickstarting this pilot outdoor climbing venture. Fortunately, sign-ups were strong, people were excited, and (acquiring) logistics didn’t prove to be too big of an issue - we essentially lugged our whole storeroom with us. Overall, i’d say its a pretty successful trip - nice rocks, tricky routes, and wonderful companions (most importantly, nobody died.. *_*).&lt;/p&gt;
+&lt;p&gt;The past 1.5 months had been a real scramble – juggling between heavy academic workload and a vibrant campus life. Actually, life outside school work was pretty much just kickstarting this pilot outdoor climbing venture. Fortunately, sign-ups were strong, people were excited, and (acquiring) logistics didn’t prove to be too big of an issue – we essentially lugged our whole storeroom with us. Overall, i’d say its a pretty successful trip, nice rocks, tricky routes, and wonderful companions (most importantly, nobody died.. *_*).&lt;/p&gt;
 &lt;figure class=&quot;photo photo--single photo--landscape&quot; style=&quot;--ratio: 1.503&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
       &lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/34bd30d7415447fbbc3a9a4551f58a74/764c0/rope.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
     &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 66.52360515021459%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAANABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAEDAv/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/aAAwDAQACEAMQAAAB1WDxUMP/xAAaEAACAwEBAAAAAAAAAAAAAAABAgADIRES/9oACAEBAAEFAq1UBowXrjBZnqf/xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAgBAwEBPwFX/8QAFBEBAAAAAAAAAAAAAAAAAAAAEP/aAAgBAgEBPwE//8QAGBAAAwEBAAAAAAAAAAAAAAAAAAEhAhD/2gAIAQEABj8CivKhaGVH/8QAGxAAAwACAwAAAAAAAAAAAAAAAAERITFRYXH/2gAIAQEAAT8h0g4MpKZGcNvwvZGpodBqnUbP/9oADAMBAAIAAwAAABD8z//EABcRAAMBAAAAAAAAAAAAAAAAAAABESH/2gAIAQMBAT8QbmEH/8QAFxEBAQEBAAAAAAAAAAAAAAAAAQARYf/aAAgBAgEBPxA5aF//xAAcEAEBAAMAAwEAAAAAAAAAAAABEQAhMVFhcaH/2gAIAQEAAT8QIqRihrfr5rEKqYzv7lK4DaHAPTgmlPGNkpwXnzCQqt3mf//Z&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
@@ -3136,7 +3055,7 @@ How selfish of a man I might become.
   &lt;/a&gt;
     &lt;/span&gt;&lt;/figure&gt;
 &lt;h2&gt;Some fun shots&lt;/h2&gt;
-&lt;p&gt;Food and transport there is &lt;strong&gt;really, really cheap&lt;/strong&gt;. We travelled around by grab and a 20-minute ride to Batu Caves from our hotel, split among 4-5 costs us a measly 2-3SGD each. We had 2 full days of climbing and pretty much got our lunch and teabreak with GrabFood as well. Not just affordable, but extremely convenient, helps us focus more on our climbs haha. Food served right after descent is especially scrumptious.&lt;/p&gt;
+&lt;p&gt;Food and transport there is really cheap (thankfully..). We travelled around by grab and a 20-minute ride to Batu Caves from our hotel, split among 4-5 costs us just 2-3SGD each! We had 2 full days of climbing and pretty much got our lunch and teabreak with GrabFood as well. Not just affordable, but extremely convenient, helps us focus more on our climbs haha. Food served right after descent is especially scrumptious.&lt;/p&gt;
 &lt;p&gt;(p.s. Also, KFC in Malaysia does taste better.. :O)&lt;/p&gt;
 &lt;figure class=&quot;photo photo--single photo--portrait&quot; style=&quot;--ratio: 0.750&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
       &lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/73438a3018c8673fe8b2f692f7b1806e/c1817/tea.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
@@ -3214,38 +3133,38 @@ How selfish of a man I might become.
     &lt;/span&gt;&lt;/figure&gt;
 &lt;p&gt;It was a good respite from all the madness during the semester.&lt;/p&gt;
 &lt;h2&gt;At what cost..?&lt;/h2&gt;
-&lt;p&gt;I was desperately scrambling for time before the trip. Had a midterm to mug and loads of assignments to submit the night before the trip.&lt;/p&gt;
-&lt;p&gt;And technically.. I didn’t complete all of them. There was one remaining (and I will soon discover, extremely tedious) assignment left that was due on the following monday, but I figured i’ll rush it at night after returning to the hotel (once again, no idea where this unearned confidence sprung from). I quickly learned that was a mistake.&lt;/p&gt;
+&lt;p&gt;I was desperately scrambling for time before the trip. Had a midterm to mug and buttloads of assignments to submit the night before the trip.&lt;/p&gt;
+&lt;p&gt;And technically.. I didn’t complete all of them. There was one remaining (and I will soon discover, extremely tedious) assignment left that was due on the following monday, but I figured i’ll rush it at night after returning to the hotel (again, no idea where this unearned confidence sprung from). I quickly learned that was a mistake.&lt;/p&gt;
 &lt;p&gt;I thought I would be able to get some progress up on the 6-hour bus ride to KL but days of mugging and submissions left me sleep-deprived and I crashed hard as a dead log. I will refrain from sharing my caught-in-4k unglams here LOL. Anyway, I had 3 nights (Saturday, Sunday, and Monday) left to churn my submission out. Pressure was on, &lt;strong&gt;GAME ON!&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;And I failed.&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;First night I feasted, no excuse here oops.&lt;/p&gt;
 &lt;p&gt;Second night, I came back all worn-out from the climb but persisted. Made some progress but alas, I was still far from done and it was nearly 3am.&lt;/p&gt;
-&lt;p&gt;I was waging it all on the last night - night it was due. But &lt;a href=&quot;https://www.haidilao-inc.com/sg&quot;&gt;Haidilao&lt;/a&gt; (a popular hotpot chain) got to me first.. 😋&lt;/p&gt;
-&lt;p&gt;Thankfully, there is a 1-week grace period for submission and the penalty is only 2 marks. Though this 2 marks, as I would find out, translated to 1% of my final grade. I sure hope this doesn’t bite me in the ass on results day..&lt;/p&gt;
+&lt;p&gt;I was waging it all on the last night - night it was due. But &lt;a href=&quot;https://www.haidilao-inc.com/sg&quot;&gt;Haidilao&lt;/a&gt;, a popular hotpot chain, got to me first.. 😋&lt;/p&gt;
+&lt;p&gt;Thankfully, there is a 1-week grace period for submission and the penalty was only 2 marks. Though this 2 marks, as I would find out, translated to 1% of my final grade. I sure hope this doesn’t bite me in the ass on results day..&lt;/p&gt;
 &lt;h2&gt;Thoughts&lt;/h2&gt;
 &lt;p&gt;The trip was great. And I was glad we managed to pull it off. But that doesn’t mean there wasn’t room for improvement — in managing myself and providing a wholesome experience as a host. The feedback from participants were mostly positive. But perhaps what is equally heartening as regretfully not done is the point raised up that some participants were hoping to interact with us host climbers just as much during the night (leisure) as in during the day.&lt;/p&gt;
 &lt;p&gt;Unfortunately, most of the hosts are my fellow club members who happen to be equally bad in time management as I am. We ended up scrambling work and submissions on our nights there. Probably should’ve used the time as one for gathering and learning more about one another outside of climbing.&lt;/p&gt;
-&lt;p&gt;Well, that’s over. I have a bunch of upcoming midterms and several interviews lined up. 🤞 I land a job. Time to buck up and double down on the academic frontier. I’ll probably vanish for awhile. Hopefully i’ll return soon, and not too broken.&lt;/p&gt;</content:encoded></item><item><title><![CDATA[Embarking on a New Chapter with a Ton of Unearned Confidence]]></title><description><![CDATA[And (hopefully not) Failing Spectacularly A New Semester Again, it’s 3am into the night. I should really be clearing some backlog, but we…]]></description><link>https://4ndrelim.github.io/blog/another-busy-semester/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/another-busy-semester/</guid><pubDate>Sat, 26 Aug 2023 03:23:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;span style=&quot;color: gray; font-style: italic;&quot;&gt;And (hopefully not) Failing Spectacularly&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;Well, that’s over. I have a bunch of upcoming midterms and several interviews lined up. 🤞 I land a job. Time to buck up and double down on the academic frontier. I’ll probably vanish for awhile. Hopefully i’ll return soon, &lt;em&gt;and not too broken&lt;/em&gt;.&lt;/p&gt;</content:encoded></item><item><title><![CDATA[Embarking on a New Chapter with a Ton of Unearned Confidence]]></title><description><![CDATA[And (hopefully not) Failing Spectacularly A New Semester Again, it’s 3am into the night. I should really be clearing some backlog, but we…]]></description><link>https://4ndrelim.github.io/blog/another-busy-semester/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/another-busy-semester/</guid><pubDate>Sat, 26 Aug 2023 03:23:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;em&gt;&lt;span style=&quot;font-family: Georgia, &apos;Times New Roman&apos;, serif; color: #83603F&quot;&gt;And (hopefully not) Failing Spectacularly&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;
 &lt;h2&gt;A New Semester&lt;/h2&gt;
-&lt;p&gt;Again, it’s 3am into the night. I should really be clearing some backlog, but we don’t always make the best decisions, so September’s piece came early. Not a bad idea actually, I can foresee September is going to be a really, really busy month. It’s peak period for interviews and technical assessments, school work will start ramping up, and perhaps most problematic of all, my desire to balance grinding with having fun.&lt;/p&gt;
+&lt;p&gt;Again, it’s 3am into the night. I should really be clearing some backlog, but we don’t always make the best decisions, so September’s piece came early. Not a bad idea actually, I can foresee September is going to be a really, really busy month. It’s peak period for interviews and technical assessments, school work will start ramping up, and perhaps most problematic of all, my desire to balance ambition and having fun.&lt;/p&gt;
 &lt;h2&gt;Academia&lt;/h2&gt;
-&lt;p&gt;It’s no secret among those who know me that I am a bit of a nerd. I enjoy geeking out over optimizations and discussing software practices. I like learning new concepts and exploring different ideas, in Computer Science and Math, even though i’m not a particularly fast learner. But that doesn’t deter me from yet again taking a full coursework of math and cs modules while trying to pull my CAP/GPA up.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Talk about shooting oneself in the foot lol&lt;/em&gt;.&lt;/p&gt;
-&lt;p&gt;Additionally, over summer, I embarked on two research projects in Machine Learning to further my understanding. Things have gotten much more interesting in recent weeks and i’ve decided to continue my efforts in these areas throughout the semester, hopeful it culminates into well-received publications.&lt;/p&gt;
+&lt;p&gt;It’s no secret among those who know me that I am a bit of a nerd. I enjoy geeking out over optimizations and discussing software practices. I like learning new concepts and exploring different ideas, in Computer Science and Math, even though i’m not a particularly fast learner. But that doesn’t deter me from yet again taking a full coursework of math and cs classes while trying to pull my GPA up.&lt;/p&gt;
+&lt;p&gt;&lt;span class=&quot;thoughts&quot;&gt;&lt;em&gt;Talk about shooting oneself in the foot lol&lt;/em&gt;&lt;/span&gt;.&lt;/p&gt;
+&lt;p&gt;Additionally, over summer, I embarked on two machine learning research projects. Things have gotten much more interesting in recent weeks and i’ve decided to continue my efforts in these areas throughout the semester, hopeful it culminates into well-received publications.&lt;/p&gt;
 &lt;h2&gt;Wait.. There’s More?&lt;/h2&gt;
 &lt;p&gt;The problem with the schedule lies in the planner.&lt;/p&gt;
-&lt;p&gt;Sure, I enjoy studying but boy do I also like my playtime. You might be wondering what I meant by playtime, rest assured it’s nothing scandalous - I simply meant time spent climbing and hanging out with friends from school clubs and outside of clubs. I’m part of both Climbing and Mountaineering club, so I spend my nights either climbing or running up and down hills.&lt;/p&gt;
-&lt;p&gt;Naturally, I wouldn’t be going for every session, but i’m typically in-charge for wall related matters, and since both clubs are home to climbers, it’s 2-birds-with-1-stone. What i’ve realised is that I really enjoy spending time and interacting with people during these leisure climbs. Some are extremely passionate climbers looking to further challenge themselves, some are beginners with their new-found love for climbing, and others who are social climbers, mostly in it for a chit-chat session. &lt;em&gt;It’s a good vibe&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;Sure, I enjoy studying but boy do I also like my playtime. You might be wondering what I meant by playtime, it’s nothing scandalous – I simply meant time spent climbing and hanging out with friends from school clubs and outside of clubs. I’m part of both Climbing and Mountaineering club, so I spend my nights either climbing or running up and down hills.&lt;/p&gt;
+&lt;p&gt;Naturally, I wouldn’t be going for every session, but i’m typically in-charge for wall related matters, and since both clubs are home to climbers, it’s 2-birds-with-1-stone. What i’ve realised is that I really enjoy spending time and interacting with people during these leisure climbs. Some are extremely passionate climbers looking to further challenge themselves, some are beginners with their new-found love for climbing, and others who are social climbers, mostly in for a chit-chat session. &lt;span class=&quot;thoughts&quot;&gt;&lt;em&gt;It’s a good vibe&lt;/em&gt;&lt;/span&gt;.&lt;/p&gt;
 &lt;h2&gt;It’s not all Play!&lt;/h2&gt;
-&lt;p&gt;Climbing has garnered much attention in recent years and its evident that there is a strong demand for it in school as well. Climbing Club never has to worry about a lack of registration. But an issue remains - &lt;strong&gt;there’s no avenue for outdoor climbs&lt;/strong&gt;. In Singapore, we mostly climb indoors (Dairy farm.. T_T) but at some point in a climber’s journey, itchy hands and a wandering mind will lead them to the natural world.&lt;/p&gt;
+&lt;p&gt;Climbing has garnered much attention in recent years and its evident that there is a strong demand for it in school as well. Climbing Club never has to worry about a lack of registration. But an issue remains - &lt;strong&gt;there’s no avenue for outdoor climbs&lt;/strong&gt;. In Singapore, we mostly climb indoors (Dairy farm.. technically illegal to climb &lt;span style=&quot;color: #83603F&quot;&gt;T_T&lt;/span&gt;) but at some point in a climber’s journey, itchy hands and a wandering mind will lead them to the natural world.&lt;/p&gt;
 &lt;p&gt;Most trips are exclusively hosted for a select group of friends, and rightfully so. The barrier to entry is rather high, and you wouldn’t want to start climbing outdoors by yourself with no experience whatsoever. Even for those who are experienced with indoor climbing, outdoor climbing is an altogether different beast. The risk is high but can be mitigated with the right hands. That said, no experienced climbers would want to travel out of Singapore just to be a ‘belay slave’ (a term used to describe climbers who end up tending to beginners and having to belay them rather than being able to focus on their own climbs). Hence, the outdoor climbing scene hasn’t grown much even though the demand is high.&lt;/p&gt;
-&lt;p&gt;So here’s where I step in! :P&lt;/p&gt;
+&lt;p&gt;So here’s where I step in! &lt;span style=&quot;color: #83603F&quot;&gt;:P&lt;/span&gt;&lt;/p&gt;
 &lt;p&gt;A friend from Mountaineering Club is really passionate about climbing. He is one of the ‘friendlier’ climbers around, who isn’t just solely interested in his own self-progression, but also seeking to spread the love of climbing to the rest of the NUS community. Specifically, he wishes to make outdoor climbing accessible to many more, even beginners who simply seek the thrill of the sport. Truly commendable!&lt;/p&gt;
 &lt;p&gt;And that’s when I realised too, that my position gives me &lt;strong&gt;a unique vantage point to turn this vision into reality!&lt;/strong&gt; My involvement in both the school’s Climbing and Mountaineering clubs might help to bring any talks of collaboration to fruition. So we sprung into action. Now, we are deep in the midst of planning our very first pilot trial of bringing climbers to Batu Caves in Malaysia, as early as September. &lt;em&gt;Wonderful&lt;/em&gt;.&lt;/p&gt;
-&lt;h2&gt;One Day I’ll Smile About This&lt;/h2&gt;
+&lt;h2&gt;One Day I’ll Look Back And Smile&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;Exciting? &lt;em&gt;Definitely&lt;/em&gt;. Ambitious? &lt;em&gt;Indeed&lt;/em&gt;. Audacious? &lt;em&gt;Perhaps&lt;/em&gt;&lt;/strong&gt;. &lt;br&gt;
-&lt;em&gt;Romanticism tells us that in order to make the most of our human potential, &lt;br&gt;we must have as many different experiences as we can.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;I’m quite the pragmatist, but in this regard, i’m every bit the &lt;em&gt;romanticist&lt;/em&gt;.&lt;/p&gt;
+&lt;em&gt;Romanticism tells us that in order to make the most of our human potential, we must have as many different experiences as we can.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;I’m quite the Pragmatist, but in this regard, i’m every bit the &lt;em&gt;Romanticist&lt;/em&gt;.&lt;/p&gt;
 &lt;p&gt;So, these are what will keep me really busy this semester. To cope with my heavy involvement in school work and club activities, i’ve finally (after 2 years of staying off-campus) decided it would be best to make NUS my home for the next 4 months. Hopefully, my trusty Mac alongside the life-saving monitor, handy chalkbag, and smelly harness will tide me through the storms to come 🫠.&lt;/p&gt;
 &lt;figure class=&quot;photo photo--single photo--landscape&quot; style=&quot;--ratio: 1.331&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
       &lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/16cf3653fb3226b738add6b7bd87bcee/d79eb/humble_abode.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
@@ -3263,13 +3182,13 @@ How selfish of a man I might become.
         &lt;/picture&gt;
   &lt;/a&gt;
     &lt;/span&gt;&lt;/figure&gt;
-&lt;p&gt;&lt;span style=&quot;font-size: 0.7em;&quot;&gt;P.S. Title was inspired by a quote by Michael from The Good Place. It was an enjoyable series. &lt;/span&gt;&lt;/p&gt;</content:encoded></item><item><title><![CDATA[The First Commit]]></title><description><![CDATA[Originality..? So, i’ve finally come around to making my own site. Frankly, ‘making’ is giving me too much credit.. I didn’t have to do much…]]></description><link>https://4ndrelim.github.io/blog/the-first-commit/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/the-first-commit/</guid><pubDate>Wed, 23 Aug 2023 05:23:00 GMT</pubDate><content:encoded>&lt;h2&gt;Originality..?&lt;/h2&gt;
+&lt;p&gt;&lt;span style=&quot;font-size: 0.7em;&quot;&gt;P.S. Title was inspired by a quote by Michael from &lt;a href=&quot;https://www.imdb.com/title/tt4955642/&quot;&gt;The Good Place&lt;/a&gt;. It was an enjoyable series. &lt;/span&gt;&lt;/p&gt;</content:encoded></item><item><title><![CDATA[The First Commit]]></title><description><![CDATA[Originality..? So, i’ve finally come around to making my own site. Frankly, ‘making’ is giving me too much credit.. I didn’t have to do much…]]></description><link>https://4ndrelim.github.io/blog/the-first-commit/</link><guid isPermaLink="false">https://4ndrelim.github.io/blog/the-first-commit/</guid><pubDate>Wed, 23 Aug 2023 05:23:00 GMT</pubDate><content:encoded>&lt;h2&gt;Originality..?&lt;/h2&gt;
 &lt;p&gt;So, i’ve finally come around to making my own site. Frankly, ‘making’ is giving me too much credit.. I didn’t have to do much aside from customizing certain sections. Even the selection of the theme is inspired by a senior with a similar site. That said, I do like the simplicity of the design and the features it offers. I think it suits me. After all, front-end really isn’t my forte and I doubt i’d make a good UI/UX designer. Anyway, the default site also comes with a blog. I pondered for awhile whether to have it removed but figured it isn’t such a bad idea to leave it as a dumping ground for my thoughts every now and then. So, here I am :).&lt;/p&gt;
 &lt;h2&gt;And So The Hustle Continues&lt;/h2&gt;
-&lt;p&gt;I haven’t yet mentioned what even spurred this on. But you might’ve guessed it. August is the time when most firms begin their recruitment process. Every computing kid down the block is scrambling to beef up their resumes, color their portfolios and impress with dynamic sites. &lt;em&gt;Scary&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;I haven’t yet mentioned what even spurred this on. But you might’ve guessed it. August is the time when most firms begin their recruitment process. Every computing kid down the block is scrambling to beef up their resumes, color their portfolios and impress with dynamic sites. &lt;span style=&quot;color: var(--color-thoughts)&quot;&gt;&lt;em&gt;Scary&lt;/em&gt;.&lt;/span&gt;&lt;/p&gt;
 &lt;p&gt;Turns out, i’m no exception.&lt;/p&gt;
-&lt;p&gt;It’s difficult not to feel the pressure when everyone around you is spending most of their waking hours in preparation while juggling a full term of coursework. I even bailed from an exciting diving and hiking trip at Dragon Horns in Tioman Island (Malaysia) with my fellow mountaineering friends. :/&lt;/p&gt;
-&lt;p&gt;I was the only one (save the exchanger) not to go, so yeah FOMO 😔 was strong. Still, I’m glad they are having a blast. It’s unfortunate how much of a rat race this has become but let’s leave that discussion to some other time.&lt;/p&gt;
+&lt;p&gt;It’s difficult not to feel the pressure when everyone around you is spending most of their waking hours in preparation while juggling a full term of coursework. I even bailed from an exciting diving and hiking trip at Dragon Horns in Tioman Island (Malaysia) with my fellow mountaineering friends :/&lt;/p&gt;
+&lt;p&gt;I was the only one not to go, so yeah FOMO 😔 was strong. Still, I’m glad they are having a blast. It’s unfortunate how much of a rat race this has become but let’s leave that discussion to some other time.&lt;/p&gt;
 &lt;figure class=&quot;photo photo--single photo--landscape&quot; style=&quot;--ratio: 1.779&quot;&gt;&lt;span class=&quot;gatsby-resp-image-wrapper&quot; style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 930px; &quot;&gt;
       &lt;a class=&quot;gatsby-resp-image-link&quot; href=&quot;/static/0bc9a4b4436fc5bb3aad9704611f84cf/d79eb/lovely_friends.jpg&quot; style=&quot;display: block&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
     &lt;span class=&quot;gatsby-resp-image-background-image&quot; style=&quot;padding-bottom: 56.22317596566524%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAALABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAMEBf/EABYBAQEBAAAAAAAAAAAAAAAAAAIAAf/aAAwDAQACEAMQAAABtKDLoswr/8QAGhAAAgIDAAAAAAAAAAAAAAAAAQIDEQAQEv/aAAgBAQABBQJ+AFMbYI0qdjoO1f/EABYRAAMAAAAAAAAAAAAAAAAAAAABEf/aAAgBAwEBPwFKEP/EABURAQEAAAAAAAAAAAAAAAAAAAEQ/9oACAECAQE/AWf/xAAZEAACAwEAAAAAAAAAAAAAAAAAARAiMTL/2gAIAQEABj8C5RgqKEaf/8QAHRABAAICAgMAAAAAAAAAAAAAAQAhMUERUWGhwf/aAAgBAQABPyELbT3MMfFRbZTqILeoBw918m4T/9oADAMBAAIAAwAAABAv7//EABYRAQEBAAAAAAAAAAAAAAAAAAARMf/aAAgBAwEBPxDIp//EABYRAAMAAAAAAAAAAAAAAAAAAAABEf/aAAgBAgEBPxB6VH//xAAeEAEAAwABBQEAAAAAAAAAAAABABEhQTFRYaHB0f/aAAgBAQABPxAbcEVn4iCbx1TQc9RwWAsJjHHTzBDstoXuPrKnisn/2Q==&apos;); background-size: cover; display: block;&quot;&gt;&lt;/span&gt;
@@ -3287,7 +3206,7 @@ How selfish of a man I might become.
   &lt;/a&gt;
     &lt;/span&gt;&lt;/figure&gt;
 &lt;p&gt;Anyway, I was going about my own preparation (mostly LeetCode grind. &lt;strong&gt;Disgusting — yes, I know&lt;/strong&gt;) when someone in my Computing cohort announced that he has compiled a list of firms, mostly top and out-of-my-league ones, and has kindly decided to share with everyone else. Naturally, this is a great thing! And it saves me time having to look up some pesky companies’ careers pages that tend to avoid LinkedIn or other job searching sites. But I glanced through the profile of interested applicants, a close friend’s one as well, and thought to myself,&lt;/p&gt;
-&lt;p align=&quot;center&quot;&gt;&lt;em&gt;damn.. &lt;br/&gt;they&apos;ve got some real solid portfolios and pretty sites&lt;/em&gt;..&lt;/p&gt;
+&lt;p align=&quot;center&quot;&gt;&lt;em&gt;&lt;span style=&quot;color: var(--color-thoughts)&quot;&gt;damn..&lt;/span&gt; &lt;br/&gt;&lt;span style=&quot;color: var(--color-thoughts)&quot;&gt;they&apos;ve got some real solid portfolios and pretty sites&lt;/span&gt;&lt;/em&gt;..&lt;/p&gt;
 &lt;p&gt;It made me anxious. I thought about making a site from scratch too, but felt my time could be better spent elsewhere, like writing now LOL 🫣. Realistically, I’m not sure I have the commitment to build an entire website from scratch.&lt;/p&gt;
 &lt;p&gt;I have some reservations about how consequential having a (very simple) portfolio site would be. But I suppose it does provide some form of self-assurance, if nothing else.&lt;/p&gt;
-&lt;p&gt;So there we have it, 5am deep into the night (or morning wtv), just finished wrapping up the site and left a short read for whoever that chances upon this blog. Goodnight -.-&lt;/p&gt;</content:encoded></item></channel></rss>
+&lt;p&gt;So there we have it, 5am deep into the night (or morning wtv), just finished wrapping up the site and left a short read for whoever that chances upon this blog. Goodnight &lt;span style=&quot;color: #83603F&quot;&gt;-.-&lt;/span&gt;&lt;/p&gt;</content:encoded></item></channel></rss>
