@@ -4,17 +4,11 @@ date: "2024-06-01T03:23:00.00Z"
 description: "Krabi '24 — When a Year of Effort Finally Paid Off"
 ---
 
-<style>
-.info {
-    color: #008080; /* teal */
-}
-</style>
-
 Krabi has this annoying habit of leaving me nostalgic and a little bittersweet. The beaches are calm, the food is cheap, the backpacking vibe is alive and well, and Thai people somehow manage to be warm without trying too hard. It’s a quintessential backpacker's place for youngsters like us who still think sleep debt is negotiable.
 
 Last year, I got close to Rizhao (see this [post](../seeds-of-change/)). We shared plenty over that trip, and some of the things he said stuck with me longer than I expected. This year, it’s my turn to leave an impact. I'm bringing 34 fellow climbers, some of whom have never touched outdoor rocks, into the wild and hoping everyone comes back with all their skin intact.
 
-This trip was the culmination of a year's worth of effort. A product of my brainchild (Well, not exactly, see the dropdown below). Over the past year, I've barged through hurdles and regulations with ambitious, uncharted outdoor climbing plans for the school. We have run multiple successful trips to Batu Caves in Malaysia (see our pilot trip [post](../many-more-to-come/)) but Krabi was on a completely different scale. Those were uncertain times, and I’ll admit there were moments where the entire plan was held together not by backup options but by hustle and the kind of faith you only earn after it works. Not everyone was fully onboard, and coordination was difficult, and sometimes things looked bleak. 
+This trip was the culmination of a year's worth of effort. A product of my brainchild (Well, not just me, see the dropdown below). Over the past year, I've barged through hurdles and regulations with ambitious, uncharted outdoor climbing plans for the school. We have run multiple successful trips to Batu Caves in Malaysia (see our pilot trip [post](../many-more-to-come/)) but Krabi was on a completely different scale. Those were uncertain times, and I’ll admit there were moments where the entire plan was held together not by backup options but by hustle and the kind of faith you only earn after it works. Not everyone was fully onboard, and coordination was difficult, and more often than not, things looked bleak. 
 
 But here we are :)
 
@@ -48,8 +42,8 @@ We were overly specific with our choice of villas and we can thank Na Wei for sc
     <summary>Well, there was one slight hiccup..</summary>
     <span style="font-size:13px;" class="info">
       This trip marked the end of my 1-year term as EXCO (leadership role) in both the Mountaineering and Climbing club. It's also It's also where I identified two prospective understudies, one from each club, to take over and continue collaboration.
-      <br><br>
-      Nyan (Mountaineering club) was also the logistics guy for the mountain of gear we were hauling. He underestimated the time needed to get to the airport and we nearly couldn't check-in our massive baggage. <em>What a scare</em>.
+      <br>
+      Nyan (Mountaineering club) was also the logistics guy for the mountain of gear we were hauling. He underestimated the time needed to get to the airport and we nearly couldn't check-in our massive baggage. <span class="thoughts"><em>What a scare</em></span>.
       <br><br>
       Somehow, we managed to convince airport staff to let it through. Partly because of flight delays, but mostly because of Nyan's shamelessness. He is a total clown, but somehow has this scrappy ability to deliver. Far too many incidents later, he earned the title of “weirdest host.” His humour is.. for the bros. Maybe not so much for the ladies.
     </span>
@@ -153,24 +147,26 @@ But all that still wasn't enough fun for the boys:
 ## Farewells
 You might notice the pictures feature mostly the same people. That's intentional. They are closer friends who I figured wouldn't mind me writing about them and posting some unglams. 
 
-But here's (mostly) everyone who joined the trip. Each has their own unglams taken, stories told, and memorable moments. These stories shall stay in Krabi, and in our memories.<br>Glad to have crossed paths with everyone.
+But here's (mostly) everyone who joined the trip. Each has their own unglams taken, stories told, and memorable moments. These stories shall stay in Krabi, and in our memories.
+
+Glad to have crossed paths with everyone.
 
 <photo src="club.jpg" alt="Mostly everyone in the club that went" />
 
 <photo src="committee.jpg" caption="And who can forget the committee that made it happen." alt="The committee that made the trip possible" />
 
-All good things must come to an end. Temporality is what gives them meaning.<br>For the main group, this was the end of the trip. But for **a few lost souls yearning for one more encore**, it was the start of a backpacking trip across Thailand, from Krabi to Bangkok.
+All good things must come to an end. Temporality is what gives them meaning. For the main group, this was the end of the trip. But for **a few lost souls yearning for one more encore**, it was the start of a backpacking trip across Thailand, from Krabi to Bangkok.
 
 <br>
 
 # Wen Wu — A Dear Friend That Came To Be
 Before I share about our Thailand escapades, I want to dedicate a small section to a friendship that grew over the past year. We were from different mountaineering expeditions. I was in Summer and he was in Winter, right before mine. But our EXCO terms coincided, and we would find ourselves working increasingly more with each other.
 
-<photo src="dumbass.jpg" caption="This is Wen Wu.<br>&quot;I wasn't sure where to put my limbs, so I defaulted to being lowered..&quot;" alt="Wen Wu on a flying fox" />
+<photo src="dumbass.jpg" caption="This is Wen Wu.<br>&quot;I wasn't sure where to put my limbs, so I defaulted to being lowered&quot;" alt="Wen Wu on a flying fox" />
 
 And things were rough at the start. He ran for president and I backed out from core leadership to pursue this project instead, knowing it would distract me from routine work, and also buoyed by his promise of steadfast support.
 
-But that support wasn't always present. **On one hand, he would say his support is unwavering**, that he would assist as best as he could, **yet on the other, he'd be the one objecting, poking holes, pointing out flaws, and refusing commitment**. To me, it felt like betrayal. _Pure frustration_. The club president, paralysed by indecision and constant worries, very disappointingly displayed a marked lack of trust in me.
+But that support wasn't always present. **On one hand, he would say his support is unwavering**, that he would assist as best as he could, **yet on the other, he'd be the one objecting, poking holes, pointing out flaws, and refusing commitment**. To me, it felt like betrayal. <span class="thoughts">_Pure frustration_</span>. The club president, paralysed by indecision and constant worries, very disappointingly displayed a marked lack of trust in me.
 
 The tinder and wood were set, just needed some embers to light the flame. **And it came**.<br>I don't remember the trigger, but what followed was a heated argument.
 
@@ -197,9 +193,11 @@ We also had no idea how we’d get to the next city, but somehow ended up in a p
 
 <photo src="pickup_truck.jpg" alt="The gang on a truck" />
 
-**Blasting music, blurry reflections, very Japanese retro — [_Plastic Love_](https://open.spotify.com/track/7rU6Iebxzlvqy5t857bKFq) by **_Mariya Takeuchi_** vibes**.<br>If you're observant, you might notice the onset of couples forming. 
+**Blasting music, blurry reflections, very Japanese retro — [_Plastic Love_](https://open.spotify.com/track/7rU6Iebxzlvqy5t857bKFq) by **_Mariya Takeuchi_** vibes**.
 
-Though of course, Wen Wu and I would be none the wiser until much later. _Hindsight they said_. 
+If you're observant, you might notice the onset of couples forming. 
+
+Though of course, Wen Wu and I would be none the wiser until much later. <span class="thoughts">_Hindsight they said_</span>. 
 
 We visited several night markets too. Here is Na Wei being ambitious.
 

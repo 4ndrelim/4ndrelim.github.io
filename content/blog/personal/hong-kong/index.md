@@ -4,12 +4,12 @@ date: "2024-11-18T03:23:00.00Z"
 description: 'Bustling city. Classy heels. Dazzling lights. Furious pace. Utter shit.'
 ---
 
-Okay.. the description was admittedly dramatic. Just click-bait. Not all was bad, of course. But Hong Kong does remind me of an alternate Singapore — similar in so many ways but I am often reminded this isn't home. And as a true blue Singaporean, naturally I would diss a little on my lovable sunny island, and by extension, its twin.
+Okay.. the description was admittedly dramatic. Click-bait. Not all was bad, of course. But Hong Kong does remind me of an alternate Singapore — similar in so many ways but I am often reminded this isn't home. And as a true blue Singaporean, naturally I would diss a little on my lovable sunny island, and by extension, its twin.
 
-<photo src="skyline.jpg" caption="Skyline from Victoria Peak." />
+<photo src="skyline.jpg" caption="Skyline from Victoria Peak" />
 
 ## The Parallels, and the Cracks
-You see many similarities between Hong Kong and Singapore. Both tiny city-states (debatable for HK..). Both densely packed. Both financial hubs. Late-night diners are a common sight for those on OT. People are always rushing — eating, driving, honking (same angsty drivers..), and generally moving with urgency.
+You see many similarities between Hong Kong and Singapore. Both tiny city-states (well, might be debatable for HK..). Both densely packed. Both financial hubs. Late-night diners are a common sight for those on OT. People are always rushing — eating, driving, honking (same angsty drivers..), and generally moving with urgency.
 
 Even the metro system feels familiar, right down to the colour schemes. And yet, every now and then, you’re reminded things aren’t quite the same. In Singapore, we have the MRT; here, it’s the MTR. Here, people speak Cantonese, and maybe it’s the dialect, but it often comes across more abrasive than Mandarin (or maybe Singlish softens our tone and makes us feel warmer).
  
@@ -20,8 +20,6 @@ I also noticed that Hong Kong feels like a more extreme version of Singapore’s
 This stands in stark contrast to Hong Kong Island. Clean, immaculate, and almost surgical. Walking through Causeway Bay and Wan Chai, I couldn’t believe how pristine everything looked. It felt as though the city had quietly given up on its older parts and poured all its resources into the new.
 
 And i'm not sure why but I sensed a certain dread in people’s eyes. Back in Singapore, there’s still an energy, you hear people complain, even if it’s just the loud minority on Reddit. Here, people seem quieter. Less inclined to talk, less inclined to complain (except when rushing you out during lunch hour). Just trudging along.
-
-<br>
 
 ## Life at Hong Kong
 
@@ -63,8 +61,6 @@ My earlier depiction of Hong Kongers isn’t entirely fair, at least not to a ce
 **The thrill of life has to match the intensity of their work or passion**, they’d say. <br>
 _tsk_.
 
-<br>
-
 Give it a few years. Then speak to the survivors.
 
 They are successful, but jaded. Sunken eyes in their early thirties. Vast wealth accumulated, so much that trivialities no longer matter. They eat without looking at prices, spend without batting an eyelid. **After all, they can well afford it, so why stress over balancing desires and costs?** <br> And yet, when you speak to them, something clearly went awry.
@@ -73,16 +69,17 @@ I met a lawyer in her late 30s/early 40s. She's partner now but it came at a cos
 
 I met a jaded quant at the bouldering gym. Early 30s and currently working at one of the big names HFT. Strangely, i'd always see him at the gym, no matter what erratic timing I chose to visit. One would think he'd be busy tracking the market or have better things to do on rest days. When I asked why he visits so often, he said that sometimes he doesn't know where else to go. So he heads to the gym, not always to climb, but also to meet people and chat. That helps to kill time.
 
-And then a fellow SWE working remotely. He told me he has a girlfriend back in Canada whom he had met during University days. They've been long-distance for awhile and he hasn't seen her in a year. _"Why not visit?"_ I asked. His response was peculiar.. _"Yeah I would if I were happier I guess. I don't know."_.
+And then a fellow SWE working remotely. He told me he has a girlfriend back in Canada whom he had met during University days. They've been long-distance for awhile and he hasn't seen her in a year. <br>
+_<span style="color: var(--color-caption)">"Why not visit?"</span>_ I asked. His response was peculiar.. _<span style="color: var(--color-caption)">"Yeah I would if I were happier I guess. I don't know."</span>_.
 
 **_“I don’t know”_** seems to be a common appendix to many conversations here. A quiet sign of being lost.
 
 <br>
 
 ## Friends That Made Life Less Jaded
-Most of the interns fell into the first group. We are a young bunch of ambitious 20s. Many were from from fancy western ivy league schools too with high aspirations. There was some bragging, some one-upping. Still, not unwelcomed, they balanced out the pessimism.
+Most of the interns fell into the first group. We are a young bunch of ambitious twenty-something-year-olds. Many were from from fancy western ivy league schools too with high aspirations. There was some bragging, some one-upping. Still, not unwelcomed, they balanced out the pessimism.
 
-Anyway, being young in Hong Kong, with stressful days, bustling night life and a chance to don fancy apparels, someone was sure to propose drinks and bars. I figured I should get the full expeirence and tagged along for some.
+Anyway, being young in Hong Kong, with stressful days, bustling night life and a chance to don fancy apparels, someone was sure to propose drinks and bars. I figured I should get the full experience and tagged along for some.
 
 <photos>
   <photo src="shots.jpg" alt="Shots" />
@@ -113,8 +110,6 @@ It was always enjoyable to hang out with them. We would climb hard, ate heavy me
 
 Home-made matcha ice cream. Excellent.
 
-<br>
-
 ## Getting Out.
 Ok but the jadedness was starting to creep in. Maybe it was listening too much of [Beyond's 海闊天空](https://www.youtube.com/watch?v=qu_FSptjRic) or [Lowell Lo's 一生所愛](https://www.youtube.com/watch?v=xpSh3OgTNdY) but the existential thoughts came.
 
@@ -123,9 +118,7 @@ All the stories, the contrast between youthful hustle and quiet cynicism, and ja
 But these people reject beliefs and tear meaning down, and for awhile it works. They become critics of everything — religion, morality, love, family — until they are alone in a desert of their own making, proud of the emptiness, calling it clarity. Their logic is airtight, convincing, but it leaves them no reason to hope. Then they wonder why they feel like ghosts in their own skin.
 
 > _"A slow erosion masked by eloquence, intelligence, insight. One day they are dissecting morality, the next, they are rationalizing cruelty. And by the end, they are nothing but clever corpses playing with words.. The smarter they are, the more intricate the justification."_
-> — **Excerpt from Dostoevsky**
-
-<br>
+> — **Podcast on the Works of Dostoevsky**
 
 Anyway, I had the option to extend my stay till the end of the year or go back home and take a pay cut. I chose the latter. That decision would later become the origin of my ML full-stack journey. 
 

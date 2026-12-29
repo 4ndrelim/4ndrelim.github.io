@@ -4,18 +4,12 @@ date: "2024-07-01T03:23:00.00Z"
 description: "No way ain't Norway."
 ---
 
-<style>
-.info {
-    color: #008080; /* teal */
-}
-</style>
-
-_No way ain't Norway._
+<span style="color: var(--color-caption)">_No way ain't Norway._</span>
 
 <photo src="norway.jpg" alt="norway" />
 
 # The North
-Norway is the furthest north i've ever been. The month-long back packing trip in Norway was split into two parts: first two weeks with friends from my ACJC days, and the next two, a solo trip making my way from Tromsø back down to Oslo. I'll keep this post short. It's part of a series of trips that grew from the [seeds](../seeds-of-change-2/). But Norway was at least special enough to pause and write about.
+Norway is the furthest north i've ever been. The month-long back packing trip in Norway was split into two parts: first two weeks with friends from my [ACJC](https://www.acjc.moe.edu.sg/) days, and the next two, a solo trip making my way from Tromsø back down to Oslo. I'll keep this post short. It's part of a series of trips that grew from the [seeds](../seeds-of-change-2/). But Norway was at least special enough to pause and write about.
 
 <photo src="globe.jpg" alt="Globe" size="small" />
 
@@ -67,7 +61,7 @@ Here's Syed warming himself up.. but caught in a rather incriminating pose.
 <photo src="syed_posing.jpg" alt="Syed in an incriminating pose" size="small" />
 
 ## We Feasted
-Oh we did not hold back on food. We enjoyed both cheap and fancy options throughout our stay. <br>Below were some of the fancier ones.
+Oh we did not hold back on food. We enjoyed both cheap and fancy options throughout our stay. Below were some of the fancier ones.
 
 <photos>
   <photo src="food5.jpg" alt="Fancy food 1" />
@@ -91,7 +85,7 @@ Oh we did not hold back on food. We enjoyed both cheap and fancy options through
 
 _Pricey.. oh but,_ 
 
-<p align="center"><b><em>this is it, man!</em></b></p>
+<p align="center"><span class="thoughts"><em>this is it, man!</em></span></p>
 
 <br>
 
@@ -132,11 +126,12 @@ I sailed the Arctic Sea to Svolvær, in Lofoten. A quiet, serene town. Rows of f
 
 Some mornings, I'd wake up, and sigh to myself:
 
-<p align="center"><b><em>This is it, man.</em></b></p>
+<p align="center"><span class="thoughts"><em>This is it, man.</em></span></p>
 
 <photo src="the_goat.jpg" caption="The view right outside my lodge." alt="The GOAT" />
 
-I visited an ice bar on my first day at Lofoten. Had a few drinks and chatted with locals. Managed to find my accommodation for the night, recommended by the bartender.<br>
+I visited an ice bar on my first day at Lofoten. Had a few drinks and chatted with locals. Managed to find my accommodation for the night, recommended by the bartender.
+
 It was a cozy house with a sweet old lady who had been hosting backpackers for years. Her bathroom walls were filled with messages from travellers all over the world. I left a small note too, a mark from Singapore.
 
 Here's Turbo, her cat.
@@ -151,7 +146,7 @@ I took the train further south to Bodø, then Trondheim and spent my days wander
 <photo src="weird_sculpture.jpg" alt="Woman in a weird pose" size="small" />
 
 ## Brief Reflection
-There was plenty of time for solitary reflection. Travelling alone offers a kind of experience I think everyone should try at least once. It creates space for self-exploration, and nudges you to engage more openly with the locals or fellow travellers. You meet like-minded people with stories to tell. Some light, some heavy. You talk and drink, laugh and then bid the goodnight, fully aware you'll likely never meet again. _Slightly melodramatic_.
+There was plenty of time for solitary reflection. Travelling alone offers a kind of experience I think everyone should try at least once. It creates space for self-exploration, and nudges you to engage more openly with the locals or fellow travellers. You meet like-minded people with stories to tell. Some light, some heavy. You talk and drink, laugh and then bid the goodnight, fully aware you'll likely never meet again. <span class="thoughts">_Slightly melodramatic_</span>.
 
 <photo src="friend.jpg" caption="Another backpacking stranger I met" alt="A stranger" />
 
@@ -159,4 +154,4 @@ But i've also realised we are social creatures. The trip was fun, adventurous, a
 
 <br>
 
-<p align="center"><em>Is this it..?</em></p>
+<p align="center"><span class="thoughts"><em>Is this it..?</em></span></p>

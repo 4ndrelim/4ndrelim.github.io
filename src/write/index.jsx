@@ -1,5 +1,6 @@
-import React, { useCallback, useEffect, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 
+import StyleMenus from './style-menus';
 import {
   DROPDOWN,
   findInSource,
@@ -25,6 +26,7 @@ import {
   usesPhoto,
   wrap,
 } from './text';
+import { styleAt, styleText } from './text-style';
 
 // Write mode: http://localhost:8000/write/ while `npm run develop` is running.
 // Pick a post (or start one), edit it on the left, and the real post page on the right
@@ -301,6 +303,15 @@ const Write = () => {
     requestAnimationFrame(select);
   };
 
+  // Colours the selected words, or changes their font (null: back to normal)
+  const applyStyle = (property, css) => {
+    const textarea = editorRef.current;
+    if (!textarea) return;
+    const result = styleText(textarea.value, textarea.selectionStart, textarea.selectionEnd, property, css);
+    if (result.problem) setStatus(result.problem);
+    else edit(() => result);
+  };
+
   const insert = (block, selectFrom, selectTo) =>
     edit((value, start) => insertBlock(value, start, block, selectFrom, selectTo));
 
@@ -426,6 +437,10 @@ const Write = () => {
   // ---------- Photo bar: the photo at the cursor ----------
 
   const photo = id ? photoAtCursor(body, cursor) : null;
+
+  // The colour and font at the cursor, shown on their toolbar buttons
+  const colour = useMemo(() => styleAt(body, cursor, 'color'), [body, cursor]);
+  const font = useMemo(() => styleAt(body, cursor, 'font-family'), [body, cursor]);
 
   // A caption is put into the text when you press Enter or leave the box
   const applyCaption = (event) => {
@@ -562,10 +577,11 @@ const Write = () => {
                 <button type="button" className={classes.button} title="Italic (⌘I)" onClick={() => edit((v, s, e) => wrap(v, s, e, '_'))}>
                   <i>I</i>
                 </button>
-                <button type="button" className={classes.button} title="Section heading (shows in Contents)" onClick={() => edit((v, s) => setLineStart(v, s, '## '))}>
+                <StyleMenus colour={colour} font={font} onStyle={applyStyle} />
+                <button type="button" className={classes.button} title="Section heading: ## (shows in Contents)" onClick={() => edit((v, s) => setLineStart(v, s, '## '))}>
                   Heading
                 </button>
-                <button type="button" className={classes.button} title="Smaller heading" onClick={() => edit((v, s) => setLineStart(v, s, '### '))}>
+                <button type="button" className={classes.button} title="Heading inside a section: ### (shows in Contents, indented)" onClick={() => edit((v, s) => setLineStart(v, s, '### '))}>
                   Subheading
                 </button>
                 <button type="button" className={classes.button} title="Link (⌘K)" onClick={() => edit(link)}>

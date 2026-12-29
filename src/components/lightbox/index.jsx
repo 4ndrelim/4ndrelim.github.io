@@ -36,7 +36,7 @@ const classes = {
   frame: 'relative block bg-cover bg-center',
   fill: 'absolute inset-0 h-full w-full',
   caption:
-    'text-center text-[15px] italic leading-normal text-secondary [&_a]:text-accent [&_a]:underline',
+    'text-center text-[15px] italic leading-normal text-[var(--color-caption)] [&_a]:text-accent [&_a]:underline',
   hidden: 'sr-only',
 };
 

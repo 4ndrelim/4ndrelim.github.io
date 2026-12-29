@@ -4,23 +4,6 @@ date: "2025-12-01T03:23:00.00Z"
 description: ''
 ---
 
-<style>
-.info {
-    color: #008080; /* teal */
-}
-.steve {
-    color: #6B7280;
-    font-family: "Helvetica Neue";
-}
-.steve blockquote {
-    border-left: 4px solid #9CA3AF;
-    padding-left: 1em;
-    margin-left: 0;
-    color: #6B7280;
-    background: none;
-}
-</style>
-
 Life works in mysterious ways. It seems to know how to tailor its challenges, delivered at precisely the wrong time, to precisely the right people. **Enough to shake us. Rarely enough to break us.**
 
 Lately, many of my friends have been dealing with their own quiet crises. One is navigating the jilted loss of a love. Another is locked in a bitter standoff with his father, who has threatened to withdraw all support. One lost a month-long, painstakingly prepared bundle of gifts for his beloved studying abroad to a thief. Another was hurt, wrongly and unjustifiably, by a careless friend of mine, who somehow still found it in him to fervently pursue yet another girl quite immediately after, who also happened to be a close friend.
@@ -57,7 +40,7 @@ Talk about being blessed. <br>
 
 ## The Symptoms
 The symptoms unfolded quietly over the week. It began with my legs looking slightly swollen. I thought little of it, figuring it was just due to running hard the previous day (see above dropdown).
-_Dead wrong._
+<span class="thoughts">_Dead wrong._</span>
 
 I lost my appetite on Monday. Food poisoning, maybe, except there wasn't the diarrhoea I was expecting, just one minor episode. I found myself sticking to soup and porridge.
 
@@ -91,7 +74,7 @@ After some persuasion from the same friend, I finally went to A&E. Initial asses
   <photo src="chonky.jpg" caption="After hospitalised when it persisted" alt="Swelling feet 2" />
 </photos>
 
-The doctor finally came around to see me. It was interesting to watch a calm expression slowly give way to confusion and urgency. She shook her head and murmured that the symptoms didn't add up. What followed was a rectal exam, an impromptu blood test, a urine test, and thirty minutes later, I was effectively under hospital arrest. They refused to let me leave and warded me immediately. <br>_Seems serious._
+The doctor finally came around to see me. It was interesting to watch a calm expression slowly give way to confusion and urgency. She shook her head and murmured that the symptoms didn't add up. What followed was a rectal exam, an impromptu blood test, a urine test, and thirty minutes later, I was effectively under hospital arrest. They refused to let me leave and warded me immediately. <br><span class="thoughts">_Seems serious._</span>
 
 The junior doctor had no idea what was going on but the blood results showed severe abnormalities. That's when the senior doctors stepped in. But they were equally unsure. So began the race against time. 
 
@@ -149,7 +132,7 @@ The three long nights that followed left me pensive. Stripped of distraction, **
 
 What followed were weeks of hospitalisation, and likely months of recovery. The doctors eventually concluded its nephrotic syndrome, an umbrella diagnosis, but suspected that my immune system had turned on my kidneys. _Strange._
 
-The proposed fix was simple, but damaging. Suppress the immune system with high doses of steroids (not the muscle-building kind..) enough to break the body, though if prolonged, erodes the mind. **Unfortunate**. _I've always valued the sanctity of the mind._
+The proposed fix was simple, but damaging. Suppress the immune system with high doses of steroids (not the muscle-building kind..) enough to break the body, though if prolonged, erodes the mind. **Unfortunate**. <span class="thoughts">_I've always valued the sanctity of the mind._</span>
 
 <photo src="night_pic.jpg" caption="A picture a nurse took of me, but i don't recall when and why" alt="Me in the hospital bed" />
 
@@ -158,7 +141,7 @@ I like to think it's my straightforward nature, and maybe a genuine effort to co
 
 I enjoy their company. They brought me food, sat around for chats, and played games with me. My paranoid friend even tutored me on Mathematical Logic. Small things, but they mattered.
 
-But I could feel it. **The fatigue, the weariness, the moments of daze, and the the flesh weakening**. Still, days passed better with people coming by and I felt more optimistic for a quick recovery. Maybe I could still make it for my month-long Japan backpacking trip. Maybe even the Standard Chartered Marathon in early December.<br>_Stupidly optimistic._
+But I could feel it. **The fatigue, the weariness, the moments of daze, and the the flesh weakening**. Still, days passed better with people coming by and I felt more optimistic for a quick recovery. Maybe I could still make it for my month-long Japan backpacking trip. Maybe even the Standard Chartered Marathon in early December.<br><span class="thoughts">_Stupidly optimistic._</span>
 
 <details>
     <summary>An Attempt at Getting Mala..</summary>
@@ -218,7 +201,7 @@ So here I am, had enough blood drawn to start a small bank and a vault of medica
 
 <br>
 
-<div class="steve">
+<div class="quote">
 <blockquote>
 I grow little of the food I eat, and of the little I do grow<br>
 I did not breed or perfect the seeds.<br>
@@ -272,7 +255,7 @@ Clarity has been a sharpened knife lately. I've traded some boisterous energy fo
 <details>
     <summary>The doctors may say its idiopathic..</summary>
     <span style="font-size:13px;" class="info">
-        But deep in my heart of hearts.. I know this is the cause: <em>Damned risotto..</em><br>
+        But deep in my heart of hearts.. I know this is the cause: <span class="thoughts"><em>Damned risotto..</em></span><br>
         <photo src="damned_risotto.jpg" alt="Damned risotto" />
     </span>
 </details>

@@ -4,13 +4,7 @@ date: "2024-01-09T03:23:00.00Z"
 description: 'The seeds are beginning to sprout'
 ---
 
-<style>
-.info {
-    color: #008080; /* teal */
-}
-</style>
-
-<b><em>"We cannot lower the mountains, therefore, we must elevate ourselves."</em></b>
+<em><span style="color: var(--color-quote)">"We cannot lower the mountains, therefore, we must elevate ourselves."</span></em>
 
 # Himalayas, Nepal
 The 5-day extraordinary Krabi trip left me with a heavy heart. But there wasn't any time to ruminate over parts of life just yet. We have undergone roughly 4 months of grueling training. Now, it's time to scale the Himalayas, time to witness its ethereal beauty. The energy within the team was vibrantly infectious. And why wouldn't it be?
@@ -24,12 +18,12 @@ Views were stunning. I'll let the pictures speak.
 <photo src="trudge.jpg" alt="Trudging up" />
 
 ## The Hike Begins
-We begun the track from Syabrubesi, a small village at an altitude of 2,380m above sea level. It serves as the starting point to Langtang Valley. It was a long, narrow, bumpy, **really bumpy** ride from Kathmandu. Occassionally i'll open my eyes, look out to the window, and see how teasingly close we are to the edge of some spiraling road, down to a nausealy tempting valley.
+We begun the track from Syabrubesi, a small village at an altitude of 2,380m above sea level. It serves as the starting point to Langtang Valley. It was a long, narrow, bumpy, **really bumpy-ass** ride from Kathmandu. Occasionally i'll open my eyes, look out to the window, and see how teasingly close we are to the edge of some spiraling road, down to a nauseatingly tempting valley.
 
 <details>
     <summary>Nepalese Car Horns Are Strangely Musical</summary>
     <span style="font-size:13px;" class="info">
-      I noticed the car horns had an interesting rhythm to them. Not the typical jarring blasts you hear in Singapore, nor, honestly, in most parts of the world. There's a reason for this. The roads are narrow, under-developed, and often exposed to sheer cliffs, with mirror aids almost non-existent. So what happens when you approach a bend or blind spot? Drivers use their horns to announce their presence. It’s a form of echolocation. And over time, I suppose the manufacturers decided that if everyone was going to be honking half the day, the horns might as well sound a little more melodic.
+      I noticed the car horns had an interesting rhythm to them. Not the typical jarring blasts you hear in Singapore, nor, honestly, in most parts of the world. There's a reason for this. The roads are narrow, under-developed, and often exposed to sheer cliffs, with mirror aids almost non-existent. So what happens when you approach a bend or blind spot? Drivers use their horns to announce their presence. It’s a form of echolocation. And over time, I suppose the manufacturers decided that if everyone was going to be honking most of the drive, the horns might as well sound a little more melodic.
     </span>
 </details>
 <br>
@@ -41,11 +35,11 @@ We celebrated our arrival at Syabrubesi after a long 10-hour bus ride with Bak K
     <span style="font-size:13px;" class="info">
       We brought a total of 4 kg of Bak Kwa to share, and man did it prove to be a lifesaver later on at high altitude. Heated Bak Kwa in the damning cold was simply bliss. Our Nepalese friends enjoyed it just as much. And for that, we have Davian — arguably the most resourceful of our bunch — to thank. But he went through great peril to acquire it.
       <br><br>
-      The stash was split into 0.5 kg of packaged Bak Kwa and another 2.5 kg of fresh slices from a famous Malaysian chain. Davian is well known for two things: his bike and his willingness to cross the border into JB for side-hustles and food adventures. Right before the trip, he embarked on a covert mission to bring back as much Bak Kwa as humanly possible. The only issue, of course, was that pork imports into Malaysia are technically illegal. But that didn’t deter him from attempting to smuggle 3 kg of fresh meat across the causeway.
+      The stash was split into 0.5 kg of packaged Bak Kwa and another 2.5 kg of fresh slices from a famous Malaysian chain. Davian is well known for two things: his bike and his willingness to cross the border into JB for side-hustles and food adventures. Right before the trip, he embarked on a covert mission to bring back as much Bak Kwa as humanly possible. The only issue, of course, was that pork imports from Malaysia are illegal. But that didn’t deter him from attempting to smuggle 3 kg of fresh meat across the causeway.
       <br><br>
       <b>That fateful day, he got caught.</b>
       <br><br>
-      Funnily enough, the immigration officer checked only the front boot, where a measly 500g sat, and completely missed the remaining 2.5 kg hidden at the back. Davian has often insisted he is terrible at maintaining a poker face, and in his panic, he accidentally offered a Muslim officer pork. Fortunately, the officer found his panic hilarious, had a good laugh, and let him go.
+      Funnily enough, the immigration officer checked only the front boot, where a measly 500g sat, and completely missed the remaining 2.5 kg hidden at the back. Davian has often insisted he is terrible at maintaining a poker face, and in his panic, he accidentally offered the Muslim officer pork. Fortunately, the officer found his panic hilarious, had a good laugh, and let him go without checking the boot.
       <br><br>
       And that is how close we were to losing our lovely haul of meat — hundreds of dollars’ worth.
     </span>
@@ -79,7 +73,7 @@ Later, someone mentioned an old Nepalese bride-kidnapping tradition where the gr
 
 <photo src="local.jpg" alt="Meeting a local" />
 
-Took some cool shots along the way too. This is Alina, our exchanger from Germany. She looks and is every bit the mountaineer.
+Took some cool shots along the way too. This is Alina, our exchanger from Germany. She looks and is every bit a Mountaineer.
 
 <photo src="alina.jpg" alt="Alina" />
 
@@ -117,7 +111,7 @@ There wasn’t much entertainment besides the snow, so we made full use of it. R
 </photos>
 
 ## Harsh Cold
-Soon, it was time to head to the Advance Base Camp (ABC). And mother nature decided to hurl some blizzards our way. It got cold. And dark.
+Soon, it was time to head to the Advance Base Camp. And mother nature decided to hurl some blizzards our way. It got cold. And dark.
 
 <photo src="cold.jpg" alt="Feeling cold" />
 
@@ -125,7 +119,7 @@ Then colder, and darker.
 
 <photo src="colder.jpg" alt="Feeling cold" />
 
-We had no time to rest upon reaching ABC. We were racing against the storm. The snow was far too thick to pitch tents, so we took out our pickaxes and began mining away the rocks and ice at 5,000m above sea level.
+We had no time to rest upon reaching the higher base camp. We were racing against the storm. The snow was far too thick to pitch tents, so we took out our pickaxes and began mining away the rocks and ice at 5,000m above sea level.
 
 Below is a perfect depiction of most of us after setting up just the first tent.
 
@@ -177,7 +171,7 @@ I should take this opportunity to briefly introduce my fellow mountaineers. Thes
 1. Aidan — A proficient climber and a fellow anime fan. We share some J-pop tastes, though overall I hope we could've been closer. It’s unfortunate he had to leave for the States so soon.<br><br>
 2. Alina — She loves the mountains and now regularly visits the Alps since returning to Switzerland for studies. We still text occasionally, and I always enjoy the stories and pictures she shares. If I ever visit the Alps, which I plan to, I’d love to have her as my guide.<br><br>
 3. Calvin — The “kid” of our bunch; our resident optimist. His alter-ego “Kevin” appears every night after 8:30pm sharp. By day he chats with anyone and everyone, by night the chatter turns into endearing babbling that leaves us confused half the time.<br><br>
-4. Davian — The gadgets guy. The resourceful one. The chill dude. He is known by many things. I always enjoy conversations with him. We talked about his side-hustles, experiments, gadgets geek talk, and how his ideal holiday involves lounging on a beach in a summer shirt.. which makes him question why on earth he’s shivering high up in the mountains with us.<br><br>
+4. Davian — The gadgets guy. The resourceful one. The chill dude. He is known by many things. I always enjoy conversations with him. We talked about his side-hustles, experiments, gadgets geek talk, and how his ideal holiday involves lounging on a beach in a summer shirt.. which makes him question why on earth he’s high up in the mountains shivering with us.<br><br>
 5. Evie — She is perhaps the one i'm closest with in our Summer team. Not romantically, but we’ve been through a fair bit together. We somehow keep ending up in each other’s company. Probably because we live nearby. Along with Wen Wu (who also lives nearby), the three of us are forming an endearing friendship, despite our many differences, built on honesty and the willingness to call each other's bullshit in delulu times.<br><br>
 6. Jing Xuan — Quiet and reserved, but always thoughtful and observant. She notices things most people miss, and I value her insights deeply. She has empathy and cares for others in the same gentle way Kenn and Sarah do, but in her own quieter fashion. I’ve learned she hides many things; I hope she’ll one day feel comfortable opening up and leaning on us too.<br><br>
 7. Kenn — My fellow buffet devourer. A glutton at heart but such enjoyable company. He'll bring you to the best food places and and make sure everyone is taken care of. Despite his cheerful nature, he’s surprisingly reflective and some of our conversations ended up unexpectedly pensive.<br><br>
@@ -228,7 +222,7 @@ All chaotic, all wholesome.
 
 <photo src="guides_dancing.jpg" alt="Guides and helpers dancing." />
 
-I also made friends with a Nepali gem collector and had a great time bantering with him. <br> _I think_ I avoided being overcharged, but Aidan who paid $25SGD for a rock definitely did not.
+I also made friends with a Nepali gem collector and had a great time bantering with him. <br> _I think_ I avoided being overcharged, but Aidan who paid $25SGD for a rock most definitely did not.
 
 <photo src="gem_trader.jpg" alt="Gem trader who tried to overcharge us for rocks." />
 
@@ -236,10 +230,11 @@ The trip ended with a farewell dinner at a nice restaurant. Well, as nice as any
 
 <photo src="dinner.jpg" alt="Farewell dinner." />
 
-Here's my haul for the trip. And a warning.
+Here's my haul for the trip.
 
 <photo src="haul.jpg" alt="Nepal Haul." />
 
+ And a warning.
 <details>
     <summary>My Toes</summary>
     <photo src="nails.jpg" alt="Chipped-off toe nails" />
@@ -254,15 +249,15 @@ Somehow managed to smuggle back a Yak's horn, which has since become NUS Mountai
 # Thoughts
 The trip wasn’t without tense moments. A month in close proximity with anyone, much less a group, is enough to ruffle feathers. 
 
-There were factors beyond our control too. The day before reaching ABC, our guides warned us that the snow might be too thick to safely summit. They suggested turning back or attempting a different peak. Some of us were showing signs of weariness. Still, we held a vote. The tie-breaker fell to me.
+There were factors beyond our control too. The day before reaching the higher base camp, our guides warned us that the snow might be too thick to safely summit. They suggested turning back or attempting a different peak. Some of us were showing signs of weariness. Still, we held a vote. The tie-breaker fell to me.
 
 We forged ahead, which explains why we ended up mining snow at 5,300m, but it was the first time I saw the disparity and fractures in our mountaineering spirit.
 
 At night, in the quiet, I found myself wrestling with things i had shoved aside for months. **What did I want in life? What was I optimizing for?** Some mornings, staring at the peaks beyond — Shishapangma, Everest, Lhotse — I wondered if a nomadic life of adventure was what I wanted. But by evening, I was anxious about losing all I had built in the virtual world: skills, routine, momentum.
 
-**I worried about trivialities.** I worried about not solving LeetCode problems. Not passing interviews. Not learning fast enough. Falling behind my nerdy friends. I wanted too many things, and we know those who chase 2 rabbits often end up with neither.
+**I worried about trivialities.** I worried about not solving LeetCode problems. Not passing interviews. Not learning fast enough. Falling behind my friends. I wanted too many things, and we know those who chase 2 rabbits often end up with neither.
 
-The thought of not letting go of work brought back other memories. I had been a wreck who stubbornly clung onto an old flame. **I met the most amazing girl yet I did not hold her tightly enough** in my pursuit of studies and work. Soon, I found myself partially obsessed with self-inflicted punishment as atonement and intentionally maintained my distance with any romantic prospects.
+The thought of not letting go of work brought back other memories. I had been a wreck who stubbornly clung onto an old flame. **I met the most amazing girl yet I did not hold her tightly enough** in my pursuit of personal ambition. Soon, I found myself partially obsessed with self-inflicted punishment as atonement and intentionally maintained my distance with any romantic prospects.
 
 Maybe I needed to change, maybe mountaineering could shine the path forward.
 

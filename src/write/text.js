@@ -117,7 +117,8 @@ export const photoBlock = (names) => {
   return { block, caption: block.indexOf('caption=""') + 'caption="'.length };
 };
 
-export const DROPDOWN = '<details>\n<summary>Title</summary>\n\nWrite what\'s hidden here.\n\n</details>';
+// class="info" makes the text teal, like in the other dropdowns (src/css/index.css)
+export const DROPDOWN = '<details>\n<summary>Title</summary>\n<div class="info">\n\nWrite what\'s hidden here.\n\n</div>\n</details>';
 
 // ---------- Photos: the Photo bar (the <photo> at the cursor, and changes to it) ----------
 // Attribute values can contain ">" (e.g. a <br> in a caption), so tags are read attribute by

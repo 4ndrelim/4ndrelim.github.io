@@ -4,48 +4,7 @@ date: "2025-12-17T03:23:00.00Z"
 description: "What's The Point of It All?"
 ---
 
-<style>
-.philo {
-  color: #00897B; /* deep teal */
-  font-family: "Georgia", "Times New Roman", serif;
-  background: #e0f7fa;
-  border-radius: 6px;
-  padding: 1em 1.5em;
-  margin: 1.5em 0;
-  box-shadow: 0 2px 8px rgba(0,137,123,0.07);
-}
-.philo blockquote {
-  border-left: 4px solid #00897B;
-  padding-left: 1em;
-  margin-left: 0;
-  background: none;
-  font-size: 1.13em;
-  font-style: italic;
-  line-height: 1.6;
-}
-.note-block {
-  color: #616161;
-  font-family: "Helvetica Neue", Arial, sans-serif;
-  background: #f5f5f5;
-  border-left: 4px solid #90caf9;
-  padding: 1em;
-  margin: 1.5em 0;
-  font-size: 0.98em;
-  font-style: normal;
-}
-.existential {
-  color: #C62828; /* deep red for urgency */
-  font-family: "Georgia", "Times New Roman", serif;
-  font-size: 1.15em;
-  background: #fff8f6;
-  border-left: 4px solid #C62828;
-  padding-left: 1em;
-  margin: 1.5em 0;
-  font-style: italic;
-}
-</style>
-
-<div class="philo">
+<div class="big-quote">
 <blockquote>
 "To live with the absurd is to accept that life has no ultimate meaning — <br>
 and still live <b>fully</b>, love <b>fiercely</b>, act <b>ethically</b>, and create <b>passionately</b>."
@@ -53,7 +12,7 @@ and still live <b>fully</b>, love <b>fiercely</b>, act <b>ethically</b>, and cre
 </div>
 
 
-<div class="note-block">
+<div class="side-note">
   <blockquote>
     Note: This piece is provisional. It reflects raw thoughts from ym reading awhile back, and fragments from a podcast I listened to while recovering from the hospital bed. There are some ideas I intend to revisit after re-reading <em>The Myth of Sisyphus</em> and discussing it with a friend: Matthias Simone Canenella (or Matthew Simon Tan Castaneda).
   </blockquote>
@@ -88,7 +47,7 @@ And it is in this disparity, **between our hunger for meaning and the world's in
 
 <br>
 
-<div class="existential">
+<div class="question">
   <blockquote>So then, what's the point of it all?</blockquote>
 </div>
 

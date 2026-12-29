@@ -3,21 +3,14 @@ title: Monthly Diaries Didn't Last.. Oops
 date: "2023-12-08T03:23:00.00Z"
 description: 'Heck, some nights were tougher than others'
 ---
-
-<style>
-.thoughts {
-    color: #4682B4; /* SteelBlue */
-}
-</style>
-
 ## I'm back
-Vanished for a little while, but i'm glad Y3S1 is wrapping up. A much-needed winter break is ahead, though it's packed with activities. I'm returning to the army for a week, then off to Batu caves with a new bunch. But the highlight of the holidays is a month-long long adventure in the Nordic lands (mostly Norway). Prep's going to be tight.
+Vanished for a little while, but i'm glad Y3S1 is wrapping up. A much-needed winter break is ahead, though it's packed with activities. I'm returning to the army for a week, then off to Batu caves with a new bunch. But the highlight of the holidays is a month-long long adventure in the Nordic lands (Norway). Prep's going to be tight.
 
 ## Growth Spurt
 ### 2022: A Year of Expansion
 2022 was a tough year, I ventured into new territories and hopped from one place to another. Some relationships faded, regrettable, but new ones were forged too. Though it wasn't until a few months had gone by and high up in the Himalayas for me to lament the absence of old flames.
 
-But the path of learning has been incredible. I've gained so much knowledge and skills, and it feels like i'm accelerating and gaining more momentum with each passing day.
+But the path of learning has been incredible. I've learnt so much – both in school and life skills, and it feels like i'm accelerating and gaining more momentum with each passing day.
 
 ### 2023: Intense and Defining but a Ridiculous Timetable
 In many ways, 2023 was even tougher, but brought alongside more defining moments. 
@@ -30,9 +23,11 @@ Balancing academic load with teaching duties.
 
 Getting experience with research projects. 
 
-Diving into higher-level exciting ML modules - a sobering yet reassuring realization that I'm just skimming the surface of an immense field. 
+Diving into higher-level exciting ML modules – a sobering yet reassuring realization that I'm just skimming the surface of an immense field. 
 
-And then, the long nights of LeetCode and job preparation. Man, it felt like I absorbed more in the past 2-3 years of exponential progress than in the previous 20 years, a trajectory i'm eager to continue (at least, still keen on plunging head-first into treacherous waters).
+And then, the long nights of LeetCode and job preparation. 
+
+Man, it felt like I absorbed more in the past 2-3 years of exponential progress than in the previous 20 years, a trajectory i'm eager to continue (still keen on plunging head-first into treacherous waters. <span style="color: var(--color-thoughts)">_Very romanticist.._</span>).
 
 <photo src="training.jpg" alt="training" />
 
@@ -40,7 +35,7 @@ And then, the long nights of LeetCode and job preparation. Man, it felt like I a
 _Most days were fun but some nights were tougher than others_. 
 
 ### The Grind
-The later half of the year saw me doubling down on my efforts in the internship hunt. I would retreat to my comfy quarters, play some lo-fi or city pop and grind leetcode questions. There is something strangely soothing with tackling these problem-solving questions. I suppose its because they are closed questions, an unequivocal answer exists, and this brought a peculiar comfort amidst the chaos.
+The later half of the year saw me doubling down on my efforts in the internship hunt. I would retreat to my comfy quarters, play some lo-fi or city pop and grind coding questions. There is something strangely soothing with tackling these problem-solving questions. I suppose its because they are closed questions, an unequivocal answer exists, and this brought a peculiar comfort amidst the chaos.
 
 Competition has become so much more intense. It isn't just sufficient to be all-round technically competent, now there's a whole emphasis on behavioural fit, diversity inclusion imbued into the many rounds of interview. Securing a spot among hundreds of applicants for just a few measly positions was daunting. <br/>
 <span class="thoughts">
@@ -68,7 +63,7 @@ Turns out, I was wrong, dead-ass wrong. Dozens more applications and a couple mo
 
 I decided to expand my search globally. Since i'm facing troubles finding a local internship, might as well gun for overseas ones and take the opportunity to travel abroad. The thought excited me, travelling while working. 
 
-<p><em>Finally, spreading my wings eh, heh</em>.</p>
+<p><em><span style="color: #83603F">Finally, spreading my wings eh, heh</span></em>.</p>
 
 So I began blasting out applications indiscriminately to anywhere and everywhere. I knew obtaining a work visa might be problematic but securing overseas internship isn't unheard of and so I figured, surely it would eventually work out right? Just focus on the technicals and the path will reveal itself. <br/>
 <span class="thoughts">
@@ -92,7 +87,7 @@ Then the writings got even stranger.
   <i>How distressing.</i><p></p>
 </span>
 
-Fortunately, things got better and I gradually started to assimilate the content and derived great pleasure from understanding. _ML rocks!_ 
+Fortunately, things got better and I gradually started to assimilate the content and derived great pleasure from understanding. _<span style="color: var(--color-thoughts)">ML rocks!</span>_ 
 
 I soon found myself spending an excessive amount of time on my ML mods and less on other mods which on hindsight, probably isn't the academically-wisest choice for pulling GPA up. That said, I picked up more than the average student (will be finishing up the blog on LLMs!) and my grades for these modules were stellar. The others, well, they aren't bad, but probably could've done better.
 
@@ -130,11 +125,11 @@ I've also had the opportunity to speak with several established mountaineers. An
 ## Old Habits Die Hard
 So I started the semester all ra-ra and ambitious. Found myself in a slump a couple of times along the way and questioning why the heck am I doing this to myself. Do I really need to pile on such a heavy academic load? Probably not, with the modules I have taken, I can opt for a pretty easy route with minimal load till Y4S2. And this would leave me more room in other ventures. <br/>**Yet, the persistent thought that there's always more to learn lingers.** 
 
-This thirst for more knowledge isn't too surprising. After all, ML is a huge field encompassing various complex sub-disciplines. There's the mathematics and algorithms aspect. Then, there's the whole bulk with OS and parallelism to optimize training time. A good ML engineer would also need to have strong mastery over databases and managing data pipelines. And if we discuss real-time training and scaling resources, it's difficult not to mention cloud computing. All these are deep, deep rabbit-holes. 
+This thirst for more knowledge isn't too surprising. After all, ML is a huge field encompassing various complex sub-disciplines. There's the mathematics and algorithms aspect. Then, there's the whole bulk with OS and parallelism to optimize training time. A good ML engineer would also need to handle data well and manage pipelines. And if we discuss real-time training and scaling resources, it's difficult not to mention cloud computing. All these are deep, deep rabbit-holes. 
 
-<p align="center"><em>The man who chases two rabbits catches neither.</em></p>
+<p align="center"><em><span style="color: #83603F">The man who chases two rabbits catches neither.</span></em></p>
 
-But I acknowledge I should not be biting off more than I can chew. I do feel burnt-out at times and I doubt that's any good health-wise nor conducive to learning. Knowledge retention is one other issue I am currently grappling with - somehow i'm forgetting quicker than I would like and concepts get mumbled-jumbled up in my head if I leave them alone for too long. An intentional effort to recap needs to be present and I suppose this calls for a break from another ridiculous semester. <br/>
+But I acknowledge I should not be biting off more than I can chew. I do feel burnt-out at times and I doubt that's any good health-wise nor conducive to learning. Knowledge retention is one other issue I am currently grappling with – i find myself forgetting quicker than I would like and concepts get mumbled-jumbled up in my head if I leave them alone for too long. An intentional effort to recap needs to be present and I suppose this calls for a break from another ridiculous semester. <br/>
 <span class="thoughts">
   <i>Or not lol.</i>
 </span>

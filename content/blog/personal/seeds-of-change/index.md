@@ -4,12 +4,6 @@ date: "2024-01-07T03:23:00.00Z"
 description: 'Toska: An Unexpected Yearning'
 ---
 
-<style>
-.info {
-    color: #008080; /* teal */
-}
-</style>
-
 I'm travelling around Norway and currently on board sailing the arctic sea. This journey has been nothing short of marvelous — food, people, sights, all in equal measure. But these experiences deserve their own detailed recounting another time. Today's piece is about a memorable trip that left me yearning for more, the catalyst for many adventures in the Nordic regions and beyond.
 
 # Krabi, Thailand
@@ -23,8 +17,8 @@ The only hitch I anticipated was the tight schedule; I would be heading to Krabi
 ## Wonderful Food
 
 <div>
-<div style="color:plum">
-  <em>"Eh Andre, damn.. it looks good. Should I just have some Green Curry Crab? It's not a vegan dish though.."</em>
+<div class="conversation">
+  <em>"Eh Andre, damn.. it looks good. Should I just have some of the Green Curry Crab? It's not a vegan dish though.."</em>
   <br/>
   <em>"Eh Andre.."</em>
   <br/>
@@ -33,14 +27,14 @@ The only hitch I anticipated was the tight schedule; I would be heading to Krabi
   <em>"Actually, I realised, crabs aren't technically meat. They are kinda like insects of the sea y'know."</em>
   <br/>
 </div>
-  - Wang Rizhao
+  - Wang Rizhao (who turned vegan recently)
 </div>
 
 <br/>
 
 Food there was amazing and fairly affordable. Dishes like fried rice, Tom Yum were a constant presence at every dinner's table. But my god, it was the Thai-fried omelettes that never fail to impress. That perfect blend of crispiness and tenderness was irresistible, and indeed, I ordered one after another. My love for eggs became a well-known fact among the restuarant staff at every meal.
 
-I also recalled an interesting encounter with the waiters on one of the nights. We had travelled a long way and finally reached [Ruen Mai restaurant](https://www.tripadvisor.com.sg/Restaurant_Review-g297927-d7297906-Reviews-Ruenmai_Krabi-Krabi_Town_Krabi_Province.html) (Strongly recommended if you're nearby!). Famished, we quickly ordered a myriad of dishes and it wasn't long before the table big enough for perhaps 8-9 but sitting the 5 of us, were fully filled. We overheard the staff giggling and one sheepishly questioned if we could finish.
+I recalled an interesting encounter with the waiters on one of the nights. We had travelled a long way and finally reached [Ruen Mai restaurant](https://www.tripadvisor.com.sg/Restaurant_Review-g297927-d7297906-Reviews-Ruenmai_Krabi-Krabi_Town_Krabi_Province.html) (Strongly recommended if you're nearby!). Famished, we quickly ordered a myriad of dishes and it wasn't long before the table big enough for perhaps 8-9 but sitting the 5 of us, were fully filled. We overheard the staff giggling and one sheepishly questioned if we could finish.
 
 <photo src="amazing_vegetables.jpg" alt="Amazing Vegetables" size="small" />
 
@@ -48,7 +42,7 @@ I also recalled an interesting encounter with the waiters on one of the nights. 
 
 Imagine the shock on their faces the second time they had to return with the menu 🙃
 
-Not many pictures of food, so here's one at a restaurant. Dinner on most nights was by the sea side.
+Not many pictures of food, so here's one at a restaurant. Dinner on most nights were by the sea side.
 
 <photo src="dinner_by_the_sea.jpg" alt="restaurant" />
 
@@ -57,13 +51,13 @@ This journey was more than just about the thrills of diving and the delight of T
 
 <photo src="krabi_friends.jpg" alt="friends" />
 
-Then there's Rizhao, who went from being an ordinary acquaintance, to a close friend I occasionally seek advice from. He's 1 year my senior, studying Computer Science as well, but with a world of experience. You can find him [here]() (**EDIT:** It's no longer up.. Read on to find out why!) where he detailed his very interesting life encounters. 
+Then there's Rizhao, who went from being an ordinary acquaintance, to a close friend I occasionally seek advice from. He's 1 year my senior, studying Computer Science as well, but with a world of experience. You can find him [here](https://therizhao.com/) where he details his very interesting life encounters. 
 
 We've had long, drawn-out conversations, particularly the night when Ko Lanta faced an island-wide power outage. He told me all sorts of stories, some he's shared online, and others you'd think he'd keep to himself, especially not with someone whom he'd only just met. I really valued the trust he showed in me, and listened attentively to all he had to share. 
 
 ## A Look Into the Life of a Fascinating Youth
-### The Trailblazer
-Young Rizhao in highschool showed signs of being a _trailblazer_, with a knack for innovation. And that meant he often found himself at odds with the school authorities.
+### The Entrepreneur
+Young Rizhao in highschool already showed signs of being an _entrepreneur_, with a knack for innovation. And that meant he often found himself at odds with the school authorities.
 
 <details>
     <summary>Mama Shop</summary>
@@ -76,17 +70,16 @@ He launched his own mama shop, cleverly sourcing snacks in bulk from Malaysia at
 
 Bored, he wandered the school grounds and found an abandoned shed in a deserted corner. Over the next few weeks, he transformed it into a gaming room, outfitting it with a TV, PlayStations, and anything else he could obtain. It quickly got popular and just as quickly, got himself busted again. He didn't seem to care much though (he claims); it seemed the thrill of building the shed was enough for him.
 
-A romantic at heart, Rizhao would write poems and pursue love with fervor. It was delightfully medieval, though his efforts met with little success. He even tried to launch a company at the tender age of 16.
+A romantic at heart, Rizhao would write poems and pursue love fervently. It was delightfully old-school, though his efforts met with little success.
 
-Truly an eccentric individual determined to live vibrantly.
+He even tried to launch a company at the tender age of 16. Truly an eccentric individual determined to live vibrantly.
 
 ### The Rebel In Army
 Next came the _rebel_ in the army.
 
 Never one to tread the conventional route, it was not surprising he would land himself into trouble in a place where regimentation and discipline takes precedence. Some of his stunts were.. pretty out there (nearly landing him in military prison 😮). He didn't commit any heinous crimes of course; it's just that he does not conform to authority well. 
 
-I suppose most of his penalties stemmed from standing up for what he believed was right. He is an idealist; and a highly capable one. <br/>
-And they can be quite stubborn after all.
+I suppose most of his penalties stemmed from standing up for what he believed was right. He is an idealist, and a highly capable one. And they can be quite stubborn after all.
 
 <details>
     <summary>China</summary>
@@ -95,7 +88,7 @@ And they can be quite stubborn after all.
     </span>
 </details>
 
-In one particular incident, with escape from the army never far from his mind, his series of 'experiments', as he dubbed them, unexpectedly landed him in Beijing. He brought nothing, except whatever little cash he had on him and his phone. But thought to himself that he would never return to Singapore. He wanted to start anew elsewhere. 
+In one particular incident, with escape from the army never far from his mind, his series of 'experiments', as he dubbed them, unexpectedly landed him in Beijing. This effectively constitutes desertation, a rather serious offence in the Army. He brought nothing, except whatever little cash he had on him and his phone. But thought to himself that he would never return to Singapore. He wanted to start anew elsewhere. 
 
 With tears in his eyes, he informed his parents. His concerned father flew over immediately. He hugged his son and told him it's fine if he wishes to leave permanently. That was much needed solace for Rizhao, and he broke into tears. His father intended to return the next day, and left some cash with Rizhao the night before. But when dawn broke, he managed to goad his son onto the flight back to Singapore. <br/>
 It seems he understands how to deal with his troubled son well.
@@ -121,10 +114,10 @@ His early days of university were a time of intense grind. It was during the pea
 ### Live, Love, Tears
 Soon, he went for exchange abroad in Europe. He said it felt liberating, and for the first time in a while, he was excited about the future. And this was partly because of a girl. They were part of the same group on exchange. 
 
-They were close. Really close. He was head over heels for her. And she spent most of her waking hours with him. With less than two months left, he mustered the courage to pour his heart out. He handcrafted a variety of gifts - poems, cards, picture montages, and even flowers. <br/>
+They were close. Really close. He was head over heels for her. And she spent most of her waking hours with him. With less than two months left, he mustered the courage to pour his heart out. He handcrafted a variety of gifts – poems, cards, picture montages, and even flowers. <br/>
 Yet, when the big day came, his feelings were unreciprocated. 
 
-He underwent a whirlpool of emotions. Felt lost yet again. And on the spur of the moment, he mailed most of his baggage back to Singapore, bought a flight ticket, and forsaked whatever travel arrangements he had with the others in the last month.
+He underwent a whirlpool of emotions. Felt lost yet again. And on the spur of the moment, he mailed most of his baggage back to Singapore, bought a flight ticket, and forsook whatever travel arrangements he had with the others in the last month.
 
 Having only the equivalent of 80SGD in his pocket, he wandered the heartlands of Europe, by foot and train, and occasionally working for accommodation — all while nursing a shattered heart.
 
@@ -132,7 +125,7 @@ Having only the equivalent of 80SGD in his pocket, he wandered the heartlands of
 <summary>How Was The Money Spent?</summary>
     <span style="font-size:13px;" class="info">
         Travelling and living like a nomad. Still, that's barely enough.<br/>
-        Nearly half of which he blew on deep water solo (pretty much climbing up then jumping into the sea). But it was during or nearing winter and the water was too cold. So he bailed. lol. <br/> <br/>
+        Nearly half of which he blew on deep water solo (an activity where you climb up then jump into the sea). But it was during or nearing winter and the water was too cold. So he bailed. lol. <br/> <br/>
         So, how did he travel far and wide across Europe? I don't know too :P <br/>
         But here's a fun fact: Some trains don't check for a boarding pass until you're on it and the train has set off. They'll kick you out at the next station of course. <br/>
         But who's stopping you from boarding the next one? Now, i'm not saying he did it, just some trivia.
@@ -151,17 +144,17 @@ Having only the equivalent of 80SGD in his pocket, he wandered the heartlands of
 
 <br/>
 
-<div style="color:grey">
-  <b><em>What a broken man. But what a lad.</em></b>
+<div class="thoughts">
+  <em>What a broken man. But what a lad.</em>
 </div>
 <br/>
 
 ### At Peace, At Last
 Fortunately, his story ends well. After returning from exchange, he landed himself at a reputable firm, committed further to climbing, eventually met a lovely girl — who has since become his fiancée, became a vegan (??), continued travelling around, and most importantly, he seems at peace now.
 
-Oh, I suppose one thing that didn't fare well was his GPA. Exchange abroad gave him a new perspective on life, and he felt school just wasn't worth his time. So, he took on a full-time internship while juggling other commitments on top of school. His GPA plummeted from well within First-Class to the depths of oblivion.. but who cares? He landed his [dream job](https://stripe.com/en-sg/billing?gad_campaignid=22254888863&gad_source=1&gbraid=0AAAAADKNRO52MVwVTNPDyG-s6ZqT1eDES&gclid=Cj0KCQjw3aLHBhDTARIsAIRij58Sbx9rb3Sl7Nj0_7JoZvppKWKfVcHSFrvN1BXrWoWAk5Czoj2uGtEaAjtXEALw_wcB&utm_adposition=&utm_campaign=APAC_SG_EN_Search_Brand_Billing_EXA-PHR-22254888863&utm_content=733491423048&utm_device=c&utm_matchtype=e&utm_medium=cpc&utm_source=google&utm_term=stripe+billing+platform) anyway.
+Oh, I suppose one thing that didn't fare well was his GPA. Exchange abroad gave him a new perspective on life, and he felt school just wasn't worth his time. So, he took on a full-time internship while juggling other commitments on top of school. His GPA plummeted from First-Class to the depths of oblivion.. but who cares? He landed his [dream job](https://stripe.com/) anyway.
 
-<div style="color:plum">
+<div class="conversation">
   <b>Andre</b>: <em>"Hey, how come you stopped writing about your encounters?"</em>
   <br/>
   <b>Rizhao</b>: <em>"Oh.. there's no need to. I'm no longer sad."</em>

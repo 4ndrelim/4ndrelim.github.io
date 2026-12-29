@@ -10,9 +10,9 @@ module.exports = {
     // Main Site Title
     title: `Andre Lin | My Simple Site`,
     // Description that goes under your name in main bio
-    description: `Machine learning hobbyist turned researcher. Reads paper, builds pipelines.`,
+    description: `Machine learning hobbyist turned researcher. Read papers, build pipelines.`,
     // Optional: Email address
-    email: `andre_lin@u.nus.edu`,
+    email: `andrelin@stanford.edu`,
     // Optional: Github account URL
     github: `https://github.com/4ndrelim`,
     // Optional: LinkedIn account URL
@@ -22,7 +22,7 @@ module.exports = {
     // Content of the About Me section
     about: `Hey! My name is Andre. I did my undergrad in Mathematics & Computer Science at the National University of Singapore (NUS). And i'm currently back in school at Stanford University because there is too much happening right now not to be at the frontier.
       Machine learning is at the intersection of mathematical theory (brutal math courses finally paying off.. *_*) and software engineering. There's no shortage of groundbreaking research in the ML landscape, and I aspire to be among those who turn it into systems in the real world.
-      These days i'm mostly interested in high-performance training, inference serving and AI infrastructure. I'm also learning how to be a Deep Learning Alchemist: predicting how models behave as they scale, and when scaling laws break down.
+      These days i'm mostly interested in high-performance training, inference serving and AI infrastructure. I'm also interested in predicting how models behave as they scale, and when scaling laws break down.
       Beyond academia, I am a casual climber (an occasional diver, and avid backpacker) and I was part of NUS' Mountaineering club and Climbing club. Together with a couple of 𝘸𝘰𝘯𝘥𝘦𝘳𝘧𝘶𝘭𝘭𝘺 𝘧𝘶𝘯-𝘭𝘰𝘷𝘪𝘯𝘨 𝘤𝘶𝘤𝘬𝘰𝘰𝘴, we scaled the Himalayas and it was simply fantastic!`,
     // Optional: List your projects, they must have `name` and `description`. `link` is optional.
     projects: [
