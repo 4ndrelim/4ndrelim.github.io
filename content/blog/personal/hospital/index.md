@@ -6,18 +6,16 @@ description: ''
 
 Life works in mysterious ways. It seems to know how to tailor its challenges, delivered at precisely the wrong time, to precisely the right people. **Enough to shake us. Rarely enough to break us.**
 
-Lately, many of my friends have been dealing with their own quiet crises. One is navigating the jilted loss of a love. Another is locked in a bitter standoff with his father, who has threatened to withdraw all support. One lost a month-long, painstakingly prepared bundle of gifts for his beloved studying abroad to a thief. Another was hurt, wrongly and unjustifiably, by a careless friend of mine, who somehow still found it in him to fervently pursue yet another girl quite immediately after, who also happened to be a close friend.
+Lately, many of my friends have been dealing with their own quiet crises. One is navigating the jilted loss of a love. Another is locked in a bitter standoff with his father, who has threatened to withdraw all support. One spent a month carefully crafting a bundle of birthday gifts for his partner studying abroad only to be stolen by a thief. Another was hurt, wrongly and unjustifiably, by a careless friend of mine, who somehow still found it in him to fervently pursue another quite immediately after, who also happened to be a close friend.
 
 Tricky times. And yet, none of it seemed like it would ever reach me. **I had stability**: did well academically, offers lined up, relationships intact. And i'd say I had a fairly strong grip on my own emotions and convictions too. **I felt insulated. Unfazed.**
 
 That is, until life (or God, if you don't mind) decided to take my health away.
 
-<br>
-
 ## So, What Happened?
-Kidney complications. Developed suddenly. The diagnosis the doctors gave was vague. They called it idiopathic, a fancy term that's short for _“We don't know what's up either.”_
+Kidney complications. Developed suddenly. The diagnosis the doctors gave was vague. They called it idiopathic, a fancy term that's short for _<span style="color: var(--color-caption)">“We don't know what's up either.”</span>_
 
-From what I've gathered, my immune system was simply over-active, deciding to attack both my kidneys.
+From what I've gathered, my immune system became over-active, deciding to attack both my kidneys.
 
 Talk about being blessed. <br>
 **_Too blessed._**
@@ -26,9 +24,9 @@ Talk about being blessed. <br>
 <details>
     <summary>The Possible Trigger..?</summary>
     <span style="font-size:13px;" class="info">
-        On 1st November, I re-visited <b><em><a href="https://www.surreyhillsgrocer.sg/?srsltid=AfmBOopcQa0hE1VOYXv46lMXCfVHRLzzR7mp3O1B6dviVRVWKygqJnxw">Surrey Hills Grocer</a></em> (ION)</b>. The best thing on the menu, in my opinion, was a ridiculously overpriced ($19) truffle fries, which says a lot if fries are your strongest selling point. There were some interesting dishes, but nothing tasty enough to overpower the taste of <b>financial regret</b>.
+        On 1st November, I re-visited <b><em><a href="https://www.surreyhillsgrocer.sg/?srsltid=AfmBOopcQa0hE1VOYXv46lMXCfVHRLzzR7mp3O1B6dviVRVWKygqJnxw">Surrey Hills Grocer</a></em> (ION)</b>. The best thing on the menu, in my opinion, was a ridiculously overpriced ($19) truffle fries, which says a lot if fries are your strongest selling point. There were some interesting dishes, but nothing tasty enough to overpower the taste of financial regret.
         <br><br>
-        The ambience though, was good – very suitable for dates — if not for the tables being so tightly packed that I could hear every awkward attempt at flirting from the couple next to us on what is clearly their first date. The choice of topics the guy chose was certainly unconventional but entertaining — for example, convincing her that gambling in Macau is normal, fun, even a must-do. Jessica agreed, though that didn't stop her from kicking me under the table every time I giggled.
+        The ambience though, was good – very suitable for dates — if not for the tables being so tightly packed that I could hear every awkward attempt at flirting from the couple next to us on what is clearly their first date. The choice of topics the guy chose was certainly unconventional but entertaining — for example, convincing her that gambling in Macau is normal, fun, even a must-do. Jessica agreed his selection of topics was strange, though that didn't stop her from kicking me under the table every time I giggled.
         <br><br>
         The only thing I ordered differently was a <b>prawn risotto</b>. We ordered generously, typical of my gluttonous self, and I devoured most of it. What followed were hours of bloating, nothing unusual for someone enslaved to his own tongue. Aside from some fatigue, the night passed peacefully.
         <br><br>
@@ -36,19 +34,17 @@ Talk about being blessed. <br>
     </span>
 </details>
 
-<br>
-
 ## The Symptoms
-The symptoms unfolded quietly over the week. It began with my legs looking slightly swollen. I thought little of it, figuring it was just due to running hard the previous day (see above dropdown).
+The symptoms unfolded quietly over the week. It began with my legs looking slightly swollen. I thought little of it, figuring it was just due to an intense run the previous day.
 <span class="thoughts">_Dead wrong._</span>
 
 I lost my appetite on Monday. Food poisoning, maybe, except there wasn't the diarrhoea I was expecting, just one minor episode. I found myself sticking to soup and porridge.
 
 By Tuesday, the swelling had worsened. Walking became much harder. Still, I thought I could tough it out.
 
-By Wednesday, I figured I should probably exercise. I felt heavy. Bloated and fat even. I blamed excess calories from the past few days. Climbing helped a little, but in hindsight it was probably due to adrenaline. A friend commented that my feet looked ridiculously swollen, and indeed, I couldn't fit into my climbing shoes without forcing them on. The signs should have been obvious. I was struggling on climbs that had previously come easily. Little did I know I was [crimping](https://5.life/blog/2024/05/01/crimp-climbing-101-the-essential-techniques-and-training-tips/) far above my body weight.
+By Wednesday, I figured I should probably exercise. I felt heavy. And was really bloated. I blamed excess calories from the past few days. Climbing helped a little, but in hindsight it was probably due to adrenaline. A friend commented that my feet looked ridiculously swollen, and indeed, I couldn't fit into my climbing shoes without forcing them on. The signs should have been obvious. I was struggling on climbs that had previously come easily. Little did I know I was [crimping](https://5.life/blog/2024/05/01/crimp-climbing-101-the-essential-techniques-and-training-tips/) far above my body weight.
 
-What finally made me reconsider was puking even water i drank after the climb that same night.
+What finally made me reconsider was puking even water I drank after the climb that same night.
 
 The doctor at USC (campus healthcare centre) thought it was likely food poisoning with some water retention and prescribed medication. ChatGPT also gave a similar diagnosis before this. Reassured, I went home expecting to feel better the next day. I did not. It worsened.
 
@@ -74,7 +70,7 @@ After some persuasion from the same friend, I finally went to A&E. Initial asses
   <photo src="chonky.jpg" caption="After hospitalised when it persisted" alt="Swelling feet 2" />
 </photos>
 
-The doctor finally came around to see me. It was interesting to watch a calm expression slowly give way to confusion and urgency. She shook her head and murmured that the symptoms didn't add up. What followed was a rectal exam, an impromptu blood test, a urine test, and thirty minutes later, I was effectively under hospital arrest. They refused to let me leave and warded me immediately. <br><span class="thoughts">_Seems serious._</span>
+The doctor finally came around to see me. It was interesting to watch a calm expression slowly give way to confusion and urgency. She shook her head and murmured that the symptoms didn't add up. What followed was a rectal exam (lol..), an impromptu blood test, a urine test, and thirty minutes later, I was effectively under hospital arrest. They refused to let me leave and warded me immediately. <br><span class="thoughts">_Seems serious._</span>
 
 The junior doctor had no idea what was going on but the blood results showed severe abnormalities. That's when the senior doctors stepped in. But they were equally unsure. So began the race against time. 
 
@@ -83,21 +79,22 @@ It was around then that I was escorted by the nurse to check my weight. **A whop
 <details>
     <summary><b>Horrible Swelling</b></summary>
     <span style="font-size:13px;" class="info">
-        The swelling worsened over the next few days. It became a running joke, though perhaps one that stopped being funny rather quickly, that my swollen groin made even OnlyFans actors and porn ads seem modest. Amusing for a moment, but concerning shortly after. <br><em>"I am half the man you are"</em> Chi Ying would repeat, to no end.
-        <br><br>
-        At one point, I couldn't walk for more than ten minutes without feeling exhaustion and my feet feeling like they were about to burst. I had to walk like a crab simply because walking normally wasn't physically possible. Prolonged walking or standing made things worse as gravity dragged the fluid downward.
-        <br><br>Peeing was difficult too. I could not pee normally, nor even shit normally since I could not sit on the bowl properly, and i'd make a mess of myself every time I urinated. It was slightly sad to see how i've been reduced from the man I was just a week ago.
-        <br><br>
-        You would think lying down would help. In a way, it did, by redistributing the fluid. But it causes some of the internals in my body region to swell and hurt, and ill be forced to sit upright again. <b>I don't think I slept more than three uninterrupted hours the past month</b>. Can't be good for the brain..
+        The swelling worsened over the next few days. It became a running joke, though perhaps one that stopped being funny rather quickly, that my swollen groin made even OnlyFans actors and porn ads seem modest. Amusing for a moment, but concerning shortly after. 
+<br><br>
+<em><span style="color: var(--color-conversation)">"I am half the man you are"</span></em> Chi Ying would repeat, to no end.
+<br><br>
+At one point, I couldn't walk for more than ten minutes without being exhausted and my feet feeling like they were about to burst. I had to walk like a crab simply because walking normally wasn't physically possible. Prolonged walking or standing made things worse as gravity dragged the fluid downward.
+<br><br>
+Peeing was difficult too. I could not pee normally, nor even shit normally since I could not sit on the bowl properly, and i'd make a mess of myself every time I urinated. It was depressing to see how i've been reduced from the man I was just a week ago.
+<br><br>
+You would think lying down would help. In a way, it did, by redistributing the fluid. But it causes some of the internals in my body region to swell and hurt, and ill be forced to sit upright again. <b>I don't think I slept more than three uninterrupted hours the past month</b>. <span style="color: var(--color-thoughts)"><em>Can't be good for the brain..</em></span>
     </span>
 </details>
-
-<br>
 
 ## Enter: The Kidney Specialists
 The full blood results came back. And the numbers were in dangerous territory across the board. What was thought to be food poisoning turned out to be kidney damage. Now, things were serious. 
 
-Doctors rotated in and out, many, I realised on Saturday duty, came to check on this medical oddity. It was originally frustrating to watch the uncertainty persist, and I briefly considered transferring to Mount Elizabeth. Eventually, Prof Hoey (Head of the NUH Nephrology Department and Adjunct Professor at Yong Loo Lin School of Medicine) dropped by and for the first time, concrete instructions were given to the nurses and I finally heard some semblance of a plan.
+Doctors rotated in and out, many, I realised on Saturday duty, came to check on this medical oddity. It was originally frustrating to watch the uncertainty persist, and I briefly considered transferring to Mount Elizabeth. Eventually, Prof. Hoey (Head of the NUH Nephrology Department and Adjunct Professor at Yong Loo Lin School of Medicine) dropped by and for the first time, concrete instructions were given to the nurses and I finally heard some semblance of a plan.
 
 <details>
     <summary>The Silverlining</summary>
@@ -109,8 +106,6 @@ Doctors rotated in and out, many, I realised on Saturday duty, came to check on 
         She helped expedite several procedures and escalated my case to her seniors. Soon, I found myself under the care of senior nephrologists, some of whom were her own mentors, and I was assured they are the best kidney doctors in Singapore.
     </span>
 </details>
-
-<br>
 
 ## The Scare
 They had no idea what was wrong. But they knew something was amiss. So, they drew so much blood I could've started a blood bank, brute-forcing every test they could. I was on a strict diet restriction and all input-output had to be tracked. Peeing into a tube with a massively swollen groin proved frustrating. <b>Very frustrating</b>.
@@ -147,9 +142,7 @@ But I could feel it. **The fatigue, the weariness, the moments of daze, and the 
     <summary>An Attempt at Getting Mala..</summary>
     <span style="font-size:13px;" class="info">
         This close friend of mine from secondary school is, at times, a bit of a klutz. But he visited me often. On one occassion, after days of strict dietary restrictions, i was desperate for some flavour back in my life. So when he asked I wanted, 
-        <br><br> I said: <b>"Mala, dry, xiao la (small spice), with some meat."</b>
-        <br><br>
-        Well, what he came with was: <b>Tomato, soup-based, with no meat.</b>
+        <br><br> I said: <span style="color: var(--color-conversation)">"Mala, dry, xiao la (small spice), with some meat."</span> Well, what he came with was: <b>Tomato, soup-based, with no meat.</b>
         <br><br>
         Frankly, I think his blur nature is sometimes just a front. He cares in his own way, but is shy and not one to be upfront about it.
     </span>
@@ -160,14 +153,14 @@ But I could feel it. **The fatigue, the weariness, the moments of daze, and the 
 ## Or Maybe Not..
 Perhaps I spoke too soon.
 
-At the start, I thought this whole phase would last a week at best. Then it became _maybe_ several weeks. Soon, the doctors started mentioning months. Some numbers began to take shape, something along the lines of a **full recovery in six to eight months**. But the most recent one I heard, also the most unsettling one, is the possibility of a **long-term dependence on steroids** or equivalent drugs. I'm not entirely sure what that entails, but it suggests immune supression for a lifetime and surely, that can't be healthy.
+At the start, I thought this whole phase would last a week at best. Then it became <span style="color: var(--color-caption)">_maybe_</span> several weeks. Soon, the doctors started mentioning months. Some numbers began to take shape, something along the lines of a **full recovery in six to eight months**. But the most recent one I heard, also the most unsettling one, is the possibility of a **long-term dependence on steroids** or equivalent drugs. I'm not entirely sure what that entails, but it suggests immune supression for a lifetime and surely, that can't be healthy.
 
-Maybe they knew this from the start and were withholding information to pace me. _**Man.**_
+Maybe they knew this from the start and were withholding information to pace me. _<span style="color: var(--color-thoughts)">Man..</span>_
 
 <details>
     <summary>Side Effects of Steroids</summary>
     <span style="font-size:13px;" class="info">
-        The normal dose is 5mg. I take 12 pills day, which translates to 60mg. At that dosage, I'm vulnerable to a host of secondary issues, which is why I had to receive several vaccinations and preventive medications beforehand. The steroids also wreak havoc elsewhere — liver function, cholesterol levels, blood pressure, etc. So I take several other medications alongside it. This might also adversely affect cognitive abilities in the short-term.
+        The normal dose is 10mg. I take 14 pills day, which translates to 70mg. At that dosage, I'm vulnerable to a host of secondary issues, which is why I had to receive several vaccinations and preventive medications beforehand. The steroids also wreak havoc elsewhere — liver function, cholesterol levels, blood pressure, etc. So I take several other medications alongside it. I worry this might also adversely affect cognitive abilities in the short-term.
         <br><br>
          How I wish these steroids were the kind used for muscle building instead.
     </span>
@@ -199,12 +192,9 @@ So here I am, had enough blood drawn to start a small bank and a vault of medica
 
 ## Seeds of Change (III) ?
 
-<br>
-
 <div class="quote">
 <blockquote>
-I grow little of the food I eat, and of the little I do grow<br>
-I did not breed or perfect the seeds.<br>
+I grow little of the food I eat, and of the little I do grow<br>I did not breed or perfect the seeds.<br>
 <br>
 I do not make any of my own clothing.<br>
 <br>
@@ -221,8 +211,7 @@ When I needed medical attention, I was helpless<br>
 to help myself survive.<br>
 <br>
 I did not invent the transistor, the microprocessor,<br>
-object oriented programming, or most of the technoglogy<br>
-I work with.<br>
+object oriented programming, or most of the technoglogy I work with.<br>
 <br>
 I love and admire my species, living and the dead, and am<br>
 totally dependent on them for my life and well-being.<br>
@@ -241,9 +230,9 @@ Awhile back I wrote about a post on my trip to the [Himalayas](../seeds-of-chang
 
 Fast-forward nearly two years. Things have changed. I've been fortunate enough to land reputable internships and receive several full-time offers — both in ML and Quant. I vacillated like a maiden unable to choose between suitors. On one hand, genuine interest, on the other, staggering cash. **We like to think we're above the latter. Sometimes we are. Sometimes quantity still triumphs.** Or so I thought.
 
-Now, it all feels strangely hollow. While hospitalised, I came across an email Steve Jobs sent to himself as he was nearing death. My current condition is far from as severe as his was, but I could sense the man's anguish, and resonated with it. That despite all my effort and achievements in this world, I remained helpless when my body needed help the most. My past worries — job hunting, studies, and what-nots — seemed almost trivial.
+Now, it all feels strangely hollow. While hospitalised, I came across an email Steve Jobs sent to himself as he was nearing death. My current condition is far from as severe as his was, but I could sense the man's anguish, and resonated with it. That despite all my efforts and achievements, I remained helpless when my body needed help the most. My past worries — job hunting, studies, and what-nots — seemed almost trivial.
 
-The past year's hustle is almost laughable in hindsight, only to end up, quite literally, hospitalised and unable to do anything at all or honor my commitments. Plans deferred to December. Promises made to loved ones. Mental notes of payback time. **And once again, life intervened.**
+The past year's hustle is almost laughable in hindsight, only to end up, quite literally, hospitalised and unable to do anything at all or honor my commitments. Plans deferred to December. Empty promises made to loved ones. Mental notes of payback time. **And once again, life intervened.**
 
 But perhaps the inner voice is clearer now.
 

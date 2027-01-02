@@ -214,7 +214,7 @@ Also, the guides were so high-spirited (probably counting their blessings no one
 
 <photo src="guide.jpg" alt="High-spirited guide" />
 
-# Descent
+## Descent
 We crashed hard after the summit, a well-deserved rest. I never thought “lip-burnt” was a real condition, but apparently it is and every bite was excruciating. Salt hit my lips like betrayal. I also lost a couple of toenails and limped the entire way down the mountain. Otherwise, the descent was relatively uneventful.
 
 One of the nights, we even ended up dancing with the guides, singing local songs, and just basking in the moment. I don’t have many photos from that night, but I do have several videos. <br>
@@ -244,7 +244,7 @@ Here's my haul for the trip.
 
 Somehow managed to smuggle back a Yak's horn, which has since become NUS Mountaineering Club's treasure.
 
-<br>
+---
 
 # Thoughts
 The trip wasn’t without tense moments. A month in close proximity with anyone, much less a group, is enough to ruffle feathers. 
@@ -253,27 +253,27 @@ There were factors beyond our control too. The day before reaching the higher ba
 
 We forged ahead, which explains why we ended up mining snow at 5,300m, but it was the first time I saw the disparity and fractures in our mountaineering spirit.
 
-At night, in the quiet, I found myself wrestling with things i had shoved aside for months. **What did I want in life? What was I optimizing for?** Some mornings, staring at the peaks beyond — Shishapangma, Everest, Lhotse — I wondered if a nomadic life of adventure was what I wanted. But by evening, I was anxious about losing all I had built in the virtual world: skills, routine, momentum.
+At night, in the quiet, I found myself wrestling with things i had shoved aside for months. **What did I want in life? What was I striving towards to?** Some mornings, staring at the peaks beyond — Shishapangma, Everest, Lhotse — I wondered if a nomadic life of adventure was what I wanted. But by evening, I was anxious about losing all I had built in the virtual world: skills, routine, momentum.
 
-**I worried about trivialities.** I worried about not solving LeetCode problems. Not passing interviews. Not learning fast enough. Falling behind my friends. I wanted too many things, and we know those who chase 2 rabbits often end up with neither.
+**I worried about trivialities.** I worried about not solving LeetCode problems. Not passing interviews. Not learning fast enough. Falling behind my friends. I wanted too many things, and we know _<span style="color: var(--color-caption)">those who chase 2 rabbits often end up with neither</span>_.
 
 The thought of not letting go of work brought back other memories. I had been a wreck who stubbornly clung onto an old flame. **I met the most amazing girl yet I did not hold her tightly enough** in my pursuit of personal ambition. Soon, I found myself partially obsessed with self-inflicted punishment as atonement and intentionally maintained my distance with any romantic prospects.
 
 Maybe I needed to change, maybe mountaineering could shine the path forward.
 
 Or was I just running away and refusing to admit my own inadequacies. How is it that I had done so much, prepared so thoroughly, yet still struggled to find an internship? <br>
-**_Madness_**.
+**<span style="color: var(--color-thoughts)">_Madness_</span>**.
 
-Perhaps my deepest regret of the trip is taking it out on a close friend. I recall in the final inn before the push to the summit, we were gathered around the fire, and somehow the conversation drifted to Christianity. As someone who struggles with faith but has read more than the average, I was eager to share my stance. Perhaps a little too eager, pouncing like a predator that finally spotted prey. It wasn't so much of a discussion as it was me layering argument over argument, cornering her. In hindsight, it was not in good faith. I did not enter that discussion with an open mind. I went in to inflate my ego, to feel victorious, and re-assure myself that I still had authority over something. **Looking back, I did her wrong.**
+Perhaps my deepest regret of the trip is taking it out on a close friend. I recall in the final inn before the push to the summit, we were gathered around the fire, and somehow the conversation drifted to Christianity. As someone who struggles with faith but has read more than the average, I was eager to share my stance. Perhaps a little too eager, pouncing like a predator that finally spotted prey. It wasn't so much of a discussion as it was me layering argument over argument, cornering her. In hindsight, it was not in good faith. I did not enter that discussion with an open mind. I went in to inflate my ego, to feel victorious, and re-assure myself that I still had authority over something. Looking back, **I did her wrong.**
 
 Fortunately, she had the heart to look past my moment of folly, and we remain close friends to this day.
 
-<br>
+---
 
 # New Adventures
 The trip was inspiring, but it also left me brooding more deeply about life. Still, it did change one thing with certainty. It awakened a desire to travel far and wide, to explore both the world and the quieter corners within myself.
 
-This jourey became the catalyst for many more backpacking trips and impulsive adventures in the months that followed. Each one sharpened my self-awareness, showing me what I feared, what I valued, what I wanted to run toward, and what I had been running from.
+This journey became the catalyst for many more backpacking trips and impulsive adventures in the months that followed. Each one sharpened my self-awareness, showing me what I feared, what I valued, what I wanted to run toward, and what I had been running from.
 
 And perhaps, somewhere between the mountains, the cold, the seabed, the soft boat rides into the sunset, and all those random stretches of silence, I finally learned how to listen to myself a little better.
 

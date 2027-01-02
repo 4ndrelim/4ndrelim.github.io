@@ -162,7 +162,7 @@ Oh, I suppose one thing that didn't fare well was his GPA. Exchange abroad gave 
 
 <photo src="rizhao.jpg" alt="Rizhao" />
 
-## Somewhere, Beyond the Sea
+# Somewhere, Beyond the Sea
 Rizhao's life stories left me with a heavy heart. Already, the boat rides into the sunset, the breeze brushing face, the contemplative discussions, left me brooding over my own direction in life. As I looked out over the horizon on one of the many rides, a song I haven't played in awhile re-surfaced in my mind. I had a hearty time singing with the boys.
 
 [Bobby Darin's _Beyond The Sea_](https://www.youtube.com/watch?v=Sq995BHejPU) would go on and live rent-free on loop in my head for the next few months. In joyous times, I'd sing along with it; on most days, just a hum. It tided me through tougher times and brought back fond memories of my experiences in Krabi and Nepal. 
@@ -171,7 +171,7 @@ Spotify informed I've replayed it 439 times since May. Proud fan.
 
 <photo src="island.jpg" alt="island" />
 
-## Getting Ready
+# Getting Ready
 The 5-day trip was extraordinary, but as dusk set in, it was time to return. I came, slightly apprehensive, worried squeezing in this trip might be a mistake. Yet, I left with much to ponder. Though back then, I haven't had the time to fully reflect on these experiences. So, I carried them to Nepal instead.
 
 <photo src="dusk.jpg" alt="dusk" />

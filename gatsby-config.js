@@ -30,7 +30,12 @@ module.exports = {
         name: 'Emotional Machines',
         description:
           'Researching and building Jarvis.'
-        },
+      },
+      {
+        name: 'Personal Research (for fun)',
+        description:
+          'On the foundation side, looping in transformers. On the agentic side, questioning if coding agents even need indexed search, and when it even pays for itself.'
+      }
     ],
     // Optional: notable past projects, shown under "Past Projects" right after "Ongoing".
     // Same fields as `projects`, plus an optional `date` (e.g. '2024'). The section only
