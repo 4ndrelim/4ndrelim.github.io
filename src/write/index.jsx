@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { flushSync } from 'react-dom';
 
 import StyleMenus from './style-menus';
 import {
@@ -7,14 +8,16 @@ import {
   findPhoto,
   getField,
   insertBlock,
+  insertPhotos,
   joinPost,
   joinWithNext,
   link,
+  merge,
   movePhoto,
   photoAtCursor,
-  photoBlock,
   readingStats,
   removeFromPost,
+  samePlace,
   setCaption,
   setField,
   setLineStart,
@@ -31,11 +34,13 @@ import { styleAt, styleText } from './text-style';
 // Write mode: http://localhost:8000/write/ while `npm run develop` is running.
 // Pick a post (or start one), edit it on the left, and the real post page on the right
 // updates as you type. Changes are saved to content/blog/<category>/<post>/index.md.
+// If that file is changed somewhere else (e.g. in VS Code), the change shows up here by itself.
 // A post can also be put back to how it was when opened (Revert) or deleted, and photos
 // it doesn't use can be removed. Deleting moves things to the Trash.
 // The files are read and written by dev/write-api.js. This page is not part of the live site.
 
 const SAVE_AFTER_MS = 700;
+const CHECK_EVERY_MS = 2000; // how often to look for changes made to the file somewhere else
 
 // The Photo bar's sizes for a photo on its own (see the photo styles in src/css/index.css)
 const SIZE_OPTIONS = [
@@ -46,6 +51,9 @@ const SIZE_OPTIONS = [
   ['wide', 'Wide', 'Wider than the text on wide screens'],
 ];
 
+// Shown when a photo is added before the text was clicked, so there's no telling where it should go
+const CLICK_FIRST = 'Where should it go? Click that spot in the text, then click the photo below.';
+
 const api = async (route, options = {}) => {
   const response = await fetch(`/__write${route}`, options);
   const data = await response.json().catch(() => ({}));
@@ -54,6 +62,13 @@ const api = async (route, options = {}) => {
 };
 
 const postQuery = (id) => `id=${encodeURIComponent(id)}`;
+
+// Runs tasks one at a time, in the order they were asked for
+const inTurn = (turns, task) => {
+  const run = turns.current.then(task);
+  turns.current = run.catch(() => {});
+  return run;
+};
 
 // Changes the editor's text to `next` the way typing does, so ⌘Z and ⌘⇧Z undo and redo it
 // like anything typed. (Setting the text directly would leave the browser's undo history
@@ -125,15 +140,19 @@ const Write = () => {
   const [newCategory, setNewCategory] = useState('');
   const [device, setDevice] = useState('laptop');
   const [previewKey, setPreviewKey] = useState(0);
-  const [cursor, setCursor] = useState(0); // where the cursor is in the text, for the Photo bar
+  const [cursor, setCursor] = useState(0); // where the cursor is in the text (null until you click in it)
+  const [conflict, setConflict] = useState(null); // the file, when it and this page changed the same paragraph
+  const [box, setBox] = useState(0); // goes up to start with a fresh text box
 
   const editorRef = useRef(null);
   const titleRef = useRef(null);
   const previewRef = useRef(null);
   const latest = useRef({ id: null, head: '', body: '' });
   const original = useRef({ head: '', body: '' }); // the post as it was when opened, for Revert
+  const synced = useRef({ text: '', version: '' }); // the file when last read or saved here
   const dirty = useRef(false);
   const saveTimer = useRef(0);
+  const turns = useRef(Promise.resolve()); // saving and checking the file take turns
   const retries = useRef(0); // preview reloads while a new post's page is being created
 
   const post = posts.find((p) => p.id === id);
@@ -152,24 +171,110 @@ const Write = () => {
     setPhotos((await api(`/photos?${postQuery(postId)}`)).photos);
   }, []);
 
-  const save = useCallback(async () => {
+  // Shows a changed text, with the cursor and scroll position where they were. It gets a fresh
+  // text box, so ⌘Z can't take out a change that was made somewhere else.
+  const show = useCallback((text) => {
+    const { id: postId, body: before } = latest.current;
+    const parts = splitPost(text);
+    const old = editorRef.current;
+    const { selectionStart = 0, selectionEnd = 0, scrollTop = 0 } = old || {};
+    const typing = old && document.activeElement === old;
+    latest.current = { id: postId, ...parts };
+    // flushSync: the new text is on the page before another key can be pressed
+    flushSync(() => {
+      setHead(parts.head);
+      setBody(parts.body);
+      setCursor((at) => samePlace(before, parts.body, at));
+      if (parts.body !== before) setBox((count) => count + 1);
+    });
+    const textarea = editorRef.current;
+    if (!textarea || textarea === old) return;
+    if (typing) textarea.focus({ preventScroll: true });
+    textarea.setSelectionRange(samePlace(before, parts.body, selectionStart), samePlace(before, parts.body, selectionEnd));
+    textarea.scrollTop = scrollTop;
+  }, []);
+
+  // Takes in a file that was changed somewhere else, and keeps what was changed here too. If both
+  // changed the same paragraph, it uses the one `keep` says ('mine' or 'theirs'). Without `keep`,
+  // it asks (the bar above the text) and gives back false.
+  const takeIn = useCallback(
+    (file, keep) => {
+      const before = synced.current.text;
+      const here = joinPost(latest.current.head, latest.current.body);
+      const text = merge(before, here, file.text, keep);
+      if (text === null) {
+        setConflict(file);
+        setStatus('Not saved yet');
+        return false;
+      }
+      // Revert should only take back what was changed here
+      const opened = joinPost(original.current.head, original.current.body);
+      original.current = splitPost(merge(before, opened, file.text, 'theirs'));
+      synced.current = file;
+      dirty.current = text !== file.text;
+      setConflict(null);
+      setStatus(text === here ? 'Saved' : 'Picked up changes made outside Write mode');
+      if (text !== here) {
+        show(text);
+        loadPhotos(latest.current.id).catch(() => {});
+      }
+      return true;
+    },
+    [show, loadPhotos]
+  );
+
+  // Saves what isn't saved yet. Gives back false if it couldn't.
+  const save = useCallback(() => {
     clearTimeout(saveTimer.current);
-    const { id: postId, head: h, body: b } = latest.current;
-    if (!postId || !dirty.current) return;
-    dirty.current = false;
-    setStatus('Saving…');
-    try {
-      await api(`/post?${postQuery(postId)}`, {
+    const put = async () => {
+      const { id: postId, head: h, body: b } = latest.current;
+      if (!postId || !dirty.current) return true;
+      dirty.current = false;
+      setStatus('Saving…');
+      const text = joinPost(h, b);
+      const { version, changed } = await api(`/post?${postQuery(postId)}&version=${synced.current.version || ''}`, {
         method: 'PUT',
         headers: { 'Content-Type': 'text/plain; charset=utf-8' },
-        body: joinPost(h, b),
+        body: text,
       });
+      if (changed) {
+        // Nothing was saved: the file was changed somewhere else. Take that in, then save again
+        dirty.current = true;
+        return takeIn(changed) && put();
+      }
+      synced.current = { text, version };
+      setConflict(null);
       setStatus('Saved');
-    } catch (error) {
+      return true;
+    };
+    return inTurn(turns, put).catch((error) => {
       dirty.current = true;
       setStatus(`Couldn't save: ${error.message}`);
-    }
-  }, []);
+      return false;
+    });
+  }, [takeIn]);
+
+  // Looks for changes made to the file somewhere else. While something here isn't saved yet, that's
+  // left to save(), which finds the same changes.
+  const checkFile = useCallback(
+    () =>
+      inTurn(turns, async () => {
+        const { id: postId } = latest.current;
+        if (!postId || dirty.current || document.hidden) return;
+        const file = await api(`/post?${postQuery(postId)}`);
+        if (latest.current.id === postId && !dirty.current && file.text !== synced.current.text) takeIn(file);
+      }).catch(() => {}), // the dev server may be restarting: the next check tries again
+    [takeIn]
+  );
+
+  useEffect(() => {
+    const timer = setInterval(checkFile, CHECK_EVERY_MS);
+    window.addEventListener('focus', checkFile);
+    return () => {
+      clearInterval(timer);
+      window.removeEventListener('focus', checkFile);
+    };
+  }, [checkFile]);
 
   const change = (nextHead, nextBody) => {
     latest.current = { ...latest.current, head: nextHead, body: nextBody };
@@ -183,17 +288,20 @@ const Write = () => {
 
   const open = useCallback(
     async (postId) => {
-      await save();
+      if (!(await save())) return;
       try {
-        const { text } = await api(`/post?${postQuery(postId)}`);
-        const parts = splitPost(text);
+        const file = await api(`/post?${postQuery(postId)}`);
+        const parts = splitPost(file.text);
         latest.current = { id: postId, ...parts };
         original.current = parts;
+        synced.current = file;
         dirty.current = false;
+        setConflict(null);
         retries.current = 0;
         setId(postId);
         setHead(parts.head);
         setBody(parts.body);
+        setCursor(null);
         setStatus('Saved');
         loadPhotos(postId);
         window.history.replaceState(null, '', `/write/?post=${encodeURIComponent(postId)}`);
@@ -207,7 +315,8 @@ const Write = () => {
   useEffect(() => {
     loadPosts().catch((error) => setStatus(`Couldn't load posts: ${error.message}`));
     const wanted = new URLSearchParams(window.location.search).get('post');
-    if (wanted) open(wanted);
+    // Not if it's open already: this runs again when this file is changed while the page is open
+    if (wanted && wanted !== latest.current.id) open(wanted);
     const warn = (event) => {
       if (dirty.current) {
         save();
@@ -221,7 +330,7 @@ const Write = () => {
 
   const createPost = async (event) => {
     event.preventDefault();
-    await save();
+    if (!(await save())) return;
     try {
       const { id: postId } = await api('/new', {
         method: 'POST',
@@ -238,9 +347,10 @@ const Write = () => {
   };
 
   const moveTo = async (category) => {
-    await save();
+    if (!(await save())) return;
     try {
       const { id: postId } = await api(`/move?${postQuery(id)}`, { method: 'POST', body: JSON.stringify({ category }) });
+      latest.current = { ...latest.current, id: postId }; // anything typed meanwhile is saved in its new place
       await loadPosts();
       await open(postId);
     } catch (error) {
@@ -254,7 +364,7 @@ const Write = () => {
     const count = photos.length;
     const contents = count ? `the text and ${count === 1 ? '1 photo' : `${count} photos`}` : 'the text';
     if (!window.confirm(`Delete “${post.title}”?\n\nIts folder (${contents}) goes to the Trash, so you can put it back from there.`)) return;
-    await save();
+    if (!(await save())) return;
     const deleting = { ...latest.current };
     latest.current = { id: null, head: '', body: '' }; // nothing left to save
     try {
@@ -272,13 +382,28 @@ const Write = () => {
     }
   };
 
-  // Puts the post back to how it was when it was opened. ⌘Z brings the changes back.
-  const revert = () => {
-    if (!window.confirm("Put this post back to how it was when you opened it?\n\nPhotos you added stay in its folder. Remove any you don't need with the × on them.")) return;
-    const { head: h, body: b } = original.current;
+  // Replaces the whole post the way typing does, so ⌘Z brings back the text that was there
+  const retype = ({ head: h, body: b }) => {
     latest.current = { ...latest.current, head: h };
     if (editorRef.current) typeIn(editorRef.current, b);
     change(h, b);
+  };
+
+  // Puts the post back to how it was when it was opened. ⌘Z brings the changes back.
+  const revert = () => {
+    if (!window.confirm("Put this post back to how it was when you opened it?\n\nPhotos you added stay in its folder. Remove any you don't need with the × on them.")) return;
+    retype(original.current);
+  };
+
+  // The same paragraph was changed here and in the file: keeps one of the two, 'mine' or 'theirs'.
+  // What was changed in other paragraphs is kept either way.
+  const choose = (keep) => {
+    const here = joinPost(latest.current.head, latest.current.body);
+    const theirs = merge(synced.current.text, here, conflict.text, 'theirs');
+    takeIn(conflict, 'mine');
+    if (keep === 'theirs') retype(splitPost(theirs));
+    editorRef.current.focus({ preventScroll: true });
+    save();
   };
 
   // ---------- Editing ----------
@@ -315,6 +440,12 @@ const Write = () => {
   const insert = (block, selectFrom, selectTo) =>
     edit((value, start) => insertBlock(value, start, block, selectFrom, selectTo));
 
+  // Photos go in at the cursor. Without one in the text yet, it asks for a spot instead of guessing.
+  const placePhotos = (names) => {
+    if (cursor === null && body.trim()) setStatus(CLICK_FIRST);
+    else edit((value, start) => insertPhotos(value, start, names));
+  };
+
   const addPhotos = async (files) => {
     const list = [...files].filter((file) => file.type.startsWith('image/') || /\.(jpe?g|png|gif|webp|heic)$/i.test(file.name));
     if (!list.length || !latest.current.id) return;
@@ -332,8 +463,7 @@ const Write = () => {
       }
     }
     if (names.length) {
-      const { block, caption } = photoBlock(names);
-      insert(block, caption);
+      placePhotos(names);
       loadPhotos(latest.current.id);
     }
   };
@@ -341,7 +471,7 @@ const Write = () => {
   // Moves a photo this post doesn't use to the Trash
   const removePhoto = async (name) => {
     if (!window.confirm(`Move ${name} to the Trash?\n\nIt isn't used in this post.`)) return;
-    await save(); // the server checks the saved text
+    if (!(await save())) return; // the server checks the saved text
     try {
       await api(`/photo/delete?${postQuery(id)}&name=${encodeURIComponent(name)}`, { method: 'POST' });
       setStatus(`Moved ${name} to the Trash`);
@@ -400,6 +530,7 @@ const Write = () => {
     }
     textarea.focus();
     textarea.setSelectionRange(found.start, found.end);
+    setCursor(found.start);
     scrollToIndex(textarea, found.start);
   }, []);
 
@@ -528,7 +659,7 @@ const Write = () => {
               <p className="text-base text-ink">Pick a post on the left, or start a new one.</p>
               <p>
                 You write here, and the real post page next to it updates as you type. Everything is saved to the post's
-                index.md automatically.
+                index.md automatically, and changes made to that file in VS Code show up here.
               </p>
             </div>
           ) : (
@@ -697,9 +828,32 @@ const Write = () => {
                 </div>
               )}
 
+              {conflict && (
+                <div className={classes.photoBar} role="alert">
+                  <span className="min-w-0 flex-1">
+                    What you just changed here was also changed outside Write mode, so it isn't saved yet.
+                  </span>
+                  <span className={classes.group}>
+                    <button type="button" className={classes.button} title="Saves what you wrote here instead of the other version" onClick={() => choose('mine')}>
+                      Keep mine
+                    </button>
+                    <button type="button" className={classes.button} title="Replaces what you wrote here. ⌘Z brings it back" onClick={() => choose('theirs')}>
+                      Use the other version
+                    </button>
+                  </span>
+                </div>
+              )}
+
+              {status === CLICK_FIRST && (
+                <div className={classes.photoBar} role="status">
+                  {CLICK_FIRST}
+                </div>
+              )}
+
               <textarea
-                // A fresh editor for each post, so ⌘Z never brings back another post's text
-                key={id}
+                // A fresh editor for each post, so ⌘Z never brings back another post's text.
+                // Also after a change made somewhere else, so ⌘Z never takes it out.
+                key={`${id} ${box}`}
                 ref={editorRef}
                 className={classes.textarea}
                 value={body}
@@ -732,10 +886,7 @@ const Write = () => {
                       type="button"
                       title={`${name}${used.has(name) ? '' : ' (not used yet)'}`}
                       className="block"
-                      onClick={() => {
-                        const { block, caption } = photoBlock([name]);
-                        insert(block, caption);
-                      }}
+                      onClick={() => placePhotos([name])}
                     >
                       <img src={`/__write/thumbnail?${postQuery(id)}&name=${encodeURIComponent(name)}`} alt={name} loading="lazy" className="h-12 rounded object-cover" />
                     </button>

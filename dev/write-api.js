@@ -2,13 +2,15 @@
 // Only used by `npm run develop` (see `developMiddleware` in gatsby-config.js), never on the live site.
 // It lets the /write/ page list, read, save, create and delete posts, and add or remove photos
 // in a post's folder, by reading and writing files in content/blog/. Deleting moves things to
-// the Trash, so they can be put back.
+// the Trash, so they can be put back. A save never replaces a change made somewhere else (e.g. in
+// VS Code): it's refused, and Write mode takes that change in first.
 //
 // A post is identified by its folder inside content/blog/, e.g. "personal/krabi".
 //
 // Changes to this file take effect after restarting `npm run develop`.
 
 const { execFileSync } = require('child_process');
+const crypto = require('crypto');
 const fs = require('fs');
 const os = require('os');
 const path = require('path');
@@ -45,6 +47,9 @@ const postFolder = (id) => {
   }
   return folder;
 };
+
+// A short code for a post's text, different whenever the text is
+const versionOf = (text) => crypto.createHash('sha1').update(text).digest('hex');
 
 const field = (text, key) => {
   const match = text.match(new RegExp(`^${key}:\\s*(.*)$`, 'm'));
@@ -167,16 +172,23 @@ const routes = {
   'GET /posts': () => ({ posts: listPosts(), categories }),
 
   'GET /post': ({ query }) => {
-    const folder = postFolder(query.id);
-    return { text: fs.readFileSync(path.join(folder, 'index.md'), 'utf8') };
+    const text = fs.readFileSync(path.join(postFolder(query.id), 'index.md'), 'utf8');
+    return { text, version: versionOf(text) };
   },
 
+  // `version` is the version of the file that the new text started from. If the file has changed
+  // since, nothing is saved and the changed file is sent back instead.
   'PUT /post': async ({ query, req }) => {
-    const folder = postFolder(query.id);
+    const file = path.join(postFolder(query.id), 'index.md');
     const text = (await readBody(req)).toString('utf8');
     if (!text.startsWith('---')) throw new Error('A post must start with its --- frontmatter --- block');
-    fs.writeFileSync(path.join(folder, 'index.md'), text);
-    return { savedAt: new Date().toISOString() };
+    if (query.version && fs.existsSync(file)) {
+      const current = fs.readFileSync(file, 'utf8');
+      const version = versionOf(current);
+      if (version !== query.version) return { changed: { text: current, version } };
+    }
+    fs.writeFileSync(file, text);
+    return { savedAt: new Date().toISOString(), version: versionOf(text) };
   },
 
   'POST /new': async ({ req }) => {

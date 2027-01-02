@@ -54,6 +54,72 @@ export const readingStats = (body) => {
   return { words, minutes: Math.max(1, Math.round(words / 265)) };
 };
 
+// ---------- A post changed both here and in its file (e.g. in VS Code) ----------
+
+// What changed between two lists of lines: lines `from` up to `to` of `before` became `lines`
+const changesBetween = (before, after) => {
+  // common[i][j]: how many lines before[i…] and after[j…] share, in the same order
+  const common = Array.from({ length: before.length + 1 }, () => new Uint32Array(after.length + 1));
+  for (let i = before.length - 1; i >= 0; i -= 1) {
+    for (let j = after.length - 1; j >= 0; j -= 1) {
+      common[i][j] = before[i] === after[j] ? common[i + 1][j + 1] + 1 : Math.max(common[i + 1][j], common[i][j + 1]);
+    }
+  }
+  const changes = [];
+  let change = null;
+  let i = 0;
+  let j = 0;
+  while (i < before.length || j < after.length) {
+    if (i < before.length && j < after.length && before[i] === after[j]) {
+      change = null;
+      i += 1;
+      j += 1;
+    } else {
+      if (!change) {
+        change = { from: i, to: i, lines: [] };
+        changes.push(change);
+      }
+      if (i === before.length || (j < after.length && common[i][j + 1] >= common[i + 1][j])) {
+        change.lines.push(after[j]);
+        j += 1;
+      } else {
+        i += 1;
+        change.to = i;
+      }
+    }
+  }
+  return changes;
+};
+
+// Puts together two versions that both started from `before`. Where they changed the same paragraph
+// (one line in Markdown), it uses the one `keep` says: 'mine' or 'theirs'. Without `keep`, it gives
+// back null, because then someone has to choose.
+export const merge = (before, mine, theirs, keep) => {
+  const lines = before.split('\n');
+  const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+  const clash = (a, b) => a.from <= b.to && b.from <= a.to;
+  let there = changesBetween(lines, theirs.split('\n'));
+  let here = changesBetween(lines, mine.split('\n')).filter((a) => !there.some((b) => same(a, b)));
+  if (here.some((a) => there.some((b) => clash(a, b)))) {
+    if (!keep) return null;
+    if (keep === 'mine') there = there.filter((b) => !here.some((a) => clash(a, b)));
+    else here = here.filter((a) => !there.some((b) => clash(a, b)));
+  }
+  // From the bottom up, so the line numbers above stay right
+  [...here, ...there].sort((a, b) => b.from - a.from).forEach((change) => lines.splice(change.from, change.to - change.from, ...change.lines));
+  return lines.join('\n');
+};
+
+// Where position `at` is once the text has changed: the same if the change is further down, as far
+// from the end if it's further up, or else found by the words around it
+export const samePlace = (before, after, at) => {
+  if (after.startsWith(before.slice(0, at))) return at;
+  if (after.endsWith(before.slice(at))) return after.length - (before.length - at);
+  const from = Math.max(0, at - 40);
+  const found = after.indexOf(before.slice(from, at + 40));
+  return found < 0 ? Math.min(at, after.length) : found + at - from;
+};
+
 // ---------- Editing: each helper takes the text and selection, returns the new ones ----------
 
 // Wraps the selection, e.g. in ** for bold. With nothing selected, inserts `placeholder` selected.
@@ -208,6 +274,14 @@ const photoAt = (value, at) => {
     }
   }
   return null;
+};
+
+// Puts photos in at the cursor. If that's in another photo, they go right after it (or its row)
+// instead, so they can't end up inside its caption.
+export const insertPhotos = (value, at, names) => {
+  const { block, caption } = photoBlock(names);
+  const found = photoAt(value, at);
+  return insertBlock(value, found ? (found.row || found.photo).end : at, block, caption);
 };
 
 const rowText = (open, tags) => `${open}\n${tags.map((tag) => `  ${tag}`).join('\n')}\n</photos>`;
